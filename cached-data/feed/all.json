@@ -1,63 +1,121 @@
 {
   "category": "feed",
   "platform": "all",
-  "lastUpdated": "2026-12-05T20:28:14.753718+00:00",
-  "rotation": "2026-12-05",
+  "lastUpdated": "2026-12-06T02:20:06.688946+00:00",
+  "rotation": "2026-12-06",
   "totalCount": 150,
   "repositories": [
     {
-      "id": 15634981,
-      "name": "godot",
-      "fullName": "godotengine/godot",
+      "id": 8859474,
+      "name": "jadx",
+      "fullName": "skylot/jadx",
       "owner": {
-        "login": "godotengine",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6318500?v=4"
+        "login": "skylot",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118523?v=4"
       },
-      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "description": "Dex to Java decompiler",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/godotengine/godot",
-      "stargazersCount": 121539,
-      "forksCount": 27808,
-      "openIssuesCount": 19260,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
+      "htmlUrl": "https://github.com/skylot/jadx",
+      "stargazersCount": 52174,
+      "forksCount": 5997,
+      "openIssuesCount": 483,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
       "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
-      "language": "C++",
+      "language": "Java",
       "topics": [
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "godot",
-        "godotengine",
-        "multi-platform",
-        "open-source"
+        "android",
+        "decompiler",
+        "dex",
+        "java"
       ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/godotengine/godot/releases",
-      "updatedAt": "2026-09-30 01:54:12+00",
-      "createdAt": "2014-01-04 16:05:36+00",
-      "pushedAt": "2026-12-03 21:53:22+00",
-      "latestReleaseDate": "2026-08-22 14:05:19+00",
-      "latestReleaseTag": "3.6.3-stable",
+      "releasesUrl": "https://github.com/skylot/jadx/releases",
+      "updatedAt": "2026-12-05 02:47:14+00",
+      "createdAt": "2013-03-18 17:08:21+00",
+      "pushedAt": "2026-11-25 22:02:06+00",
+      "latestReleaseDate": "2026-11-18 20:44:35+00",
+      "latestReleaseTag": "v1.5.7",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 27310419,
-      "dailyStars": 67,
-      "trendingScore": 522.25,
-      "popularityScore": 159781.0,
-      "hasInstallersAndroid": true,
+      "downloadCount": 7628826,
+      "dailyStars": 15,
+      "trendingScore": 208.3300018310547,
+      "popularityScore": 64168.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.5.7",
+          "publishedAt": "2026-11-18T20:44:35Z"
+        },
+        "macos": {
+          "tag": "v1.5.7",
+          "publishedAt": "2026-11-18T20:44:35Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 111583593,
+      "name": "scrcpy",
+      "fullName": "Genymobile/scrcpy",
+      "owner": {
+        "login": "Genymobile",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3427627?v=4"
+      },
+      "description": "Display and control your Android device",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Genymobile/scrcpy",
+      "stargazersCount": 156441,
+      "forksCount": 14338,
+      "openIssuesCount": 2966,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "language": "C",
+      "topics": [
+        "android",
+        "c",
+        "camera",
+        "ffmpeg",
+        "libav",
+        "mirroring",
+        "recording",
+        "screen",
+        "sdl3",
+        "virtualdisplay"
+      ],
+      "topicCodes": [
+        "photo"
+      ],
+      "releasesUrl": "https://github.com/Genymobile/scrcpy/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-12-01 19:59:51+00",
+      "latestReleaseDate": "2026-10-08 06:44:27+00",
+      "latestReleaseTag": "v5.0.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 31872555,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
       "hasInstallersMacos": false,
       "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "3.6.3-stable",
-          "publishedAt": "2026-08-22T14:05:19Z"
-        }
-      },
+      "platformReleases": null,
       "source_host": null,
       "available_on": [],
       "rating": null
@@ -126,63 +184,6 @@
       "rating": null
     },
     {
-      "id": 111583593,
-      "name": "scrcpy",
-      "fullName": "Genymobile/scrcpy",
-      "owner": {
-        "login": "Genymobile",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3427627?v=4"
-      },
-      "description": "Display and control your Android device",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Genymobile/scrcpy",
-      "stargazersCount": 156441,
-      "forksCount": 14338,
-      "openIssuesCount": 2966,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
-      "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
-      },
-      "language": "C",
-      "topics": [
-        "android",
-        "c",
-        "camera",
-        "ffmpeg",
-        "libav",
-        "mirroring",
-        "recording",
-        "screen",
-        "sdl3",
-        "virtualdisplay"
-      ],
-      "topicCodes": [
-        "photo"
-      ],
-      "releasesUrl": "https://github.com/Genymobile/scrcpy/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-12-01 19:59:51+00",
-      "latestReleaseDate": "2026-10-08 06:44:27+00",
-      "latestReleaseTag": "v5.0.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 31872555,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": null,
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 184456251,
       "name": "PowerToys",
       "fullName": "microsoft/PowerToys",
@@ -238,6 +239,63 @@
         "windows": {
           "tag": "v0.102.3290",
           "publishedAt": "2026-12-01T04:59:17Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 15634981,
+      "name": "godot",
+      "fullName": "godotengine/godot",
+      "owner": {
+        "login": "godotengine",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6318500?v=4"
+      },
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/godotengine/godot",
+      "stargazersCount": 121539,
+      "forksCount": 27808,
+      "openIssuesCount": 19260,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "C++",
+      "topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine",
+        "multi-platform",
+        "open-source"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/godotengine/godot/releases",
+      "updatedAt": "2026-09-30 01:54:12+00",
+      "createdAt": "2014-01-04 16:05:36+00",
+      "pushedAt": "2026-12-03 21:53:22+00",
+      "latestReleaseDate": "2026-08-22 14:05:19+00",
+      "latestReleaseTag": "3.6.3-stable",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 27319659,
+      "dailyStars": 67,
+      "trendingScore": 522.25,
+      "popularityScore": 159781.0,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "3.6.3-stable",
+          "publishedAt": "2026-08-22T14:05:19Z"
         }
       },
       "source_host": null,
@@ -500,9 +558,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rustdesk/rustdesk",
-      "stargazersCount": 133361,
-      "forksCount": 21741,
-      "openIssuesCount": 234,
+      "stargazersCount": 133381,
+      "forksCount": 21753,
+      "openIssuesCount": 235,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -542,7 +600,7 @@
       "latestReleaseTag": "1.5.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 88239557,
+      "downloadCount": 88273125,
       "dailyStars": 256,
       "trendingScore": 1216.1300048828125,
       "popularityScore": 176686.0,
@@ -566,6 +624,71 @@
         "linux": {
           "tag": "1.5.3",
           "publishedAt": "2026-11-09T09:43:52Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 336920522,
+      "name": "Atlas",
+      "fullName": "Atlas-OS/Atlas",
+      "owner": {
+        "login": "Atlas-OS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78708182?v=4"
+      },
+      "description": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Atlas-OS/Atlas",
+      "stargazersCount": 22437,
+      "forksCount": 799,
+      "openIssuesCount": 28,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "PowerShell",
+      "topics": [
+        "atlas",
+        "atlasos",
+        "debloat",
+        "fps",
+        "gaming",
+        "latency",
+        "open-source",
+        "performance",
+        "privacy",
+        "security",
+        "tweaks",
+        "windows"
+      ],
+      "topicCodes": [
+        "privacy",
+        "security"
+      ],
+      "releasesUrl": "https://github.com/Atlas-OS/Atlas/releases",
+      "updatedAt": "2026-12-05 02:11:37+00",
+      "createdAt": "2021-02-08 00:26:23+00",
+      "pushedAt": "2026-12-01 23:48:07+00",
+      "latestReleaseDate": "2026-11-27 14:48:00+00",
+      "latestReleaseTag": "0.6.2",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 1100586,
+      "dailyStars": 14,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "0.6.2",
+          "publishedAt": "2026-11-27T14:48:00Z"
         }
       },
       "source_host": null,
@@ -647,8 +770,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/obsproject/obs-studio",
-      "stargazersCount": 80541,
-      "forksCount": 11476,
+      "stargazersCount": 80550,
+      "forksCount": 11477,
       "openIssuesCount": 1226,
       "licenseSpdxId": "GPL-2.0",
       "licenseName": "GNU General Public License v2.0",
@@ -679,7 +802,7 @@
       "latestReleaseTag": "33.0.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 104484213,
+      "downloadCount": 104489623,
       "dailyStars": 51,
       "trendingScore": 346.6199951171875,
       "popularityScore": 103449.0,
@@ -699,63 +822,6 @@
         "linux": {
           "tag": "33.0.3",
           "publishedAt": "2026-11-22T02:06:35Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 172953845,
-      "name": "code-server",
-      "fullName": "coder/code-server",
-      "owner": {
-        "login": "coder",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/95932066?v=4"
-      },
-      "description": "VS Code in the browser",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/coder/code-server",
-      "stargazersCount": 80035,
-      "forksCount": 6938,
-      "openIssuesCount": 152,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "browser-ide",
-        "dev-tools",
-        "development-environment",
-        "ide",
-        "remote-work",
-        "vscode",
-        "vscode-remote"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/coder/code-server/releases",
-      "updatedAt": "2026-12-05 02:07:48+00",
-      "createdAt": "2019-02-27 16:50:41+00",
-      "pushedAt": "2026-12-05 01:24:27+00",
-      "latestReleaseDate": "2026-11-20 19:06:43+00",
-      "latestReleaseTag": "v4.146.0",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 14578392,
-      "dailyStars": 20,
-      "trendingScore": 564.219970703125,
-      "popularityScore": 93911.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "linux": {
-          "tag": "v4.146.0",
-          "publishedAt": "2026-11-20T19:06:43Z"
         }
       },
       "source_host": null,
@@ -815,6 +881,63 @@
         "windows": {
           "tag": "2026.11.23",
           "publishedAt": "2026-11-23T23:49:56Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 172953845,
+      "name": "code-server",
+      "fullName": "coder/code-server",
+      "owner": {
+        "login": "coder",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/95932066?v=4"
+      },
+      "description": "VS Code in the browser",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/coder/code-server",
+      "stargazersCount": 80035,
+      "forksCount": 6938,
+      "openIssuesCount": 152,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "browser-ide",
+        "dev-tools",
+        "development-environment",
+        "ide",
+        "remote-work",
+        "vscode",
+        "vscode-remote"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/coder/code-server/releases",
+      "updatedAt": "2026-12-05 02:07:48+00",
+      "createdAt": "2019-02-27 16:50:41+00",
+      "pushedAt": "2026-12-05 01:24:27+00",
+      "latestReleaseDate": "2026-11-20 19:06:43+00",
+      "latestReleaseTag": "v4.146.0",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 14578392,
+      "dailyStars": 20,
+      "trendingScore": 564.219970703125,
+      "popularityScore": 93911.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v4.146.0",
+          "publishedAt": "2026-11-20T19:06:43Z"
         }
       },
       "source_host": null,
@@ -883,69 +1006,6 @@
         "linux": {
           "tag": "v2.11.9",
           "publishedAt": "2026-11-05T01:30:24Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 77213120,
-      "name": "tabby",
-      "fullName": "Eugeny/tabby",
-      "owner": {
-        "login": "Eugeny",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/161476?v=4"
-      },
-      "description": "A terminal for a more modern age",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Eugeny/tabby",
-      "stargazersCount": 75706,
-      "forksCount": 4371,
-      "openIssuesCount": 2741,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "serial",
-        "ssh-client",
-        "telnet-client",
-        "terminal",
-        "terminal-emulators"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/Eugeny/tabby/releases",
-      "updatedAt": "2026-12-05 02:07:33+00",
-      "createdAt": "2016-12-23 09:06:10+00",
-      "pushedAt": "2026-12-04 04:02:43+00",
-      "latestReleaseDate": "2026-10-07 06:43:54+00",
-      "latestReleaseTag": "v1.0.238",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 20729130,
-      "dailyStars": 13,
-      "trendingScore": 416.7699890136719,
-      "popularityScore": 84448.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v1.0.238",
-          "publishedAt": "2026-10-07T06:43:54Z"
-        },
-        "macos": {
-          "tag": "v1.0.238",
-          "publishedAt": "2026-10-07T06:43:54Z"
-        },
-        "linux": {
-          "tag": "v1.0.238",
-          "publishedAt": "2026-10-07T06:43:54Z"
         }
       },
       "source_host": null,
@@ -1072,6 +1132,69 @@
         "linux": {
           "tag": "v2.1.7",
           "publishedAt": "2026-10-21T06:09:14Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 77213120,
+      "name": "tabby",
+      "fullName": "Eugeny/tabby",
+      "owner": {
+        "login": "Eugeny",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161476?v=4"
+      },
+      "description": "A terminal for a more modern age",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Eugeny/tabby",
+      "stargazersCount": 75706,
+      "forksCount": 4371,
+      "openIssuesCount": 2741,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "serial",
+        "ssh-client",
+        "telnet-client",
+        "terminal",
+        "terminal-emulators"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/Eugeny/tabby/releases",
+      "updatedAt": "2026-12-05 02:07:33+00",
+      "createdAt": "2016-12-23 09:06:10+00",
+      "pushedAt": "2026-12-04 04:02:43+00",
+      "latestReleaseDate": "2026-10-07 06:43:54+00",
+      "latestReleaseTag": "v1.0.238",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 20729130,
+      "dailyStars": 13,
+      "trendingScore": 416.7699890136719,
+      "popularityScore": 84448.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.238",
+          "publishedAt": "2026-10-07T06:43:54Z"
+        },
+        "macos": {
+          "tag": "v1.0.238",
+          "publishedAt": "2026-10-07T06:43:54Z"
+        },
+        "linux": {
+          "tag": "v1.0.238",
+          "publishedAt": "2026-10-07T06:43:54Z"
         }
       },
       "source_host": null,
@@ -1208,6 +1331,77 @@
         "linux": {
           "tag": "0.15.1",
           "publishedAt": "2026-11-15T11:08:51Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 162279822,
+      "name": "Motrix",
+      "fullName": "agalwood/Motrix",
+      "owner": {
+        "login": "agalwood",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1032175?v=4"
+      },
+      "description": "A full-featured download manager.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/agalwood/Motrix",
+      "stargazersCount": 59207,
+      "forksCount": 5195,
+      "openIssuesCount": 164,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "aria2",
+        "bt",
+        "download",
+        "electron",
+        "linux",
+        "mac",
+        "macos",
+        "magnet",
+        "motrix",
+        "torrent",
+        "windows"
+      ],
+      "topicCodes": [
+        "networking"
+      ],
+      "releasesUrl": "https://github.com/agalwood/Motrix/releases",
+      "updatedAt": "2026-12-05 02:48:20+00",
+      "createdAt": "2018-12-18 11:45:05+00",
+      "pushedAt": "2026-12-05 04:48:48+00",
+      "latestReleaseDate": "2026-12-02 17:30:16+00",
+      "latestReleaseTag": "v2.5.2",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 23573002,
+      "dailyStars": 41,
+      "trendingScore": 415.95001220703125,
+      "popularityScore": 69563.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.5.2",
+          "publishedAt": "2026-12-02T17:30:16Z"
+        },
+        "macos": {
+          "tag": "v2.5.2",
+          "publishedAt": "2026-12-02T17:30:16Z"
+        },
+        "linux": {
+          "tag": "v2.5.2",
+          "publishedAt": "2026-12-02T17:30:16Z"
         }
       },
       "source_host": null,
@@ -1465,77 +1659,6 @@
         "linux": {
           "tag": "v1.76.0",
           "publishedAt": "2026-11-06T16:29:59Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 162279822,
-      "name": "Motrix",
-      "fullName": "agalwood/Motrix",
-      "owner": {
-        "login": "agalwood",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1032175?v=4"
-      },
-      "description": "A full-featured download manager.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/agalwood/Motrix",
-      "stargazersCount": 59207,
-      "forksCount": 5195,
-      "openIssuesCount": 164,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "aria2",
-        "bt",
-        "download",
-        "electron",
-        "linux",
-        "mac",
-        "macos",
-        "magnet",
-        "motrix",
-        "torrent",
-        "windows"
-      ],
-      "topicCodes": [
-        "networking"
-      ],
-      "releasesUrl": "https://github.com/agalwood/Motrix/releases",
-      "updatedAt": "2026-12-05 02:48:20+00",
-      "createdAt": "2018-12-18 11:45:05+00",
-      "pushedAt": "2026-12-05 04:48:48+00",
-      "latestReleaseDate": "2026-12-02 17:30:16+00",
-      "latestReleaseTag": "v2.5.2",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 23573002,
-      "dailyStars": 41,
-      "trendingScore": 415.95001220703125,
-      "popularityScore": 69563.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v2.5.2",
-          "publishedAt": "2026-12-02T17:30:16Z"
-        },
-        "macos": {
-          "tag": "v2.5.2",
-          "publishedAt": "2026-12-02T17:30:16Z"
-        },
-        "linux": {
-          "tag": "v2.5.2",
-          "publishedAt": "2026-12-02T17:30:16Z"
         }
       },
       "source_host": null,
@@ -1819,9 +1942,9 @@
       "description": "一个基于 Electron 的音乐软件",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/lyswhut/lx-music-desktop",
-      "stargazersCount": 56005,
-      "forksCount": 7187,
-      "openIssuesCount": 1334,
+      "stargazersCount": 56032,
+      "forksCount": 7192,
+      "openIssuesCount": 1337,
       "licenseSpdxId": "Apache-2.0",
       "licenseName": "Apache License 2.0",
       "license": {
@@ -1846,7 +1969,7 @@
       "latestReleaseTag": "v2.12.7",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 45671156,
+      "downloadCount": 45697913,
       "dailyStars": 39,
       "trendingScore": 419.6499938964844,
       "popularityScore": 70379.0,
@@ -1866,6 +1989,62 @@
         "linux": {
           "tag": "v2.12.7",
           "publishedAt": "2026-11-28T04:41:06Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 500093,
+      "name": "winsw",
+      "fullName": "winsw/winsw",
+      "owner": {
+        "login": "winsw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62598626?v=4"
+      },
+      "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
+      "defaultBranch": "v3",
+      "htmlUrl": "https://github.com/winsw/winsw",
+      "stargazersCount": 14480,
+      "forksCount": 1719,
+      "openIssuesCount": 217,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "dotnet",
+        "hacktoberfest",
+        "nuget",
+        "windows-service",
+        "windows-service-wrapper"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/winsw/winsw/releases",
+      "updatedAt": "2026-12-03 12:14:49+00",
+      "createdAt": "2010-02-03 02:49:39+00",
+      "pushedAt": "2026-12-01 10:22:06+00",
+      "latestReleaseDate": "2026-11-29 18:34:25+00",
+      "latestReleaseTag": "v2.14.2",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 10101588,
+      "dailyStars": 4,
+      "trendingScore": 73.0999984741211,
+      "popularityScore": 17918.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.14.2",
+          "publishedAt": "2026-11-29T18:34:25Z"
         }
       },
       "source_host": null,
@@ -2010,9 +2189,9 @@
       "description": "GitHub’s official command line tool",
       "defaultBranch": "trunk",
       "htmlUrl": "https://github.com/cli/cli",
-      "stargazersCount": 47498,
-      "forksCount": 9515,
-      "openIssuesCount": 1152,
+      "stargazersCount": 47522,
+      "forksCount": 9519,
+      "openIssuesCount": 1162,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -2028,14 +2207,14 @@
       ],
       "topicCodes": [],
       "releasesUrl": "https://github.com/cli/cli/releases",
-      "updatedAt": "2026-12-05 02:32:39+00",
+      "updatedAt": "2026-12-05 19:54:50+00",
       "createdAt": "2019-10-03 15:24:53+00",
-      "pushedAt": "2026-12-05 02:25:36+00",
+      "pushedAt": "2026-12-05 19:27:45+00",
       "latestReleaseDate": "2026-12-04 00:13:44+00",
       "latestReleaseTag": "v2.106.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 169496579,
+      "downloadCount": 169866904,
       "dailyStars": 0,
       "trendingScore": 371.9599914550781,
       "popularityScore": 63567.0,
@@ -2141,9 +2320,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ClickHouse/ClickHouse",
-      "stargazersCount": 51367,
-      "forksCount": 9374,
-      "openIssuesCount": 10305,
+      "stargazersCount": 51380,
+      "forksCount": 9382,
+      "openIssuesCount": 10417,
       "licenseSpdxId": "Apache-2.0",
       "licenseName": "Apache License 2.0",
       "license": {
@@ -2175,14 +2354,14 @@
         "self-hosted"
       ],
       "releasesUrl": "https://github.com/ClickHouse/ClickHouse/releases",
-      "updatedAt": "2026-12-05 02:43:12+00",
+      "updatedAt": "2026-12-05 14:59:28+00",
       "createdAt": "2016-06-02 08:28:18+00",
-      "pushedAt": "2026-12-05 02:44:03+00",
-      "latestReleaseDate": "2026-12-04 14:11:41+00",
+      "pushedAt": "2026-12-05 19:59:20+00",
+      "latestReleaseDate": "2026-12-05 14:23:00+00",
       "latestReleaseTag": "v26.10.17.2-stable",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 14424577,
+      "downloadCount": 14440446,
       "dailyStars": 31,
       "trendingScore": 283.75,
       "popularityScore": 70115.0,
@@ -2192,8 +2371,8 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "linux": {
-          "tag": "v26.11.10.7-stable",
-          "publishedAt": "2026-12-04T14:11:41Z"
+          "tag": "v26.11.11.13-stable",
+          "publishedAt": "2026-12-05T14:23:00Z"
         }
       },
       "source_host": null,
@@ -2327,9 +2506,9 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/logseq/logseq",
-      "stargazersCount": 45796,
+      "stargazersCount": 45797,
       "forksCount": 2894,
-      "openIssuesCount": 943,
+      "openIssuesCount": 951,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -2354,14 +2533,14 @@
         "notes"
       ],
       "releasesUrl": "https://github.com/logseq/logseq/releases",
-      "updatedAt": "2026-12-05 02:03:26+00",
+      "updatedAt": "2026-12-05 19:49:14+00",
       "createdAt": "2020-05-23 00:06:06+00",
-      "pushedAt": "2026-12-05 16:20:07+00",
+      "pushedAt": "2026-12-05 20:49:12+00",
       "latestReleaseDate": "2026-12-04 15:04:03+00",
       "latestReleaseTag": "2.0.4",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 99308915,
+      "downloadCount": 99335305,
       "dailyStars": 6,
       "trendingScore": 392.20001220703125,
       "popularityScore": 47679.0,
@@ -2458,57 +2637,72 @@
       "rating": null
     },
     {
-      "id": 8859474,
-      "name": "jadx",
-      "fullName": "skylot/jadx",
+      "id": 235901813,
+      "name": "posthog",
+      "fullName": "PostHog/posthog",
       "owner": {
-        "login": "skylot",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/118523?v=4"
+        "login": "PostHog",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/60330232?v=4"
       },
-      "description": "Dex to Java decompiler",
+      "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/skylot/jadx",
-      "stargazersCount": 52174,
-      "forksCount": 5997,
-      "openIssuesCount": 483,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
+      "htmlUrl": "https://github.com/PostHog/posthog",
+      "stargazersCount": 41384,
+      "forksCount": 3780,
+      "openIssuesCount": 3768,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
       "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
+        "spdxId": "NOASSERTION",
+        "name": "Other"
       },
-      "language": "Java",
+      "language": "Python",
       "topics": [
-        "android",
-        "decompiler",
-        "dex",
-        "java"
+        "ab-testing",
+        "ai-analytics",
+        "analytics",
+        "cdp",
+        "data-warehouse",
+        "experiments",
+        "feature-flags",
+        "javascript",
+        "product-analytics",
+        "python",
+        "react",
+        "session-replay",
+        "surveys",
+        "typescript",
+        "web-analytics"
       ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/skylot/jadx/releases",
-      "updatedAt": "2026-12-05 02:47:14+00",
-      "createdAt": "2013-03-18 17:08:21+00",
-      "pushedAt": "2026-11-25 22:02:06+00",
-      "latestReleaseDate": "2026-11-18 20:44:35+00",
-      "latestReleaseTag": "v1.5.7",
+      "releasesUrl": "https://github.com/PostHog/posthog/releases",
+      "updatedAt": "2026-12-05 17:54:23+00",
+      "createdAt": "2020-01-23 22:46:58+00",
+      "pushedAt": "2026-12-05 19:55:51+00",
+      "latestReleaseDate": "2026-12-04 16:41:05+00",
+      "latestReleaseTag": "hobby-latest",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 7628826,
-      "dailyStars": 15,
-      "trendingScore": 208.3300018310547,
-      "popularityScore": 64168.0,
+      "downloadCount": 22677752,
+      "dailyStars": 33,
+      "trendingScore": null,
+      "popularityScore": null,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
+      "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v1.5.7",
-          "publishedAt": "2026-11-18T20:44:35Z"
+          "tag": "desktop-v0.61.1180",
+          "publishedAt": "2026-12-03T03:36:56Z"
         },
         "macos": {
-          "tag": "v1.5.7",
-          "publishedAt": "2026-11-18T20:44:35Z"
+          "tag": "desktop-v0.61.1180",
+          "publishedAt": "2026-12-03T03:36:56Z"
+        },
+        "linux": {
+          "tag": "desktop-v0.61.1180",
+          "publishedAt": "2026-12-03T03:36:56Z"
         }
       },
       "source_host": null,
@@ -2516,50 +2710,53 @@
       "rating": null
     },
     {
-      "id": 75821432,
-      "name": "llvm-project",
-      "fullName": "llvm/llvm-project",
+      "id": 33263118,
+      "name": "uBlock",
+      "fullName": "gorhill/uBlock",
       "owner": {
-        "login": "llvm",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/17149993?v=4"
+        "login": "gorhill",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/585534?v=4"
       },
-      "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/llvm/llvm-project",
-      "stargazersCount": 41714,
-      "forksCount": 19978,
-      "openIssuesCount": 43537,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
+      "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/gorhill/uBlock",
+      "stargazersCount": 69867,
+      "forksCount": 4466,
+      "openIssuesCount": 15,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
       "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
-      "language": "LLVM",
-      "topics": [],
+      "language": "JavaScript",
+      "topics": [
+        "blocker",
+        "browser-extension",
+        "chromium",
+        "firefox",
+        "javascript",
+        "ublock",
+        "ublock-origin"
+      ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/llvm/llvm-project/releases",
-      "updatedAt": "2026-12-05 01:40:26+00",
-      "createdAt": "2016-12-07 09:39:33+00",
-      "pushedAt": "2026-12-05 02:25:54+00",
-      "latestReleaseDate": "2026-12-02 02:35:09+00",
-      "latestReleaseTag": "llvmorg-23.1.2",
+      "releasesUrl": "https://github.com/gorhill/uBlock/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-11-30 14:14:42+00",
+      "latestReleaseDate": "2026-11-27 13:57:47+00",
+      "latestReleaseTag": "1.77.4",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 107920522,
-      "dailyStars": 32,
+      "downloadCount": 4703848,
+      "dailyStars": 0,
       "trendingScore": null,
       "popularityScore": null,
       "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
+      "hasInstallersWindows": false,
       "hasInstallersMacos": false,
       "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "llvmorg-23.1.7",
-          "publishedAt": "2026-12-02T02:35:09Z"
-        }
-      },
+      "platformReleases": null,
       "source_host": null,
       "available_on": [],
       "rating": null
@@ -2637,72 +2834,48 @@
       "rating": null
     },
     {
-      "id": 235901813,
-      "name": "posthog",
-      "fullName": "PostHog/posthog",
+      "id": 75821432,
+      "name": "llvm-project",
+      "fullName": "llvm/llvm-project",
       "owner": {
-        "login": "PostHog",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/60330232?v=4"
+        "login": "llvm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17149993?v=4"
       },
-      "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/PostHog/posthog",
-      "stargazersCount": 41372,
-      "forksCount": 3777,
-      "openIssuesCount": 3755,
+      "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/llvm/llvm-project",
+      "stargazersCount": 41714,
+      "forksCount": 19978,
+      "openIssuesCount": 43537,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
       "license": {
         "spdxId": "NOASSERTION",
         "name": "Other"
       },
-      "language": "Python",
-      "topics": [
-        "ab-testing",
-        "ai-analytics",
-        "analytics",
-        "cdp",
-        "data-warehouse",
-        "experiments",
-        "feature-flags",
-        "javascript",
-        "product-analytics",
-        "python",
-        "react",
-        "session-replay",
-        "surveys",
-        "typescript",
-        "web-analytics"
-      ],
+      "language": "LLVM",
+      "topics": [],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/PostHog/posthog/releases",
-      "updatedAt": "2026-12-05 02:44:25+00",
-      "createdAt": "2020-01-23 22:46:58+00",
-      "pushedAt": "2026-12-05 03:03:10+00",
-      "latestReleaseDate": "2026-12-04 16:41:05+00",
-      "latestReleaseTag": "hobby-latest",
+      "releasesUrl": "https://github.com/llvm/llvm-project/releases",
+      "updatedAt": "2026-12-05 01:40:26+00",
+      "createdAt": "2016-12-07 09:39:33+00",
+      "pushedAt": "2026-12-05 02:25:54+00",
+      "latestReleaseDate": "2026-12-02 02:35:09+00",
+      "latestReleaseTag": "llvmorg-23.1.2",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 22636761,
-      "dailyStars": 33,
+      "downloadCount": 107920522,
+      "dailyStars": 32,
       "trendingScore": null,
       "popularityScore": null,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "windows": {
-          "tag": "desktop-v0.61.1180",
-          "publishedAt": "2026-12-03T03:36:56Z"
-        },
-        "macos": {
-          "tag": "desktop-v0.61.1180",
-          "publishedAt": "2026-12-03T03:36:56Z"
-        },
-        "linux": {
-          "tag": "desktop-v0.61.1180",
-          "publishedAt": "2026-12-03T03:36:56Z"
+          "tag": "llvmorg-23.1.7",
+          "publishedAt": "2026-12-02T02:35:09Z"
         }
       },
       "source_host": null,
@@ -2720,9 +2893,9 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/TeamNewPipe/NewPipe",
-      "stargazersCount": 41150,
-      "forksCount": 4068,
-      "openIssuesCount": 1449,
+      "stargazersCount": 41162,
+      "forksCount": 4072,
+      "openIssuesCount": 1447,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -2749,12 +2922,12 @@
       "releasesUrl": "https://github.com/TeamNewPipe/NewPipe/releases",
       "updatedAt": "2026-11-13 01:05:15+00",
       "createdAt": "2015-09-03 23:39:26+00",
-      "pushedAt": "2026-12-04 13:29:47+00",
+      "pushedAt": "2026-12-05 16:16:13+00",
       "latestReleaseDate": "2026-11-10 09:52:10+00",
       "latestReleaseTag": "v0.29.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 18994664,
+      "downloadCount": 18996258,
       "dailyStars": 20,
       "trendingScore": 229.0,
       "popularityScore": 44938.0,
@@ -2768,58 +2941,6 @@
           "publishedAt": "2026-11-10T09:52:10Z"
         }
       },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 33263118,
-      "name": "uBlock",
-      "fullName": "gorhill/uBlock",
-      "owner": {
-        "login": "gorhill",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/585534?v=4"
-      },
-      "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/gorhill/uBlock",
-      "stargazersCount": 69867,
-      "forksCount": 4466,
-      "openIssuesCount": 15,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "JavaScript",
-      "topics": [
-        "blocker",
-        "browser-extension",
-        "chromium",
-        "firefox",
-        "javascript",
-        "ublock",
-        "ublock-origin"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/gorhill/uBlock/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-11-30 14:14:42+00",
-      "latestReleaseDate": "2026-11-27 13:57:47+00",
-      "latestReleaseTag": "1.77.4",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 4703848,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": null,
       "source_host": null,
       "available_on": [],
       "rating": null
@@ -2881,6 +3002,141 @@
           "publishedAt": "2026-12-01T11:44:16Z"
         }
       },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 438803890,
+      "name": "Sunshine",
+      "fullName": "SunshineStream/Sunshine",
+      "owner": {
+        "login": "SunshineStream",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/96252163?v=4"
+      },
+      "description": "Self-hosted game stream host for Moonlight.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SunshineStream/Sunshine",
+      "stargazersCount": 44401,
+      "forksCount": 2520,
+      "openIssuesCount": 184,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "C++",
+      "topics": [
+        "game-stream",
+        "game-streaming",
+        "game-streaming-server",
+        "geforce-experience",
+        "moonlight",
+        "remote-desktop"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/SunshineStream/Sunshine/releases",
+      "updatedAt": "2026-12-05 01:08:47+00",
+      "createdAt": "2021-12-15 23:38:57+00",
+      "pushedAt": "2026-12-05 18:24:58+00",
+      "latestReleaseDate": "2026-09-15 01:17:17+00",
+      "latestReleaseTag": "v2026.914.233613",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 8705599,
+      "dailyStars": 59,
+      "trendingScore": 504.75,
+      "popularityScore": 49380.0,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.914.233613",
+          "publishedAt": "2026-09-15T01:17:17Z"
+        },
+        "windows": {
+          "tag": "v2026.914.233613",
+          "publishedAt": "2026-09-15T01:17:17Z"
+        },
+        "macos": {
+          "tag": "v2026.914.233613",
+          "publishedAt": "2026-09-15T01:17:17Z"
+        },
+        "linux": {
+          "tag": "v2026.914.233613",
+          "publishedAt": "2026-09-15T01:17:17Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 307843105,
+      "name": "Win11Debloat",
+      "fullName": "Raphire/Win11Debloat",
+      "owner": {
+        "login": "Raphire",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9938813?v=4"
+      },
+      "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Raphire/Win11Debloat",
+      "stargazersCount": 64129,
+      "forksCount": 2869,
+      "openIssuesCount": 35,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "PowerShell",
+      "topics": [
+        "automated",
+        "bloatware",
+        "bloatware-removal",
+        "cleanup",
+        "cli",
+        "debloat",
+        "debloater",
+        "interactive",
+        "optimize",
+        "powershell",
+        "powershell-script",
+        "privacy",
+        "ps1",
+        "registry-tweaks",
+        "tweaks",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows10",
+        "windows11"
+      ],
+      "topicCodes": [
+        "privacy"
+      ],
+      "releasesUrl": "https://github.com/Raphire/Win11Debloat/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-11-15 16:27:00+00",
+      "latestReleaseDate": "2026-10-31 00:58:26+00",
+      "latestReleaseTag": "2026.10.30",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 4755701,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": null,
       "source_host": null,
       "available_on": [],
       "rating": null
@@ -2954,67 +3210,52 @@
       "rating": null
     },
     {
-      "id": 438803890,
-      "name": "Sunshine",
-      "fullName": "SunshineStream/Sunshine",
+      "id": 186024298,
+      "name": "nushell",
+      "fullName": "nushell/nushell",
       "owner": {
-        "login": "SunshineStream",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/96252163?v=4"
+        "login": "nushell",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50749515?v=4"
       },
-      "description": "Self-hosted game stream host for Moonlight.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/SunshineStream/Sunshine",
-      "stargazersCount": 44354,
-      "forksCount": 2513,
-      "openIssuesCount": 183,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
+      "description": "A new type of shell",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nushell/nushell",
+      "stargazersCount": 41302,
+      "forksCount": 2379,
+      "openIssuesCount": 699,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
       "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
+        "spdxId": "MIT",
+        "name": "MIT License"
       },
-      "language": "C++",
+      "language": "Rust",
       "topics": [
-        "game-stream",
-        "game-streaming",
-        "game-streaming-server",
-        "geforce-experience",
-        "moonlight",
-        "remote-desktop"
+        "nushell",
+        "rust",
+        "shell"
       ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/SunshineStream/Sunshine/releases",
-      "updatedAt": "2026-12-05 01:08:47+00",
-      "createdAt": "2021-12-15 23:38:57+00",
-      "pushedAt": "2026-12-04 14:21:16+00",
-      "latestReleaseDate": "2026-09-15 01:17:17+00",
-      "latestReleaseTag": "v2026.914.233613",
+      "releasesUrl": "https://github.com/nushell/nushell/releases",
+      "updatedAt": "2026-12-05 01:59:46+00",
+      "createdAt": "2019-05-10 16:59:42+00",
+      "pushedAt": "2026-12-04 18:20:05+00",
+      "latestReleaseDate": "2026-11-10 00:39:45+00",
+      "latestReleaseTag": "0.117.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 8685788,
-      "dailyStars": 59,
-      "trendingScore": 504.75,
-      "popularityScore": 49380.0,
-      "hasInstallersAndroid": true,
+      "downloadCount": 8952593,
+      "dailyStars": 42,
+      "trendingScore": null,
+      "popularityScore": 46060.0,
+      "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
       "platformReleases": {
-        "android": {
-          "tag": "v2026.914.233613",
-          "publishedAt": "2026-09-15T01:17:17Z"
-        },
         "windows": {
-          "tag": "v2026.914.233613",
-          "publishedAt": "2026-09-15T01:17:17Z"
-        },
-        "macos": {
-          "tag": "v2026.914.233613",
-          "publishedAt": "2026-09-15T01:17:17Z"
-        },
-        "linux": {
-          "tag": "v2026.914.233613",
-          "publishedAt": "2026-09-15T01:17:17Z"
+          "tag": "0.117.0",
+          "publishedAt": "2026-11-10T00:39:45Z"
         }
       },
       "source_host": null,
@@ -3094,126 +3335,6 @@
       "rating": null
     },
     {
-      "id": 186024298,
-      "name": "nushell",
-      "fullName": "nushell/nushell",
-      "owner": {
-        "login": "nushell",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50749515?v=4"
-      },
-      "description": "A new type of shell",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/nushell/nushell",
-      "stargazersCount": 41302,
-      "forksCount": 2379,
-      "openIssuesCount": 699,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "Rust",
-      "topics": [
-        "nushell",
-        "rust",
-        "shell"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/nushell/nushell/releases",
-      "updatedAt": "2026-12-05 01:59:46+00",
-      "createdAt": "2019-05-10 16:59:42+00",
-      "pushedAt": "2026-12-04 18:20:05+00",
-      "latestReleaseDate": "2026-11-10 00:39:45+00",
-      "latestReleaseTag": "0.117.0",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 8952593,
-      "dailyStars": 42,
-      "trendingScore": null,
-      "popularityScore": 46060.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "0.117.0",
-          "publishedAt": "2026-11-10T00:39:45Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 307843105,
-      "name": "Win11Debloat",
-      "fullName": "Raphire/Win11Debloat",
-      "owner": {
-        "login": "Raphire",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/9938813?v=4"
-      },
-      "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Raphire/Win11Debloat",
-      "stargazersCount": 64129,
-      "forksCount": 2869,
-      "openIssuesCount": 35,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "PowerShell",
-      "topics": [
-        "automated",
-        "bloatware",
-        "bloatware-removal",
-        "cleanup",
-        "cli",
-        "debloat",
-        "debloater",
-        "interactive",
-        "optimize",
-        "powershell",
-        "powershell-script",
-        "privacy",
-        "ps1",
-        "registry-tweaks",
-        "tweaks",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows10",
-        "windows11"
-      ],
-      "topicCodes": [
-        "privacy"
-      ],
-      "releasesUrl": "https://github.com/Raphire/Win11Debloat/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-11-15 16:27:00+00",
-      "latestReleaseDate": "2026-10-31 00:58:26+00",
-      "latestReleaseTag": "2026.10.30",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 4755701,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": null,
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 72343657,
       "name": "lossless-cut",
       "fullName": "mifi/lossless-cut",
@@ -3224,9 +3345,9 @@
       "description": "The swiss army knife of lossless video/audio editing",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mifi/lossless-cut",
-      "stargazersCount": 46742,
-      "forksCount": 2408,
-      "openIssuesCount": 205,
+      "stargazersCount": 46761,
+      "forksCount": 2409,
+      "openIssuesCount": 208,
       "licenseSpdxId": "GPL-2.0",
       "licenseName": "GNU General Public License v2.0",
       "license": {
@@ -3252,12 +3373,12 @@
       "releasesUrl": "https://github.com/mifi/lossless-cut/releases",
       "updatedAt": "2026-11-12 02:19:12+00",
       "createdAt": null,
-      "pushedAt": "2026-11-25 13:50:45+00",
+      "pushedAt": "2026-12-05 18:44:09+00",
       "latestReleaseDate": "2026-10-28 06:48:01+00",
       "latestReleaseTag": "v3.70.2",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 7368720,
+      "downloadCount": 7371948,
       "dailyStars": 25,
       "trendingScore": null,
       "popularityScore": null,
@@ -3529,6 +3650,55 @@
       "rating": null
     },
     {
+      "id": 394318710,
+      "name": "ExplorerPatcher",
+      "fullName": "valinet/ExplorerPatcher",
+      "owner": {
+        "login": "valinet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6503598?v=4"
+      },
+      "description": "This project aims to enhance the working environment on Windows",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/valinet/ExplorerPatcher",
+      "stargazersCount": 34479,
+      "forksCount": 1395,
+      "openIssuesCount": 394,
+      "licenseSpdxId": "GPL-2.0",
+      "licenseName": "GNU General Public License v2.0",
+      "license": {
+        "spdxId": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
+      },
+      "language": "C",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/valinet/ExplorerPatcher/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-11-20 10:40:03+00",
+      "latestReleaseDate": "2026-11-20 10:37:08+00",
+      "latestReleaseTag": "26100.9711.71.3",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 85356401,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "26100.9711.71.3",
+          "publishedAt": "2026-11-20T10:37:08Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 45055693,
       "name": "etcher",
       "fullName": "balena-io/etcher",
@@ -3584,104 +3754,6 @@
         "linux": {
           "tag": "v2.1.9",
           "publishedAt": "2026-10-22T19:24:32Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 55626935,
-      "name": "WSL",
-      "fullName": "microsoft/WSL",
-      "owner": {
-        "login": "microsoft",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4"
-      },
-      "description": "Windows Subsystem for Linux",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/microsoft/WSL",
-      "stargazersCount": 34553,
-      "forksCount": 1909,
-      "openIssuesCount": 989,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "C++",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/microsoft/WSL/releases",
-      "updatedAt": "2026-12-05 02:22:36+00",
-      "createdAt": "2016-04-06 17:32:56+00",
-      "pushedAt": "2026-12-05 08:03:25+00",
-      "latestReleaseDate": "2026-11-03 00:06:30+00",
-      "latestReleaseTag": "3.0.5",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 44228780,
-      "dailyStars": 11,
-      "trendingScore": 197.44000244140625,
-      "popularityScore": 38368.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "3.0.5",
-          "publishedAt": "2026-11-03T00:06:30Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 394318710,
-      "name": "ExplorerPatcher",
-      "fullName": "valinet/ExplorerPatcher",
-      "owner": {
-        "login": "valinet",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6503598?v=4"
-      },
-      "description": "This project aims to enhance the working environment on Windows",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/valinet/ExplorerPatcher",
-      "stargazersCount": 34479,
-      "forksCount": 1395,
-      "openIssuesCount": 394,
-      "licenseSpdxId": "GPL-2.0",
-      "licenseName": "GNU General Public License v2.0",
-      "license": {
-        "spdxId": "GPL-2.0",
-        "name": "GNU General Public License v2.0"
-      },
-      "language": "C",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/valinet/ExplorerPatcher/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-11-20 10:40:03+00",
-      "latestReleaseDate": "2026-11-20 10:37:08+00",
-      "latestReleaseTag": "26100.9711.71.3",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 85356401,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "26100.9711.71.3",
-          "publishedAt": "2026-11-20T10:37:08Z"
         }
       },
       "source_host": null,
@@ -3745,6 +3817,55 @@
         "linux": {
           "tag": "1.143.17232",
           "publishedAt": "2026-10-28T08:54:31Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 55626935,
+      "name": "WSL",
+      "fullName": "microsoft/WSL",
+      "owner": {
+        "login": "microsoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4"
+      },
+      "description": "Windows Subsystem for Linux",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/microsoft/WSL",
+      "stargazersCount": 34553,
+      "forksCount": 1909,
+      "openIssuesCount": 989,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "C++",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/microsoft/WSL/releases",
+      "updatedAt": "2026-12-05 02:22:36+00",
+      "createdAt": "2016-04-06 17:32:56+00",
+      "pushedAt": "2026-12-05 08:03:25+00",
+      "latestReleaseDate": "2026-11-03 00:06:30+00",
+      "latestReleaseTag": "3.0.5",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 44228780,
+      "dailyStars": 11,
+      "trendingScore": 197.44000244140625,
+      "popularityScore": 38368.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "3.0.5",
+          "publishedAt": "2026-11-03T00:06:30Z"
         }
       },
       "source_host": null,
@@ -4007,7 +4128,7 @@
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/team-spotube/spotube",
-      "stargazersCount": 51177,
+      "stargazersCount": 51178,
       "forksCount": 2447,
       "openIssuesCount": 440,
       "licenseSpdxId": "AGPL-3.0",
@@ -4044,7 +4165,7 @@
       "latestReleaseTag": "v6.1.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 5598497,
+      "downloadCount": 5598869,
       "dailyStars": 31,
       "trendingScore": 492.94000244140625,
       "popularityScore": 56060.0,
@@ -4334,55 +4455,6 @@
       "rating": null
     },
     {
-      "id": 193162629,
-      "name": "Rectangle",
-      "fullName": "rxhanson/Rectangle",
-      "owner": {
-        "login": "rxhanson",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/13651296?v=4"
-      },
-      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/rxhanson/Rectangle",
-      "stargazersCount": 30400,
-      "forksCount": 1058,
-      "openIssuesCount": 27,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "Swift",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/rxhanson/Rectangle/releases",
-      "updatedAt": "2026-12-05 01:35:38+00",
-      "createdAt": "2019-06-21 21:34:53+00",
-      "pushedAt": "2026-12-02 18:39:16+00",
-      "latestReleaseDate": "2026-11-20 15:33:45+00",
-      "latestReleaseTag": "v2.0.5",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 20114707,
-      "dailyStars": 9,
-      "trendingScore": 243.27999877929688,
-      "popularityScore": 32516.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "macos": {
-          "tag": "v2.0.5",
-          "publishedAt": "2026-11-20T15:33:45Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 52729242,
       "name": "keepassxc",
       "fullName": "keepassxreboot/keepassxc",
@@ -4456,6 +4528,55 @@
       "rating": null
     },
     {
+      "id": 193162629,
+      "name": "Rectangle",
+      "fullName": "rxhanson/Rectangle",
+      "owner": {
+        "login": "rxhanson",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13651296?v=4"
+      },
+      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rxhanson/Rectangle",
+      "stargazersCount": 30400,
+      "forksCount": 1058,
+      "openIssuesCount": 27,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "Swift",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/rxhanson/Rectangle/releases",
+      "updatedAt": "2026-12-05 01:35:38+00",
+      "createdAt": "2019-06-21 21:34:53+00",
+      "pushedAt": "2026-12-02 18:39:16+00",
+      "latestReleaseDate": "2026-11-20 15:33:45+00",
+      "latestReleaseTag": "v2.0.5",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 20114707,
+      "dailyStars": 9,
+      "trendingScore": 243.27999877929688,
+      "popularityScore": 32516.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "macos": {
+          "tag": "v2.0.5",
+          "publishedAt": "2026-11-20T15:33:45Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 7190986,
       "name": "shadowsocks-android",
       "fullName": "shadowsocks/shadowsocks-android",
@@ -4491,7 +4612,7 @@
       "latestReleaseTag": "v5.3.5-nightly",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 7923067,
+      "downloadCount": 7923099,
       "dailyStars": 0,
       "trendingScore": 178.91000366210938,
       "popularityScore": 59669.0,
@@ -4520,8 +4641,8 @@
       "description": "💊 Application to use ReVanced on Android ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ReVanced/revanced-manager",
-      "stargazersCount": 30328,
-      "forksCount": 1196,
+      "stargazersCount": 30339,
+      "forksCount": 1197,
       "openIssuesCount": 240,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
@@ -4547,7 +4668,7 @@
       "latestReleaseTag": "v2.6.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 28712139,
+      "downloadCount": 28728668,
       "dailyStars": 0,
       "trendingScore": 404.489990234375,
       "popularityScore": 29605.0,
@@ -4559,6 +4680,73 @@
         "android": {
           "tag": "v2.6.0",
           "publishedAt": "2026-04-26T13:06:56Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 311241324,
+      "name": "Ehviewer_CN_SXJ",
+      "fullName": "xiaojieonly/Ehviewer_CN_SXJ",
+      "owner": {
+        "login": "xiaojieonly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49278135?v=4"
+      },
+      "description": "ehviewer，用爱发电，快乐前行",
+      "defaultBranch": "BiLi_PC_Gamer",
+      "htmlUrl": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
+      "stargazersCount": 29982,
+      "forksCount": 805,
+      "openIssuesCount": 561,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "C",
+      "topics": [
+        "android",
+        "apk",
+        "c",
+        "cartoon",
+        "chinese",
+        "comics",
+        "e-hentai",
+        "ehviewer",
+        "exhentai",
+        "hentai",
+        "hentai-downloader",
+        "hentai-viwer",
+        "html5",
+        "java",
+        "screenshot"
+      ],
+      "topicCodes": [
+        "reader"
+      ],
+      "releasesUrl": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases",
+      "updatedAt": "2026-04-17 03:45:56+00",
+      "createdAt": "2020-11-09 06:14:31+00",
+      "pushedAt": "2026-12-01 17:25:36+00",
+      "latestReleaseDate": "2026-12-01 17:15:24+00",
+      "latestReleaseTag": "2.0.2.9",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 19115073,
+      "dailyStars": 61,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "2.0.2.9",
+          "publishedAt": "2026-12-01T17:15:24Z"
         }
       },
       "source_host": null,
@@ -4620,73 +4808,6 @@
       "rating": null
     },
     {
-      "id": 311241324,
-      "name": "Ehviewer_CN_SXJ",
-      "fullName": "xiaojieonly/Ehviewer_CN_SXJ",
-      "owner": {
-        "login": "xiaojieonly",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/49278135?v=4"
-      },
-      "description": "ehviewer，用爱发电，快乐前行",
-      "defaultBranch": "BiLi_PC_Gamer",
-      "htmlUrl": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
-      "stargazersCount": 29968,
-      "forksCount": 805,
-      "openIssuesCount": 561,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "C",
-      "topics": [
-        "android",
-        "apk",
-        "c",
-        "cartoon",
-        "chinese",
-        "comics",
-        "e-hentai",
-        "ehviewer",
-        "exhentai",
-        "hentai",
-        "hentai-downloader",
-        "hentai-viwer",
-        "html5",
-        "java",
-        "screenshot"
-      ],
-      "topicCodes": [
-        "reader"
-      ],
-      "releasesUrl": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases",
-      "updatedAt": "2026-04-17 03:45:56+00",
-      "createdAt": "2020-11-09 06:14:31+00",
-      "pushedAt": "2026-12-01 17:25:36+00",
-      "latestReleaseDate": "2026-12-01 17:15:24+00",
-      "latestReleaseTag": "2.0.2.9",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 19108224,
-      "dailyStars": 61,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "2.0.2.9",
-          "publishedAt": "2026-12-01T17:15:24Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 21331090,
       "name": "GDevelop",
       "fullName": "4ian/GDevelop",
@@ -4697,9 +4818,9 @@
       "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/4ian/GDevelop",
-      "stargazersCount": 29560,
-      "forksCount": 1702,
-      "openIssuesCount": 662,
+      "stargazersCount": 29658,
+      "forksCount": 1707,
+      "openIssuesCount": 668,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
       "license": {
@@ -4730,14 +4851,14 @@
       ],
       "topicCodes": [],
       "releasesUrl": "https://github.com/4ian/GDevelop/releases",
-      "updatedAt": "2026-10-13 19:56:11+00",
+      "updatedAt": "2026-12-05 19:50:05+00",
       "createdAt": "2014-06-29 19:58:38+00",
-      "pushedAt": "2026-12-02 16:11:46+00",
+      "pushedAt": "2026-12-05 19:07:34+00",
       "latestReleaseDate": "2026-12-02 16:07:15+00",
       "latestReleaseTag": "v5.6.288",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 24708992,
+      "downloadCount": 24838451,
       "dailyStars": 81,
       "trendingScore": null,
       "popularityScore": null,
@@ -4879,6 +5000,70 @@
       "rating": null
     },
     {
+      "id": 2312977,
+      "name": "SwitchHosts",
+      "fullName": "oldj/SwitchHosts",
+      "owner": {
+        "login": "oldj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/416130?v=4"
+      },
+      "description": "Switch hosts quickly!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/oldj/SwitchHosts",
+      "stargazersCount": 27504,
+      "forksCount": 2691,
+      "openIssuesCount": 397,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "electron",
+        "hosts",
+        "hostseditor",
+        "hostsfile",
+        "switch-hosts",
+        "switchhosts"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/oldj/SwitchHosts/releases",
+      "updatedAt": "2026-10-06 00:52:00+00",
+      "createdAt": "2011-09-02 09:38:09+00",
+      "pushedAt": "2026-12-02 02:10:58+00",
+      "latestReleaseDate": "2026-10-20 14:03:04+00",
+      "latestReleaseTag": "v5.0.3",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 13703482,
+      "dailyStars": 1,
+      "trendingScore": 114.91999816894531,
+      "popularityScore": 32629.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v5.0.3",
+          "publishedAt": "2026-10-20T14:03:04Z"
+        },
+        "macos": {
+          "tag": "v5.0.3",
+          "publishedAt": "2026-10-20T14:03:04Z"
+        },
+        "linux": {
+          "tag": "v5.0.3",
+          "publishedAt": "2026-10-20T14:03:04Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 15315789,
       "name": "Wox",
       "fullName": "Wox-launcher/Wox",
@@ -4951,70 +5136,6 @@
       "rating": null
     },
     {
-      "id": 2312977,
-      "name": "SwitchHosts",
-      "fullName": "oldj/SwitchHosts",
-      "owner": {
-        "login": "oldj",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/416130?v=4"
-      },
-      "description": "Switch hosts quickly!",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/oldj/SwitchHosts",
-      "stargazersCount": 27504,
-      "forksCount": 2691,
-      "openIssuesCount": 397,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
-      "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "electron",
-        "hosts",
-        "hostseditor",
-        "hostsfile",
-        "switch-hosts",
-        "switchhosts"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/oldj/SwitchHosts/releases",
-      "updatedAt": "2026-10-06 00:52:00+00",
-      "createdAt": "2011-09-02 09:38:09+00",
-      "pushedAt": "2026-12-02 02:10:58+00",
-      "latestReleaseDate": "2026-10-20 14:03:04+00",
-      "latestReleaseTag": "v5.0.3",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 13703482,
-      "dailyStars": 1,
-      "trendingScore": 114.91999816894531,
-      "popularityScore": 32629.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v5.0.3",
-          "publishedAt": "2026-10-20T14:03:04Z"
-        },
-        "macos": {
-          "tag": "v5.0.3",
-          "publishedAt": "2026-10-20T14:03:04Z"
-        },
-        "linux": {
-          "tag": "v5.0.3",
-          "publishedAt": "2026-10-20T14:03:04Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 377163326,
       "name": "UniGetUI",
       "fullName": "Devolutions/UniGetUI",
@@ -5025,9 +5146,9 @@
       "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Devolutions/UniGetUI",
-      "stargazersCount": 27500,
+      "stargazersCount": 27510,
       "forksCount": 1006,
-      "openIssuesCount": 278,
+      "openIssuesCount": 279,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -5058,7 +5179,7 @@
       "latestReleaseTag": "v2026.3.6",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 19580002,
+      "downloadCount": 19601663,
       "dailyStars": 30,
       "trendingScore": 303.07000732421875,
       "popularityScore": 29491.0,
@@ -5264,63 +5385,6 @@
       "rating": null
     },
     {
-      "id": 384520418,
-      "name": "MaaAssistantArknights",
-      "fullName": "MaaAssistantArknights/MaaAssistantArknights",
-      "owner": {
-        "login": "MaaAssistantArknights",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/97677443?v=4"
-      },
-      "description": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
-      "defaultBranch": "dev-v2",
-      "htmlUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
-      "stargazersCount": 24939,
-      "forksCount": 2997,
-      "openIssuesCount": 713,
-      "licenseSpdxId": "AGPL-3.0",
-      "licenseName": "GNU Affero General Public License v3.0",
-      "license": {
-        "spdxId": "AGPL-3.0",
-        "name": "GNU Affero General Public License v3.0"
-      },
-      "language": "C++",
-      "topics": [
-        "arknights",
-        "computer-vision",
-        "maa"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases",
-      "updatedAt": "2026-12-04 22:49:51+00",
-      "createdAt": "2021-07-09 18:26:38+00",
-      "pushedAt": "2026-12-04 22:53:27+00",
-      "latestReleaseDate": "2026-12-02 13:14:57+00",
-      "latestReleaseTag": "v6.23.3",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 10373627,
-      "dailyStars": 18,
-      "trendingScore": 268.6700134277344,
-      "popularityScore": 30933.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "macos": {
-          "tag": "v6.23.3",
-          "publishedAt": "2026-12-02T13:14:57Z"
-        },
-        "linux": {
-          "tag": "v6.23.3",
-          "publishedAt": "2026-12-02T13:14:57Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 115110181,
       "name": "swc",
       "fullName": "swc-project/swc",
@@ -5382,71 +5446,56 @@
       "rating": null
     },
     {
-      "id": 72495579,
-      "name": "gitea",
-      "fullName": "go-gitea/gitea",
+      "id": 384520418,
+      "name": "MaaAssistantArknights",
+      "fullName": "MaaAssistantArknights/MaaAssistantArknights",
       "owner": {
-        "login": "go-gitea",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/12724356?v=4"
+        "login": "MaaAssistantArknights",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/97677443?v=4"
       },
-      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/go-gitea/gitea",
-      "stargazersCount": 59471,
-      "forksCount": 7466,
-      "openIssuesCount": 2219,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
+      "description": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
+      "defaultBranch": "dev-v2",
+      "htmlUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
+      "stargazersCount": 24939,
+      "forksCount": 2997,
+      "openIssuesCount": 713,
+      "licenseSpdxId": "AGPL-3.0",
+      "licenseName": "GNU Affero General Public License v3.0",
       "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
+        "spdxId": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
       },
-      "language": "Go",
+      "language": "C++",
       "topics": [
-        "bitbucket",
-        "cicd",
-        "devops",
-        "docker-registry-v2",
-        "git",
-        "git-gui",
-        "git-lfs",
-        "git-server",
-        "gitea",
-        "github",
-        "github-actions",
-        "gitlab",
-        "go",
-        "golang",
-        "hacktoberfest",
-        "maven-server",
-        "npm-registry",
-        "self-hosted",
-        "typescript",
-        "vue"
+        "arknights",
+        "computer-vision",
+        "maa"
       ],
-      "topicCodes": [
-        "self-hosted"
-      ],
-      "releasesUrl": "https://github.com/go-gitea/gitea/releases",
-      "updatedAt": "2026-12-05 02:36:50+00",
-      "createdAt": "2016-11-01 02:13:26+00",
-      "pushedAt": "2026-12-05 00:33:31+00",
-      "latestReleaseDate": "2026-11-15 19:39:47+00",
-      "latestReleaseTag": "v28.4.0",
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases",
+      "updatedAt": "2026-12-04 22:49:51+00",
+      "createdAt": "2021-07-09 18:26:38+00",
+      "pushedAt": "2026-12-04 22:53:27+00",
+      "latestReleaseDate": "2026-12-02 13:14:57+00",
+      "latestReleaseTag": "v6.23.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 2839012,
-      "dailyStars": 24,
-      "trendingScore": 322.7699890136719,
-      "popularityScore": 74403.0,
+      "downloadCount": 10373627,
+      "dailyStars": 18,
+      "trendingScore": 268.6700134277344,
+      "popularityScore": 30933.0,
       "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
       "platformReleases": {
-        "windows": {
-          "tag": "v28.4.0",
-          "publishedAt": "2026-11-15T19:39:47Z"
+        "macos": {
+          "tag": "v6.23.3",
+          "publishedAt": "2026-12-02T13:14:57Z"
+        },
+        "linux": {
+          "tag": "v6.23.3",
+          "publishedAt": "2026-12-02T13:14:57Z"
         }
       },
       "source_host": null,
@@ -5532,6 +5581,78 @@
       "rating": null
     },
     {
+      "id": 72495579,
+      "name": "gitea",
+      "fullName": "go-gitea/gitea",
+      "owner": {
+        "login": "go-gitea",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12724356?v=4"
+      },
+      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/go-gitea/gitea",
+      "stargazersCount": 59471,
+      "forksCount": 7466,
+      "openIssuesCount": 2219,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "Go",
+      "topics": [
+        "bitbucket",
+        "cicd",
+        "devops",
+        "docker-registry-v2",
+        "git",
+        "git-gui",
+        "git-lfs",
+        "git-server",
+        "gitea",
+        "github",
+        "github-actions",
+        "gitlab",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "maven-server",
+        "npm-registry",
+        "self-hosted",
+        "typescript",
+        "vue"
+      ],
+      "topicCodes": [
+        "self-hosted"
+      ],
+      "releasesUrl": "https://github.com/go-gitea/gitea/releases",
+      "updatedAt": "2026-12-05 02:36:50+00",
+      "createdAt": "2016-11-01 02:13:26+00",
+      "pushedAt": "2026-12-05 00:33:31+00",
+      "latestReleaseDate": "2026-11-15 19:39:47+00",
+      "latestReleaseTag": "v28.4.0",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 2839012,
+      "dailyStars": 24,
+      "trendingScore": 322.7699890136719,
+      "popularityScore": 74403.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v28.4.0",
+          "publishedAt": "2026-11-15T19:39:47Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 262342594,
       "name": "obsidian-releases",
       "fullName": "obsidianmd/obsidian-releases",
@@ -5592,6 +5713,73 @@
         "linux": {
           "tag": "v1.15.1",
           "publishedAt": "2026-11-12T15:43:18Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 175405157,
+      "name": "oh-my-posh",
+      "fullName": "JanDeDobbeleer/oh-my-posh",
+      "owner": {
+        "login": "JanDeDobbeleer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2492783?v=4"
+      },
+      "description": "The most customisable and low-latency cross platform/shell prompt renderer",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JanDeDobbeleer/oh-my-posh",
+      "stargazersCount": 23808,
+      "forksCount": 2810,
+      "openIssuesCount": 6,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "Go",
+      "topics": [
+        "bash",
+        "cmd",
+        "fish",
+        "fish-shell",
+        "git",
+        "golang",
+        "hacktoberfest",
+        "nerd-fonts",
+        "nushell",
+        "powerline",
+        "powershell",
+        "prompt",
+        "prompt-toolkit",
+        "shell-prompt",
+        "starship",
+        "tooltips",
+        "zsh"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/JanDeDobbeleer/oh-my-posh/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-11-30 20:14:33+00",
+      "latestReleaseDate": "2026-11-26 07:42:30+00",
+      "latestReleaseTag": "v33.4.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 9154663,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v33.4.1",
+          "publishedAt": "2026-11-26T07:42:30Z"
         }
       },
       "source_host": null,
@@ -5668,73 +5856,6 @@
         "linux": {
           "tag": "v2026.07.1",
           "publishedAt": "2026-08-01T11:10:30Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 175405157,
-      "name": "oh-my-posh",
-      "fullName": "JanDeDobbeleer/oh-my-posh",
-      "owner": {
-        "login": "JanDeDobbeleer",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2492783?v=4"
-      },
-      "description": "The most customisable and low-latency cross platform/shell prompt renderer",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/JanDeDobbeleer/oh-my-posh",
-      "stargazersCount": 23808,
-      "forksCount": 2810,
-      "openIssuesCount": 6,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "Go",
-      "topics": [
-        "bash",
-        "cmd",
-        "fish",
-        "fish-shell",
-        "git",
-        "golang",
-        "hacktoberfest",
-        "nerd-fonts",
-        "nushell",
-        "powerline",
-        "powershell",
-        "prompt",
-        "prompt-toolkit",
-        "shell-prompt",
-        "starship",
-        "tooltips",
-        "zsh"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/JanDeDobbeleer/oh-my-posh/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-11-30 20:14:33+00",
-      "latestReleaseDate": "2026-11-26 07:42:30+00",
-      "latestReleaseTag": "v33.4.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 9154663,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "v33.4.1",
-          "publishedAt": "2026-11-26T07:42:30Z"
         }
       },
       "source_host": null,
@@ -5911,55 +6032,6 @@
       "rating": null
     },
     {
-      "id": 254327261,
-      "name": "Sandboxie",
-      "fullName": "sandboxie-plus/Sandboxie",
-      "owner": {
-        "login": "sandboxie-plus",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/63755826?v=4"
-      },
-      "description": "Sandboxie Plus & Classic",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/sandboxie-plus/Sandboxie",
-      "stargazersCount": 20216,
-      "forksCount": 2116,
-      "openIssuesCount": 791,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "C++",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/sandboxie-plus/Sandboxie/releases",
-      "updatedAt": "2026-12-05 02:37:31+00",
-      "createdAt": "2020-04-09 09:26:37+00",
-      "pushedAt": "2026-12-05 01:09:10+00",
-      "latestReleaseDate": "2026-11-21 16:40:21+00",
-      "latestReleaseTag": "v1.19.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 13527378,
-      "dailyStars": 12,
-      "trendingScore": 182.3800048828125,
-      "popularityScore": 24448.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "v1.19.1",
-          "publishedAt": "2026-11-21T16:40:21Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 131449222,
       "name": "moonlight-qt",
       "fullName": "moonlight-stream/moonlight-qt",
@@ -6027,66 +6099,6 @@
       "rating": null
     },
     {
-      "id": 35732214,
-      "name": "SwiftLint",
-      "fullName": "realm/SwiftLint",
-      "owner": {
-        "login": "realm",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7575099?v=4"
-      },
-      "description": "A tool to enforce Swift style and conventions.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/realm/SwiftLint",
-      "stargazersCount": 19809,
-      "forksCount": 2343,
-      "openIssuesCount": 526,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "Swift",
-      "topics": [
-        "code-quality",
-        "hacktoberfest",
-        "linter",
-        "linting",
-        "static-analysis",
-        "swift"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/realm/SwiftLint/releases",
-      "updatedAt": "2026-12-04 22:49:47+00",
-      "createdAt": "2015-05-16 16:59:31+00",
-      "pushedAt": "2026-12-04 20:52:24+00",
-      "latestReleaseDate": "2026-08-21 20:29:47+00",
-      "latestReleaseTag": "0.65.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 57111461,
-      "dailyStars": 1,
-      "trendingScore": 117.87999725341797,
-      "popularityScore": 24495.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "0.65.1",
-          "publishedAt": "2026-08-21T20:29:47Z"
-        },
-        "macos": {
-          "tag": "0.65.1",
-          "publishedAt": "2026-08-21T20:29:47Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 359379971,
       "name": "Clash-for-Windows_Chinese",
       "fullName": "Z-Siqi/Clash-for-Windows_Chinese",
@@ -6147,6 +6159,218 @@
       "rating": null
     },
     {
+      "id": 315490189,
+      "name": "OpenCore-Legacy-Patcher",
+      "fullName": "dortania/OpenCore-Legacy-Patcher",
+      "owner": {
+        "login": "dortania",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46268266?v=4"
+      },
+      "description": "Experience macOS just like before",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dortania/OpenCore-Legacy-Patcher",
+      "stargazersCount": 19149,
+      "forksCount": 2098,
+      "openIssuesCount": 22,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "Python",
+      "topics": [
+        "big-sur",
+        "macos",
+        "opencore",
+        "patcher"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases",
+      "updatedAt": "2026-04-17 04:03:28+00",
+      "createdAt": "2020-11-24 01:54:56+00",
+      "pushedAt": "2026-11-29 19:21:21+00",
+      "latestReleaseDate": "2026-09-19 20:03:30+00",
+      "latestReleaseTag": "2.5.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 29696175,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "macos": {
+          "tag": "2.5.1",
+          "publishedAt": "2026-09-19T20:03:30Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 254327261,
+      "name": "Sandboxie",
+      "fullName": "sandboxie-plus/Sandboxie",
+      "owner": {
+        "login": "sandboxie-plus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63755826?v=4"
+      },
+      "description": "Sandboxie Plus & Classic",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sandboxie-plus/Sandboxie",
+      "stargazersCount": 20216,
+      "forksCount": 2116,
+      "openIssuesCount": 791,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "C++",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/sandboxie-plus/Sandboxie/releases",
+      "updatedAt": "2026-12-05 02:37:31+00",
+      "createdAt": "2020-04-09 09:26:37+00",
+      "pushedAt": "2026-12-05 01:09:10+00",
+      "latestReleaseDate": "2026-11-21 16:40:21+00",
+      "latestReleaseTag": "v1.19.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 13527378,
+      "dailyStars": 12,
+      "trendingScore": 182.3800048828125,
+      "popularityScore": 24448.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.19.1",
+          "publishedAt": "2026-11-21T16:40:21Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 2928164,
+      "name": "patchelf",
+      "fullName": "NixOS/patchelf",
+      "owner": {
+        "login": "NixOS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/487568?v=4"
+      },
+      "description": "A small utility to modify the dynamic linker and RPATH of ELF executables",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/NixOS/patchelf",
+      "stargazersCount": 4279,
+      "forksCount": 550,
+      "openIssuesCount": 155,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "C",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/NixOS/patchelf/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-11-30 01:22:27+00",
+      "latestReleaseDate": "2026-10-30 21:45:10+00",
+      "latestReleaseTag": "0.19.3",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 14666074,
+      "dailyStars": 1,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "0.19.3",
+          "publishedAt": "2026-10-30T21:45:10Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 35732214,
+      "name": "SwiftLint",
+      "fullName": "realm/SwiftLint",
+      "owner": {
+        "login": "realm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7575099?v=4"
+      },
+      "description": "A tool to enforce Swift style and conventions.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/realm/SwiftLint",
+      "stargazersCount": 19809,
+      "forksCount": 2343,
+      "openIssuesCount": 526,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "Swift",
+      "topics": [
+        "code-quality",
+        "hacktoberfest",
+        "linter",
+        "linting",
+        "static-analysis",
+        "swift"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/realm/SwiftLint/releases",
+      "updatedAt": "2026-12-04 22:49:47+00",
+      "createdAt": "2015-05-16 16:59:31+00",
+      "pushedAt": "2026-12-04 20:52:24+00",
+      "latestReleaseDate": "2026-08-21 20:29:47+00",
+      "latestReleaseTag": "0.65.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 57111461,
+      "dailyStars": 1,
+      "trendingScore": 117.87999725341797,
+      "popularityScore": 24495.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "0.65.1",
+          "publishedAt": "2026-08-21T20:29:47Z"
+        },
+        "macos": {
+          "tag": "0.65.1",
+          "publishedAt": "2026-08-21T20:29:47Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 22456440,
       "name": "osu",
       "fullName": "ppy/osu",
@@ -6157,9 +6381,9 @@
       "description": "rhythm is just a *click* away!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ppy/osu",
-      "stargazersCount": 19645,
-      "forksCount": 2943,
-      "openIssuesCount": 1812,
+      "stargazersCount": 19651,
+      "forksCount": 2944,
+      "openIssuesCount": 1811,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -6185,7 +6409,7 @@
       "latestReleaseTag": "2026.1117.0-lazer",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 282629329,
+      "downloadCount": 282882066,
       "dailyStars": 11,
       "trendingScore": 103.12999725341797,
       "popularityScore": 25530.0,
@@ -6205,6 +6429,126 @@
         "linux": {
           "tag": "2026.1117.0-lazer",
           "publishedAt": "2026-11-17T08:51:12Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 74579985,
+      "name": "websocat",
+      "fullName": "vi/websocat",
+      "owner": {
+        "login": "vi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/173219?v=4"
+      },
+      "description": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/vi/websocat",
+      "stargazersCount": 8766,
+      "forksCount": 338,
+      "openIssuesCount": 158,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "curl",
+        "netcat",
+        "proxy",
+        "rfc-6455",
+        "socat",
+        "websocket-client",
+        "websocket-server",
+        "websockets"
+      ],
+      "topicCodes": [
+        "networking"
+      ],
+      "releasesUrl": "https://github.com/vi/websocat/releases",
+      "updatedAt": "2026-09-28 20:21:21+00",
+      "createdAt": "2016-11-23 13:36:22+00",
+      "pushedAt": "2026-11-26 19:10:24+00",
+      "latestReleaseDate": "2026-11-12 00:54:35+00",
+      "latestReleaseTag": "v1.14.2",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 3623620,
+      "dailyStars": 25,
+      "trendingScore": null,
+      "popularityScore": 9357.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.14.2",
+          "publishedAt": "2026-11-12T00:54:35Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 283211901,
+      "name": "SmartTube",
+      "fullName": "yuliskov/SmartTube",
+      "owner": {
+        "login": "yuliskov",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5897464?v=4"
+      },
+      "description": "Browse media content with your own rules on Android TV",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/yuliskov/SmartTube",
+      "stargazersCount": 36940,
+      "forksCount": 2409,
+      "openIssuesCount": 845,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-tv",
+        "android-tv-box",
+        "java",
+        "kotlin",
+        "retrofit2",
+        "rxjava-android"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/yuliskov/SmartTube/releases",
+      "updatedAt": "2026-12-05 02:20:24+00",
+      "createdAt": "2020-07-28 12:53:52+00",
+      "pushedAt": "2026-12-05 10:51:41+00",
+      "latestReleaseDate": "2026-11-19 13:56:02+00",
+      "latestReleaseTag": "32.80s",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 4005253,
+      "dailyStars": 37,
+      "trendingScore": 344.6499938964844,
+      "popularityScore": 32832.0,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "32.80s",
+          "publishedAt": "2026-11-19T13:56:02Z"
         }
       },
       "source_host": null,
@@ -6288,6 +6632,65 @@
         "linux": {
           "tag": "v0.4.11",
           "publishedAt": "2026-10-10T11:14:24Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 109145553,
+      "name": "podman",
+      "fullName": "podman-container-tools/podman",
+      "owner": {
+        "login": "podman-container-tools",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/277799342?v=4"
+      },
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/podman-container-tools/podman",
+      "stargazersCount": 33435,
+      "forksCount": 3493,
+      "openIssuesCount": 1011,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "language": "Go",
+      "topics": [
+        "containers",
+        "docker",
+        "kubernetes",
+        "linux",
+        "oci"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/podman-container-tools/podman/releases",
+      "updatedAt": "2026-11-11 01:40:57+00",
+      "createdAt": "2017-11-01 15:01:27+00",
+      "pushedAt": "2026-12-01 02:40:29+00",
+      "latestReleaseDate": "2026-11-24 17:00:07+00",
+      "latestReleaseTag": "v6.2.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 4386925,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v6.2.1",
+          "publishedAt": "2026-11-24T17:00:07Z"
+        },
+        "macos": {
+          "tag": "v6.2.1",
+          "publishedAt": "2026-11-24T17:00:07Z"
         }
       },
       "source_host": null,
@@ -6424,117 +6827,6 @@
       "rating": null
     },
     {
-      "id": 283211901,
-      "name": "SmartTube",
-      "fullName": "yuliskov/SmartTube",
-      "owner": {
-        "login": "yuliskov",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/5897464?v=4"
-      },
-      "description": "Browse media content with your own rules on Android TV",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/yuliskov/SmartTube",
-      "stargazersCount": 36940,
-      "forksCount": 2409,
-      "openIssuesCount": 845,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "Java",
-      "topics": [
-        "android",
-        "android-tv",
-        "android-tv-box",
-        "java",
-        "kotlin",
-        "retrofit2",
-        "rxjava-android"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/yuliskov/SmartTube/releases",
-      "updatedAt": "2026-12-05 02:20:24+00",
-      "createdAt": "2020-07-28 12:53:52+00",
-      "pushedAt": "2026-12-05 10:51:41+00",
-      "latestReleaseDate": "2026-11-19 13:56:02+00",
-      "latestReleaseTag": "32.80s",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 4005253,
-      "dailyStars": 37,
-      "trendingScore": 344.6499938964844,
-      "popularityScore": 32832.0,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "32.80s",
-          "publishedAt": "2026-11-19T13:56:02Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 315490189,
-      "name": "OpenCore-Legacy-Patcher",
-      "fullName": "dortania/OpenCore-Legacy-Patcher",
-      "owner": {
-        "login": "dortania",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/46268266?v=4"
-      },
-      "description": "Experience macOS just like before",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dortania/OpenCore-Legacy-Patcher",
-      "stargazersCount": 19149,
-      "forksCount": 2098,
-      "openIssuesCount": 22,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "Python",
-      "topics": [
-        "big-sur",
-        "macos",
-        "opencore",
-        "patcher"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases",
-      "updatedAt": "2026-04-17 04:03:28+00",
-      "createdAt": "2020-11-24 01:54:56+00",
-      "pushedAt": "2026-11-29 19:21:21+00",
-      "latestReleaseDate": "2026-09-19 20:03:30+00",
-      "latestReleaseTag": "2.5.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 29696175,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "macos": {
-          "tag": "2.5.1",
-          "publishedAt": "2026-09-19T20:03:30Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 146327667,
       "name": "vector",
       "fullName": "vectordotdev/vector",
@@ -6609,44 +6901,44 @@
       "rating": null
     },
     {
-      "id": 109145553,
-      "name": "podman",
-      "fullName": "podman-container-tools/podman",
+      "id": 163728962,
+      "name": "thonny",
+      "fullName": "thonny/thonny",
       "owner": {
-        "login": "podman-container-tools",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/277799342?v=4"
+        "login": "thonny",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46202078?v=4"
       },
-      "description": "Podman: A tool for managing OCI containers and pods.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/podman-container-tools/podman",
-      "stargazersCount": 33435,
-      "forksCount": 3493,
-      "openIssuesCount": 1011,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
+      "description": "Python IDE for beginners",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/thonny/thonny",
+      "stargazersCount": 4028,
+      "forksCount": 1271,
+      "openIssuesCount": 856,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
       "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
+        "spdxId": "MIT",
+        "name": "MIT License"
       },
-      "language": "Go",
+      "language": "Python",
       "topics": [
-        "containers",
-        "docker",
-        "kubernetes",
-        "linux",
-        "oci"
+        "ide",
+        "learning-programming",
+        "learning-python",
+        "python",
+        "thonny"
       ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/podman-container-tools/podman/releases",
-      "updatedAt": "2026-11-11 01:40:57+00",
-      "createdAt": "2017-11-01 15:01:27+00",
-      "pushedAt": "2026-12-01 02:40:29+00",
-      "latestReleaseDate": "2026-11-24 17:00:07+00",
-      "latestReleaseTag": "v6.2.1",
+      "releasesUrl": "https://github.com/thonny/thonny/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-11-24 12:20:58+00",
+      "latestReleaseDate": "2026-10-28 21:47:28+00",
+      "latestReleaseTag": "v5.0.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 4386925,
-      "dailyStars": 0,
+      "downloadCount": 11847110,
+      "dailyStars": 21,
       "trendingScore": null,
       "popularityScore": null,
       "hasInstallersAndroid": false,
@@ -6655,12 +6947,79 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "windows": {
-          "tag": "v6.2.1",
-          "publishedAt": "2026-11-24T17:00:07Z"
+          "tag": "v5.0.1",
+          "publishedAt": "2026-10-28T21:47:28Z"
         },
         "macos": {
-          "tag": "v6.2.1",
-          "publishedAt": "2026-11-24T17:00:07Z"
+          "tag": "v5.0.1",
+          "publishedAt": "2026-10-28T21:47:28Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 103370157,
+      "name": "optimizer",
+      "fullName": "hellzerg/optimizer",
+      "owner": {
+        "login": "hellzerg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3146835?v=4"
+      },
+      "description": "The finest Windows Optimizer",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/hellzerg/optimizer",
+      "stargazersCount": 18450,
+      "forksCount": 1237,
+      "openIssuesCount": 89,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "C#",
+      "topics": [
+        "cleanup",
+        "hosts-file",
+        "optimize",
+        "privacy",
+        "registry-hacks",
+        "registry-tweaks",
+        "startup-items",
+        "toolbox",
+        "tweaks",
+        "windows",
+        "windows-10",
+        "windows-7",
+        "windows-8",
+        "windows-8-1",
+        "windows-tweaks"
+      ],
+      "topicCodes": [
+        "privacy"
+      ],
+      "releasesUrl": "https://github.com/hellzerg/optimizer/releases",
+      "updatedAt": "2026-12-05 02:05:38+00",
+      "createdAt": null,
+      "pushedAt": "2026-11-29 10:15:51+00",
+      "latestReleaseDate": "2026-11-29 10:15:38+00",
+      "latestReleaseTag": "17.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 6335086,
+      "dailyStars": 10,
+      "trendingScore": 141.52999877929688,
+      "popularityScore": 20924.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "17.2",
+          "publishedAt": "2026-11-29T10:15:38Z"
         }
       },
       "source_host": null,
@@ -6725,6 +7084,75 @@
         "linux": {
           "tag": "1.26.2",
           "publishedAt": "2026-10-22T14:51:00Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 5298790,
+      "name": "PX4-Autopilot",
+      "fullName": "PX4/PX4-Autopilot",
+      "owner": {
+        "login": "PX4",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2096014?v=4"
+      },
+      "description": "PX4 Autopilot Software",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/PX4/PX4-Autopilot",
+      "stargazersCount": 13141,
+      "forksCount": 16367,
+      "openIssuesCount": 532,
+      "licenseSpdxId": "BSD-3-Clause",
+      "licenseName": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "license": {
+        "spdxId": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
+      "language": "C++",
+      "topics": [
+        "autonomous",
+        "autopilot",
+        "avoidance",
+        "dds",
+        "drone",
+        "dronecode",
+        "drones",
+        "fixed-wing",
+        "mavlink",
+        "mavros",
+        "multicopter",
+        "pixhawk",
+        "px4",
+        "qgroundcontrol",
+        "ros",
+        "ros2",
+        "uas",
+        "uav",
+        "ugv"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/PX4/PX4-Autopilot/releases",
+      "updatedAt": "2026-12-05 18:06:52+00",
+      "createdAt": "2012-08-04 21:19:36+00",
+      "pushedAt": "2026-12-05 17:53:08+00",
+      "latestReleaseDate": "2026-11-24 02:09:02+00",
+      "latestReleaseTag": "v1.18.0",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 341030,
+      "dailyStars": 6,
+      "trendingScore": 66.19999694824219,
+      "popularityScore": 45868.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v1.18.0",
+          "publishedAt": "2026-11-24T02:09:02Z"
         }
       },
       "source_host": null,
@@ -6854,7 +7282,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/getlantern/lantern",
-      "stargazersCount": 17046,
+      "stargazersCount": 17047,
       "forksCount": 11035,
       "openIssuesCount": 35,
       "licenseSpdxId": "GPL-3.0",
@@ -6884,7 +7312,7 @@
       "latestReleaseTag": "v11.0.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 124842697,
+      "downloadCount": 124844070,
       "dailyStars": 14,
       "trendingScore": null,
       "popularityScore": null,
@@ -7115,6 +7543,72 @@
       "rating": null
     },
     {
+      "id": 157245200,
+      "name": "chezmoi",
+      "fullName": "twpayne/chezmoi",
+      "owner": {
+        "login": "twpayne",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6942?v=4"
+      },
+      "description": "Manage your dotfiles across multiple diverse machines, securely.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/twpayne/chezmoi",
+      "stargazersCount": 22400,
+      "forksCount": 703,
+      "openIssuesCount": 52,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "Go",
+      "topics": [
+        "configuration",
+        "dotfile",
+        "dotfile-management",
+        "dotfile-manager",
+        "dotfile-managers",
+        "dotfiles",
+        "linux",
+        "macos",
+        "security",
+        "windows"
+      ],
+      "topicCodes": [
+        "security"
+      ],
+      "releasesUrl": "https://github.com/twpayne/chezmoi/releases",
+      "updatedAt": "2026-11-29 19:53:14+00",
+      "createdAt": "2018-11-12 16:45:43+00",
+      "pushedAt": "2026-11-29 19:09:18+00",
+      "latestReleaseDate": "2026-11-22 23:36:05+00",
+      "latestReleaseTag": "v2.74.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 6073780,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.74.2",
+          "publishedAt": "2026-11-22T23:36:05Z"
+        },
+        "linux": {
+          "tag": "v2.74.2",
+          "publishedAt": "2026-11-22T23:36:05Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 45195614,
       "name": "Jackett",
       "fullName": "Jackett/Jackett",
@@ -7188,112 +7682,70 @@
       "rating": null
     },
     {
-      "id": 1327739,
-      "name": "ILSpy",
-      "fullName": "icsharpcode/ILSpy",
+      "id": 71643008,
+      "name": "DistroAV",
+      "fullName": "DistroAV/DistroAV",
       "owner": {
-        "login": "icsharpcode",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/343434?v=4"
+        "login": "DistroAV",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/127051417?v=4"
       },
-      "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
+      "description": "DistroAV (formerly OBS-NDI): NDI integration for OBS Studio",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/icsharpcode/ILSpy",
-      "stargazersCount": 27271,
-      "forksCount": 3861,
-      "openIssuesCount": 216,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
+      "htmlUrl": "https://github.com/DistroAV/DistroAV",
+      "stargazersCount": 4640,
+      "forksCount": 439,
+      "openIssuesCount": 62,
+      "licenseSpdxId": "GPL-2.0",
+      "licenseName": "GNU General Public License v2.0",
       "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
+        "spdxId": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
       },
-      "language": "C#",
+      "language": "C++",
       "topics": [
-        "c-sharp",
-        "decompile",
-        "decompiler",
-        "decompiler-engine",
-        "dotnet",
-        "dotnetcore",
-        "ilspy",
-        "mono",
-        "pdb",
-        "unity"
+        "audio",
+        "av",
+        "avoip",
+        "ndi",
+        "ndi-tools",
+        "obs-ndi",
+        "obs-studio",
+        "obsndi",
+        "obsstudio",
+        "video"
       ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/icsharpcode/ILSpy/releases",
-      "updatedAt": "2026-12-04 21:17:26+00",
-      "createdAt": "2011-02-04 11:24:20+00",
-      "pushedAt": "2026-12-05 08:55:44+00",
-      "latestReleaseDate": "2026-10-27 07:18:13+00",
-      "latestReleaseTag": "v11.2",
+      "topicCodes": [
+        "audio",
+        "video"
+      ],
+      "releasesUrl": "https://github.com/DistroAV/DistroAV/releases",
+      "updatedAt": "2026-10-22 19:45:54+00",
+      "createdAt": null,
+      "pushedAt": "2026-11-05 16:20:43+00",
+      "latestReleaseDate": "2026-10-14 19:38:22+00",
+      "latestReleaseTag": "6.2.2",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 4881955,
-      "dailyStars": 9,
-      "trendingScore": 128.3000030517578,
-      "popularityScore": 34983.0,
+      "downloadCount": 6877253,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
+      "hasInstallersMacos": true,
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v11.2",
-          "publishedAt": "2026-10-27T07:18:13Z"
+          "tag": "6.2.2",
+          "publishedAt": "2026-10-14T19:38:22Z"
+        },
+        "macos": {
+          "tag": "6.2.2",
+          "publishedAt": "2026-10-14T19:38:22Z"
         },
         "linux": {
-          "tag": "v11.2",
-          "publishedAt": "2026-10-27T07:18:13Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 91570348,
-      "name": "mpc-hc",
-      "fullName": "clsid2/mpc-hc",
-      "owner": {
-        "login": "clsid2",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4704996?v=4"
-      },
-      "description": "Media Player Classic",
-      "defaultBranch": "develop",
-      "htmlUrl": "https://github.com/clsid2/mpc-hc",
-      "stargazersCount": 16331,
-      "forksCount": 687,
-      "openIssuesCount": 8,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "C++",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/clsid2/mpc-hc/releases",
-      "updatedAt": "2026-12-04 23:18:36+00",
-      "createdAt": "2017-05-17 11:47:34+00",
-      "pushedAt": "2026-12-03 18:44:34+00",
-      "latestReleaseDate": "2026-11-06 16:23:20+00",
-      "latestReleaseTag": "2.8.5",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 19619230,
-      "dailyStars": 9,
-      "trendingScore": 109.63999938964844,
-      "popularityScore": 17705.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "2.8.5",
-          "publishedAt": "2026-11-06T16:23:20Z"
+          "tag": "6.2.2",
+          "publishedAt": "2026-10-14T19:38:22Z"
         }
       },
       "source_host": null,
@@ -7377,6 +7829,70 @@
       "rating": null
     },
     {
+      "id": 1327739,
+      "name": "ILSpy",
+      "fullName": "icsharpcode/ILSpy",
+      "owner": {
+        "login": "icsharpcode",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/343434?v=4"
+      },
+      "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/icsharpcode/ILSpy",
+      "stargazersCount": 27271,
+      "forksCount": 3861,
+      "openIssuesCount": 216,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "C#",
+      "topics": [
+        "c-sharp",
+        "decompile",
+        "decompiler",
+        "decompiler-engine",
+        "dotnet",
+        "dotnetcore",
+        "ilspy",
+        "mono",
+        "pdb",
+        "unity"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/icsharpcode/ILSpy/releases",
+      "updatedAt": "2026-12-04 21:17:26+00",
+      "createdAt": "2011-02-04 11:24:20+00",
+      "pushedAt": "2026-12-05 08:55:44+00",
+      "latestReleaseDate": "2026-10-27 07:18:13+00",
+      "latestReleaseTag": "v11.2",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 4881955,
+      "dailyStars": 9,
+      "trendingScore": 128.3000030517578,
+      "popularityScore": 34983.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v11.2",
+          "publishedAt": "2026-10-27T07:18:13Z"
+        },
+        "linux": {
+          "tag": "v11.2",
+          "publishedAt": "2026-10-27T07:18:13Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 257434373,
       "name": "hysteria",
       "fullName": "HyNetworks/hysteria",
@@ -7440,19 +7956,19 @@
       "rating": null
     },
     {
-      "id": 15379620,
-      "name": "pcsx2",
-      "fullName": "PCSX2/pcsx2",
+      "id": 91570348,
+      "name": "mpc-hc",
+      "fullName": "clsid2/mpc-hc",
       "owner": {
-        "login": "PCSX2",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6278711?v=4"
+        "login": "clsid2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4704996?v=4"
       },
-      "description": "PCSX2 - The Playstation 2 Emulator",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/PCSX2/pcsx2",
-      "stargazersCount": 16223,
-      "forksCount": 2517,
-      "openIssuesCount": 827,
+      "description": "Media Player Classic",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/clsid2/mpc-hc",
+      "stargazersCount": 16331,
+      "forksCount": 687,
+      "openIssuesCount": 8,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -7460,38 +7976,28 @@
         "name": "GNU General Public License v3.0"
       },
       "language": "C++",
-      "topics": [
-        "cpp",
-        "emulation",
-        "emulator",
-        "pcsx2",
-        "ps2"
-      ],
+      "topics": [],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/PCSX2/pcsx2/releases",
-      "updatedAt": "2026-12-05 02:19:36+00",
-      "createdAt": "2013-12-22 17:56:48+00",
-      "pushedAt": "2026-12-04 23:19:12+00",
-      "latestReleaseDate": "2026-09-04 23:04:48+00",
-      "latestReleaseTag": "v2.8.2",
+      "releasesUrl": "https://github.com/clsid2/mpc-hc/releases",
+      "updatedAt": "2026-12-04 23:18:36+00",
+      "createdAt": "2017-05-17 11:47:34+00",
+      "pushedAt": "2026-12-03 18:44:34+00",
+      "latestReleaseDate": "2026-11-06 16:23:20+00",
+      "latestReleaseTag": "2.8.5",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 70260454,
-      "dailyStars": 5,
-      "trendingScore": 84.58999633789062,
-      "popularityScore": 21257.0,
+      "downloadCount": 19619230,
+      "dailyStars": 9,
+      "trendingScore": 109.63999938964844,
+      "popularityScore": 17705.0,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "windows": {
-          "tag": "v2.8.2",
-          "publishedAt": "2026-09-04T23:04:48Z"
-        },
-        "linux": {
-          "tag": "v2.8.2",
-          "publishedAt": "2026-09-04T23:04:48Z"
+          "tag": "2.8.5",
+          "publishedAt": "2026-11-06T16:23:20Z"
         }
       },
       "source_host": null,
@@ -7569,7 +8075,7 @@
       "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/Flow-Launcher/Flow.Launcher",
-      "stargazersCount": 16181,
+      "stargazersCount": 16182,
       "forksCount": 702,
       "openIssuesCount": 352,
       "licenseSpdxId": "MIT",
@@ -7612,7 +8118,7 @@
       "latestReleaseTag": "v2.1.4",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 27896673,
+      "downloadCount": 27904679,
       "dailyStars": 8,
       "trendingScore": 171.77000427246094,
       "popularityScore": 17577.0,
@@ -7641,7 +8147,7 @@
       "description": "Amnezia VPN Client (Desktop+Mobile)",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/amnezia-vpn/amnezia-client",
-      "stargazersCount": 16288,
+      "stargazersCount": 16297,
       "forksCount": 1349,
       "openIssuesCount": 964,
       "licenseSpdxId": "GPL-3.0",
@@ -7673,7 +8179,7 @@
       "latestReleaseTag": "5.1.1.10",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 12548669,
+      "downloadCount": 12561489,
       "dailyStars": 24,
       "trendingScore": 165.7100067138672,
       "popularityScore": 18966.0,
@@ -7693,6 +8199,59 @@
         "macos": {
           "tag": "5.1.1.10",
           "publishedAt": "2026-11-19T04:40:43Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 12847818,
+      "name": "Sigil",
+      "fullName": "Sigil-Ebook/Sigil",
+      "owner": {
+        "login": "Sigil-Ebook",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12887734?v=4"
+      },
+      "description": "Sigil is a multi-platform EPUB ebook editor",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Sigil-Ebook/Sigil",
+      "stargazersCount": 7088,
+      "forksCount": 635,
+      "openIssuesCount": 3,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "C++",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/Sigil-Ebook/Sigil/releases",
+      "updatedAt": "2026-12-05 00:56:17+00",
+      "createdAt": "2013-09-15 15:41:20+00",
+      "pushedAt": "2026-12-04 17:35:43+00",
+      "latestReleaseDate": "2026-11-09 19:22:06+00",
+      "latestReleaseTag": "2.8.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 3947086,
+      "dailyStars": 2,
+      "trendingScore": 57.36000061035156,
+      "popularityScore": 8358.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "2.8.6",
+          "publishedAt": "2026-11-09T19:22:06Z"
+        },
+        "linux": {
+          "tag": "2.8.6",
+          "publishedAt": "2026-11-09T19:22:06Z"
         }
       },
       "source_host": null,
@@ -7763,50 +8322,179 @@
       "rating": null
     },
     {
-      "id": 157245200,
-      "name": "chezmoi",
-      "fullName": "twpayne/chezmoi",
+      "id": 145153231,
+      "name": "devspace",
+      "fullName": "devspace-sh/devspace",
       "owner": {
-        "login": "twpayne",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6942?v=4"
+        "login": "devspace-sh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/60158521?v=4"
       },
-      "description": "Manage your dotfiles across multiple diverse machines, securely.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/twpayne/chezmoi",
-      "stargazersCount": 22400,
-      "forksCount": 703,
-      "openIssuesCount": 52,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
+      "description": "DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop software directly inside Kubernetes.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/devspace-sh/devspace",
+      "stargazersCount": 5254,
+      "forksCount": 429,
+      "openIssuesCount": 143,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
       "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "language": "Go",
       "topics": [
-        "configuration",
-        "dotfile",
-        "dotfile-management",
-        "dotfile-manager",
-        "dotfile-managers",
-        "dotfiles",
-        "linux",
-        "macos",
-        "security",
-        "windows"
+        "cli",
+        "cloud-native",
+        "container",
+        "containerization",
+        "dev",
+        "developer-tool",
+        "developer-tools",
+        "development",
+        "development-tools",
+        "devops",
+        "devops-tools",
+        "devspace",
+        "devtool",
+        "docker",
+        "golang",
+        "helm",
+        "kaniko",
+        "kubernetes",
+        "microservice",
+        "minikube"
       ],
-      "topicCodes": [
-        "security"
-      ],
-      "releasesUrl": "https://github.com/twpayne/chezmoi/releases",
-      "updatedAt": "2026-11-29 19:53:14+00",
-      "createdAt": "2018-11-12 16:45:43+00",
-      "pushedAt": "2026-11-29 19:09:18+00",
-      "latestReleaseDate": "2026-11-22 23:36:05+00",
-      "latestReleaseTag": "v2.74.1",
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/devspace-sh/devspace/releases",
+      "updatedAt": "2026-12-05 02:49:36+00",
+      "createdAt": "2018-08-17 18:18:43+00",
+      "pushedAt": "2026-12-02 10:48:51+00",
+      "latestReleaseDate": "2026-04-23 18:13:49+00",
+      "latestReleaseTag": "v6.3.19",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 6073780,
+      "downloadCount": 5914986,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v6.3.19",
+          "publishedAt": "2026-04-23T18:13:49Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 114742422,
+      "name": "mullvadvpn-app",
+      "fullName": "mullvad/mullvadvpn-app",
+      "owner": {
+        "login": "mullvad",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10848549?v=4"
+      },
+      "description": "The Mullvad VPN client app for desktop and mobile",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mullvad/mullvadvpn-app",
+      "stargazersCount": 7840,
+      "forksCount": 577,
+      "openIssuesCount": 164,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "Rust",
+      "topics": [
+        "android",
+        "electron",
+        "gotatun",
+        "ios",
+        "nodejs",
+        "rust",
+        "vpn",
+        "wireguard"
+      ],
+      "topicCodes": [
+        "networking"
+      ],
+      "releasesUrl": "https://github.com/mullvad/mullvadvpn-app/releases",
+      "updatedAt": "2026-12-04 18:57:37+00",
+      "createdAt": "2017-12-19 08:59:42+00",
+      "pushedAt": "2026-12-05 02:45:26+00",
+      "latestReleaseDate": "2026-12-03 14:22:02+00",
+      "latestReleaseTag": "android/2026.13",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 3369703,
+      "dailyStars": 1,
+      "trendingScore": 65.91999816894531,
+      "popularityScore": 8994.0,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android/2026.13",
+          "publishedAt": "2026-12-03T14:22:02Z"
+        },
+        "windows": {
+          "tag": "2026.6",
+          "publishedAt": "2026-11-25T08:55:08Z"
+        },
+        "macos": {
+          "tag": "2026.6",
+          "publishedAt": "2026-11-25T08:55:08Z"
+        },
+        "linux": {
+          "tag": "2026.6",
+          "publishedAt": "2026-11-25T08:55:08Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 145803079,
+      "name": "windows95",
+      "fullName": "felixrieseberg/windows95",
+      "owner": {
+        "login": "felixrieseberg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1426799?v=4"
+      },
+      "description": "Windows 95 in an app. Runs on macOS, Linux, and Windows.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/felixrieseberg/windows95",
+      "stargazersCount": 24323,
+      "forksCount": 1350,
+      "openIssuesCount": 13,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/felixrieseberg/windows95/releases",
+      "updatedAt": null,
+      "createdAt": null,
+      "pushedAt": "2026-09-11 00:46:41+00",
+      "latestReleaseDate": "2026-04-13 17:26:16+00",
+      "latestReleaseTag": "v5.0.1",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 5060411,
       "dailyStars": 0,
       "trendingScore": null,
       "popularityScore": null,
@@ -7816,12 +8504,12 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v2.74.2",
-          "publishedAt": "2026-11-22T23:36:05Z"
+          "tag": "v5.0.1",
+          "publishedAt": "2026-04-13T17:26:16Z"
         },
         "linux": {
-          "tag": "v2.74.2",
-          "publishedAt": "2026-11-22T23:36:05Z"
+          "tag": "v5.0.1",
+          "publishedAt": "2026-04-13T17:26:16Z"
         }
       },
       "source_host": null,
@@ -8004,6 +8692,142 @@
         "macos": {
           "tag": "4.1.4",
           "publishedAt": "2026-10-24T00:28:28Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 449738859,
+      "name": "geode",
+      "fullName": "geode-sdk/geode",
+      "owner": {
+        "login": "geode-sdk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/88206422?v=4"
+      },
+      "description": "The ultimate Geometry Dash modding framework",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/geode-sdk/geode",
+      "stargazersCount": 3431,
+      "forksCount": 672,
+      "openIssuesCount": 153,
+      "licenseSpdxId": "BSL-1.0",
+      "licenseName": "Boost Software License 1.0",
+      "license": {
+        "spdxId": "BSL-1.0",
+        "name": "Boost Software License 1.0"
+      },
+      "language": "C++",
+      "topics": [
+        "cpp",
+        "cross-platform",
+        "geode",
+        "geode-sdk",
+        "geometry-dash",
+        "low-level",
+        "mod",
+        "modding",
+        "modding-framework",
+        "modding-library"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/geode-sdk/geode/releases",
+      "updatedAt": "2026-12-03 22:34:49+00",
+      "createdAt": "2022-01-19 15:05:21+00",
+      "pushedAt": "2026-12-04 01:30:59+00",
+      "latestReleaseDate": "2026-11-28 23:24:47+00",
+      "latestReleaseTag": "v6.0.0",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 59787133,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v6.1.0",
+          "publishedAt": "2026-11-28T23:24:47Z"
+        },
+        "macos": {
+          "tag": "v6.1.0",
+          "publishedAt": "2026-11-28T23:24:47Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 50824485,
+      "name": "systeminformer",
+      "fullName": "winsiderss/systeminformer",
+      "owner": {
+        "login": "winsiderss",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/105516054?v=4"
+      },
+      "description": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/winsiderss/systeminformer",
+      "stargazersCount": 16650,
+      "forksCount": 1844,
+      "openIssuesCount": 320,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "C",
+      "topics": [
+        "administrator",
+        "benchmarking",
+        "debugger",
+        "monitor",
+        "monitor-performance",
+        "monitoring",
+        "performance",
+        "performance-monitoring",
+        "performance-tuning",
+        "process-manager",
+        "process-monitor",
+        "processhacker",
+        "profiling",
+        "realtime",
+        "security",
+        "system-monitor",
+        "systeminformer",
+        "task-manager",
+        "windows"
+      ],
+      "topicCodes": [
+        "security",
+        "notes"
+      ],
+      "releasesUrl": "https://github.com/winsiderss/systeminformer/releases",
+      "updatedAt": "2026-09-12 02:25:25+00",
+      "createdAt": "2016-02-01 08:10:21+00",
+      "pushedAt": "2026-12-03 08:36:21+00",
+      "latestReleaseDate": "2026-08-29 01:54:13+00",
+      "latestReleaseTag": "v4.0.26241.138",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 8060655,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v4.0.26241.138",
+          "publishedAt": "2026-08-29T01:54:13Z"
         }
       },
       "source_host": null,
@@ -8347,6 +9171,75 @@
       "rating": null
     },
     {
+      "id": 323996203,
+      "name": "Suwayomi-Server",
+      "fullName": "Suwayomi/Suwayomi-Server",
+      "owner": {
+        "login": "Suwayomi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/81182076?v=4"
+      },
+      "description": "A rewrite of Tachiyomi for the Desktop",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Suwayomi/Suwayomi-Server",
+      "stargazersCount": 8158,
+      "forksCount": 510,
+      "openIssuesCount": 229,
+      "licenseSpdxId": "MPL-2.0",
+      "licenseName": "Mozilla Public License 2.0",
+      "license": {
+        "spdxId": "MPL-2.0",
+        "name": "Mozilla Public License 2.0"
+      },
+      "language": "Java",
+      "topics": [
+        "desktop",
+        "hacktoberfest",
+        "javalin",
+        "kotlin",
+        "manga",
+        "manga-downloader",
+        "manga-reader",
+        "mangareader",
+        "self-hosted",
+        "tachidesk",
+        "tachidesk-server",
+        "tachiyomi"
+      ],
+      "topicCodes": [
+        "reader",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://github.com/Suwayomi/Suwayomi-Server/releases",
+      "updatedAt": "2026-11-21 19:58:19+00",
+      "createdAt": null,
+      "pushedAt": "2026-12-03 07:12:43+00",
+      "latestReleaseDate": "2026-11-21 20:00:32+00",
+      "latestReleaseTag": "v2.4.2373",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 673508,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.4.2373",
+          "publishedAt": "2026-11-21T20:00:32Z"
+        },
+        "linux": {
+          "tag": "v2.4.2373",
+          "publishedAt": "2026-11-21T20:00:32Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 48299818,
       "name": "kopia",
       "fullName": "kopia/kopia",
@@ -8413,59 +9306,6 @@
       "rating": null
     },
     {
-      "id": 145803079,
-      "name": "windows95",
-      "fullName": "felixrieseberg/windows95",
-      "owner": {
-        "login": "felixrieseberg",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1426799?v=4"
-      },
-      "description": "Windows 95 in an app. Runs on macOS, Linux, and Windows.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/felixrieseberg/windows95",
-      "stargazersCount": 24323,
-      "forksCount": 1350,
-      "openIssuesCount": 13,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "TypeScript",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/felixrieseberg/windows95/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-09-11 00:46:41+00",
-      "latestReleaseDate": "2026-04-13 17:26:16+00",
-      "latestReleaseTag": "v5.0.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 5060411,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v5.0.1",
-          "publishedAt": "2026-04-13T17:26:16Z"
-        },
-        "linux": {
-          "tag": "v5.0.1",
-          "publishedAt": "2026-04-13T17:26:16Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 77323220,
       "name": "Radarr",
       "fullName": "Radarr/Radarr",
@@ -8476,9 +9316,9 @@
       "description": "Movie organizer/manager for usenet and torrent users.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/Radarr/Radarr",
-      "stargazersCount": 14943,
-      "forksCount": 1278,
-      "openIssuesCount": 828,
+      "stargazersCount": 14946,
+      "forksCount": 1280,
+      "openIssuesCount": 831,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -8507,7 +9347,7 @@
       "latestReleaseTag": "v7.0.3.10918",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 16804108,
+      "downloadCount": 16807883,
       "dailyStars": 7,
       "trendingScore": 98.30000305175781,
       "popularityScore": 17499.0,
@@ -8526,55 +9366,124 @@
       "rating": null
     },
     {
-      "id": 500093,
-      "name": "winsw",
-      "fullName": "winsw/winsw",
+      "id": 125266328,
+      "name": "black",
+      "fullName": "psf/black",
       "owner": {
-        "login": "winsw",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/62598626?v=4"
+        "login": "psf",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50630501?v=4"
       },
-      "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
-      "defaultBranch": "v3",
-      "htmlUrl": "https://github.com/winsw/winsw",
-      "stargazersCount": 14480,
-      "forksCount": 1719,
-      "openIssuesCount": 217,
+      "description": "The uncompromising Python code formatter",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/psf/black",
+      "stargazersCount": 42219,
+      "forksCount": 3123,
+      "openIssuesCount": 280,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
         "spdxId": "MIT",
         "name": "MIT License"
       },
-      "language": "C#",
+      "language": "Python",
       "topics": [
-        "csharp",
-        "dotnet",
+        "autopep8",
+        "code",
+        "codeformatter",
+        "formatter",
+        "gofmt",
         "hacktoberfest",
-        "nuget",
-        "windows-service",
-        "windows-service-wrapper"
+        "pre-commit-hook",
+        "python",
+        "yapf"
       ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/winsw/winsw/releases",
-      "updatedAt": "2026-12-03 12:14:49+00",
-      "createdAt": "2010-02-03 02:49:39+00",
-      "pushedAt": "2026-12-01 10:22:06+00",
-      "latestReleaseDate": "2026-11-29 18:34:25+00",
-      "latestReleaseTag": "v2.14.2",
+      "releasesUrl": "https://github.com/psf/black/releases",
+      "updatedAt": "2026-10-24 02:01:07+00",
+      "createdAt": null,
+      "pushedAt": "2026-11-25 06:32:29+00",
+      "latestReleaseDate": "2026-10-10 04:11:33+00",
+      "latestReleaseTag": "26.10.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 10101588,
-      "dailyStars": 4,
-      "trendingScore": 73.0999984741211,
-      "popularityScore": 17918.0,
+      "downloadCount": 285339,
+      "dailyStars": 0,
+      "trendingScore": null,
+      "popularityScore": null,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": false,
       "hasInstallersLinux": false,
       "platformReleases": {
         "windows": {
-          "tag": "v2.14.2",
-          "publishedAt": "2026-11-29T18:34:25Z"
+          "tag": "26.10.1",
+          "publishedAt": "2026-10-10T04:11:33Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 302827809,
+      "name": "databend",
+      "fullName": "databendlabs/databend",
+      "owner": {
+        "login": "databendlabs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80994548?v=4"
+      },
+      "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/databendlabs/databend",
+      "stargazersCount": 9516,
+      "forksCount": 903,
+      "openIssuesCount": 463,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "bigdata",
+        "cloud-native",
+        "database",
+        "elasticsearch",
+        "geospatial",
+        "lakehouse",
+        "olap",
+        "rust",
+        "serverless",
+        "snowflake",
+        "sql",
+        "vector-database",
+        "vector-search"
+      ],
+      "topicCodes": [
+        "ai"
+      ],
+      "releasesUrl": "https://github.com/databendlabs/databend/releases",
+      "updatedAt": "2026-12-04 03:22:13+00",
+      "createdAt": "2020-10-10 06:04:42+00",
+      "pushedAt": "2026-12-05 02:13:27+00",
+      "latestReleaseDate": "2026-11-23 13:06:22+00",
+      "latestReleaseTag": "v1.2.881",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 531934,
+      "dailyStars": 2,
+      "trendingScore": 100.73999786376953,
+      "popularityScore": 11322.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v1.2.969-nightly",
+          "publishedAt": "2026-11-23T13:06:22Z"
         }
       },
       "source_host": null,
@@ -8646,968 +9555,6 @@
         "linux": {
           "tag": "desktop-v2026.11.0",
           "publishedAt": "2026-11-19T20:49:07Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 50824485,
-      "name": "systeminformer",
-      "fullName": "winsiderss/systeminformer",
-      "owner": {
-        "login": "winsiderss",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/105516054?v=4"
-      },
-      "description": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/winsiderss/systeminformer",
-      "stargazersCount": 16650,
-      "forksCount": 1844,
-      "openIssuesCount": 320,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "C",
-      "topics": [
-        "administrator",
-        "benchmarking",
-        "debugger",
-        "monitor",
-        "monitor-performance",
-        "monitoring",
-        "performance",
-        "performance-monitoring",
-        "performance-tuning",
-        "process-manager",
-        "process-monitor",
-        "processhacker",
-        "profiling",
-        "realtime",
-        "security",
-        "system-monitor",
-        "systeminformer",
-        "task-manager",
-        "windows"
-      ],
-      "topicCodes": [
-        "security",
-        "notes"
-      ],
-      "releasesUrl": "https://github.com/winsiderss/systeminformer/releases",
-      "updatedAt": "2026-09-12 02:25:25+00",
-      "createdAt": "2016-02-01 08:10:21+00",
-      "pushedAt": "2026-12-03 08:36:21+00",
-      "latestReleaseDate": "2026-08-29 01:54:13+00",
-      "latestReleaseTag": "v4.0.26241.138",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 8060655,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "v4.0.26241.138",
-          "publishedAt": "2026-08-29T01:54:13Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 165548191,
-      "name": "PEASS-ng",
-      "fullName": "peass-ng/PEASS-ng",
-      "owner": {
-        "login": "peass-ng",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/166005567?v=4"
-      },
-      "description": "PEASS - Privilege Escalation Awesome Scripts SUITE (with colors)",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/peass-ng/PEASS-ng",
-      "stargazersCount": 20929,
-      "forksCount": 3418,
-      "openIssuesCount": 2,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "C#",
-      "topics": [
-        "bash",
-        "batch",
-        "batch-script",
-        "color",
-        "csharp",
-        "enumeration",
-        "exe",
-        "linpe",
-        "linpeas",
-        "linux",
-        "one-liner",
-        "oneliner",
-        "peas",
-        "privesc",
-        "script",
-        "shell",
-        "unix",
-        "windows",
-        "winpeas"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/peass-ng/PEASS-ng/releases",
-      "updatedAt": "2026-12-05 00:43:39+00",
-      "createdAt": "2019-01-13 19:58:24+00",
-      "pushedAt": "2026-12-05 01:42:11+00",
-      "latestReleaseDate": "2026-12-05 01:42:11+00",
-      "latestReleaseTag": "20261003-ea9b2e92",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 5789795,
-      "dailyStars": 7,
-      "trendingScore": 173.24000549316406,
-      "popularityScore": 27765.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "20261205-231dfbac",
-          "publishedAt": "2026-12-05T01:42:11Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 152742185,
-      "name": "V2rayU",
-      "fullName": "yanue/V2rayU",
-      "owner": {
-        "login": "yanue",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1435250?v=4"
-      },
-      "description": "V2rayU,基于v2ray核心的mac版客户端,用于科学上网,使用swift编写,支持trojan,vmess,shadowsocks,socks5等服务协议,支持订阅, 支持二维码,剪贴板导入,手动配置,二维码分享等",
-      "defaultBranch": "rm",
-      "htmlUrl": "https://github.com/yanue/V2rayU",
-      "stargazersCount": 20201,
-      "forksCount": 2959,
-      "openIssuesCount": 7,
-      "licenseSpdxId": null,
-      "licenseName": null,
-      "license": null,
-      "language": null,
-      "topics": [
-        "anytls",
-        "clash",
-        "mac",
-        "macos",
-        "native",
-        "v2ray",
-        "v2rayu",
-        "vless",
-        "vmess",
-        "xhttp",
-        "xray",
-        "xray-core"
-      ],
-      "topicCodes": [
-        "networking"
-      ],
-      "releasesUrl": "https://github.com/yanue/V2rayU/releases",
-      "updatedAt": null,
-      "createdAt": null,
-      "pushedAt": "2026-11-08 13:26:17+00",
-      "latestReleaseDate": "2026-11-08 13:26:18+00",
-      "latestReleaseTag": "v5.4.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 6067857,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "macos": {
-          "tag": "v5.4.1",
-          "publishedAt": "2026-11-08T13:26:18Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 7377936,
-      "name": "ImageGlass",
-      "fullName": "d2phap/ImageGlass",
-      "owner": {
-        "login": "d2phap",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3154213?v=4"
-      },
-      "description": "🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.",
-      "defaultBranch": "develop",
-      "htmlUrl": "https://github.com/d2phap/ImageGlass",
-      "stargazersCount": 15156,
-      "forksCount": 779,
-      "openIssuesCount": 223,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "C#",
-      "topics": [
-        "appimage",
-        "avalonia",
-        "avif",
-        "cross-platform",
-        "csharp",
-        "dotnet",
-        "flatpak",
-        "heic",
-        "image-viewer",
-        "imageglass",
-        "jpeg-xl",
-        "jxl",
-        "linux",
-        "linux-app",
-        "macos",
-        "macos-app",
-        "photo-viewer",
-        "picture-viewer",
-        "raw-image",
-        "winforms"
-      ],
-      "topicCodes": [
-        "photo"
-      ],
-      "releasesUrl": "https://github.com/d2phap/ImageGlass/releases",
-      "updatedAt": "2026-12-05 02:25:18+00",
-      "createdAt": "2012-12-30 16:13:14+00",
-      "pushedAt": "2026-11-30 09:56:23+00",
-      "latestReleaseDate": "2026-09-05 14:34:16+00",
-      "latestReleaseTag": "10.0.6.906",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 8724533,
-      "dailyStars": 11,
-      "trendingScore": 105.58000183105469,
-      "popularityScore": 16714.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "10.0.6.906",
-          "publishedAt": "2026-09-05T14:34:16Z"
-        },
-        "macos": {
-          "tag": "10.0.6.906",
-          "publishedAt": "2026-09-05T14:34:16Z"
-        },
-        "linux": {
-          "tag": "10.0.6.906",
-          "publishedAt": "2026-09-05T14:34:16Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 193526915,
-      "name": "delta",
-      "fullName": "dandavison/delta",
-      "owner": {
-        "login": "dandavison",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/52205?v=4"
-      },
-      "description": "A syntax-highlighting interface for git, diff, blame, and grep/ripgrep",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dandavison/delta",
-      "stargazersCount": 33069,
-      "forksCount": 779,
-      "openIssuesCount": 498,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "Rust",
-      "topics": [
-        "color-themes",
-        "delta",
-        "diff",
-        "git",
-        "git-delta",
-        "pager",
-        "rust",
-        "syntax-highlighter",
-        "tui"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/dandavison/delta/releases",
-      "updatedAt": "2026-12-05 02:09:24+00",
-      "createdAt": "2019-06-24 15:00:13+00",
-      "pushedAt": "2026-12-05 02:05:00+00",
-      "latestReleaseDate": "2026-11-28 19:05:54+00",
-      "latestReleaseTag": "0.23.0",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 2919291,
-      "dailyStars": 41,
-      "trendingScore": 259.1499938964844,
-      "popularityScore": 34627.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "linux": {
-          "tag": "0.23.0",
-          "publishedAt": "2026-11-28T19:05:54Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 353775942,
-      "name": "notesnook",
-      "fullName": "streetwriters/notesnook",
-      "owner": {
-        "login": "streetwriters",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/63662537?v=4"
-      },
-      "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/streetwriters/notesnook",
-      "stargazersCount": 15004,
-      "forksCount": 1060,
-      "openIssuesCount": 1203,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "asp-net-core",
-        "dotnet-core",
-        "electron",
-        "foss",
-        "hacktoberfest",
-        "note-managment",
-        "note-taking",
-        "note-taking-app",
-        "notebook",
-        "notes",
-        "notes-app",
-        "open-source",
-        "opensource",
-        "privacy",
-        "productivity",
-        "react",
-        "react-native",
-        "reactjs",
-        "self-hosted"
-      ],
-      "topicCodes": [
-        "privacy",
-        "notes",
-        "self-hosted"
-      ],
-      "releasesUrl": "https://github.com/streetwriters/notesnook/releases",
-      "updatedAt": "2026-12-04 23:46:20+00",
-      "createdAt": "2021-04-01 17:25:54+00",
-      "pushedAt": "2026-12-05 08:30:31+00",
-      "latestReleaseDate": "2026-11-30 17:48:42+00",
-      "latestReleaseTag": "3.4.18-android",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 8802458,
-      "dailyStars": 4,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "3.4.18-android",
-          "publishedAt": "2026-11-30T17:48:42Z"
-        },
-        "windows": {
-          "tag": "v3.4.14",
-          "publishedAt": "2026-11-23T10:54:07Z"
-        },
-        "macos": {
-          "tag": "v3.4.14",
-          "publishedAt": "2026-11-23T10:54:07Z"
-        },
-        "linux": {
-          "tag": "v3.4.14",
-          "publishedAt": "2026-11-23T10:54:07Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 35780977,
-      "name": "ImageMagick",
-      "fullName": "ImageMagick/ImageMagick",
-      "owner": {
-        "login": "ImageMagick",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/12486768?v=4"
-      },
-      "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ImageMagick/ImageMagick",
-      "stargazersCount": 18005,
-      "forksCount": 1730,
-      "openIssuesCount": 214,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "C",
-      "topics": [
-        "command-line-image-tool",
-        "digital-image-editing",
-        "image-conversion",
-        "image-manipulation",
-        "image-processing",
-        "imagemagick",
-        "mastering-digital-image-alchemy",
-        "open-source-software"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/ImageMagick/ImageMagick/releases",
-      "updatedAt": "2026-12-04 23:39:46+00",
-      "createdAt": "2015-05-17 20:07:50+00",
-      "pushedAt": "2026-12-05 01:52:34+00",
-      "latestReleaseDate": "2026-11-16 19:07:26+00",
-      "latestReleaseTag": "7.1.2-36",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 6714969,
-      "dailyStars": 6,
-      "trendingScore": null,
-      "popularityScore": 21465.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "7.1.2-36",
-          "publishedAt": "2026-11-16T19:07:26Z"
-        },
-        "linux": {
-          "tag": "7.1.2-36",
-          "publishedAt": "2026-11-16T19:07:26Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 367595430,
-      "name": "lx-music-mobile",
-      "fullName": "lyswhut/lx-music-mobile",
-      "owner": {
-        "login": "lyswhut",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/20365169?v=4"
-      },
-      "description": "一个基于 React native 开发的音乐软件",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/lyswhut/lx-music-mobile",
-      "stargazersCount": 19874,
-      "forksCount": 2288,
-      "openIssuesCount": 842,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
-      "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "javascript",
-        "music-player",
-        "react-native-app"
-      ],
-      "topicCodes": [
-        "audio"
-      ],
-      "releasesUrl": "https://github.com/lyswhut/lx-music-mobile/releases",
-      "updatedAt": "2026-09-19 01:58:53+00",
-      "createdAt": null,
-      "pushedAt": "2026-11-29 15:47:40+00",
-      "latestReleaseDate": "2026-11-29 15:48:15+00",
-      "latestReleaseTag": "v1.9.4",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 5482434,
-      "dailyStars": 26,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.9.4",
-          "publishedAt": "2026-11-29T15:48:15Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 3791835,
-      "name": "darktable",
-      "fullName": "darktable-org/darktable",
-      "owner": {
-        "login": "darktable-org",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1561544?v=4"
-      },
-      "description": "darktable is an open source photography workflow application and raw developer",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/darktable-org/darktable",
-      "stargazersCount": 13558,
-      "forksCount": 1538,
-      "openIssuesCount": 636,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "C",
-      "topics": [],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/darktable-org/darktable/releases",
-      "updatedAt": "2026-12-04 15:50:08+00",
-      "createdAt": "2012-03-21 21:53:04+00",
-      "pushedAt": "2026-12-05 00:44:23+00",
-      "latestReleaseDate": "2026-10-04 16:36:31+00",
-      "latestReleaseTag": "release-5.6.2",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 9336122,
-      "dailyStars": 6,
-      "trendingScore": null,
-      "popularityScore": 16634.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "release-5.6.2",
-          "publishedAt": "2026-10-04T16:36:31Z"
-        },
-        "macos": {
-          "tag": "release-5.6.2",
-          "publishedAt": "2026-10-04T16:36:31Z"
-        },
-        "linux": {
-          "tag": "release-5.6.2",
-          "publishedAt": "2026-10-04T16:36:31Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 103370157,
-      "name": "optimizer",
-      "fullName": "hellzerg/optimizer",
-      "owner": {
-        "login": "hellzerg",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3146835?v=4"
-      },
-      "description": "The finest Windows Optimizer",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/hellzerg/optimizer",
-      "stargazersCount": 18450,
-      "forksCount": 1237,
-      "openIssuesCount": 89,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "C#",
-      "topics": [
-        "cleanup",
-        "hosts-file",
-        "optimize",
-        "privacy",
-        "registry-hacks",
-        "registry-tweaks",
-        "startup-items",
-        "toolbox",
-        "tweaks",
-        "windows",
-        "windows-10",
-        "windows-7",
-        "windows-8",
-        "windows-8-1",
-        "windows-tweaks"
-      ],
-      "topicCodes": [
-        "privacy"
-      ],
-      "releasesUrl": "https://github.com/hellzerg/optimizer/releases",
-      "updatedAt": "2026-12-05 02:05:38+00",
-      "createdAt": null,
-      "pushedAt": "2026-11-29 10:15:51+00",
-      "latestReleaseDate": "2026-11-29 10:15:38+00",
-      "latestReleaseTag": "17.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 6335086,
-      "dailyStars": 10,
-      "trendingScore": 141.52999877929688,
-      "popularityScore": 20924.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "17.2",
-          "publishedAt": "2026-11-29T10:15:38Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 325550081,
-      "name": "HeroicGamesLauncher",
-      "fullName": "Heroic-Games-Launcher/HeroicGamesLauncher",
-      "owner": {
-        "login": "Heroic-Games-Launcher",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/77549103?v=4"
-      },
-      "description": "A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
-      "stargazersCount": 12788,
-      "forksCount": 728,
-      "openIssuesCount": 955,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "amazon-prime",
-        "electron",
-        "epic-games-launcher",
-        "epic-games-store",
-        "epic-store",
-        "gaming",
-        "gog",
-        "gog-galaxy",
-        "heroic-games-launcher",
-        "linux",
-        "play-games",
-        "proton",
-        "steam",
-        "wine"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases",
-      "updatedAt": "2026-09-15 01:44:28+00",
-      "createdAt": "2020-12-30 12:51:57+00",
-      "pushedAt": "2026-12-03 15:33:01+00",
-      "latestReleaseDate": "2026-10-15 02:27:48+00",
-      "latestReleaseTag": "v2.22.4",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 20087507,
-      "dailyStars": 0,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v2.22.4",
-          "publishedAt": "2026-10-15T02:27:48Z"
-        },
-        "macos": {
-          "tag": "v2.22.4",
-          "publishedAt": "2026-10-15T02:27:48Z"
-        },
-        "linux": {
-          "tag": "v2.22.4",
-          "publishedAt": "2026-10-15T02:27:48Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 182502850,
-      "name": "gopeed",
-      "fullName": "GopeedLab/gopeed",
-      "owner": {
-        "login": "GopeedLab",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/125134399?v=4"
-      },
-      "description": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/GopeedLab/gopeed",
-      "stargazersCount": 28894,
-      "forksCount": 1890,
-      "openIssuesCount": 392,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "Go",
-      "topics": [
-        "android",
-        "bittorrent",
-        "cross-platform",
-        "download-manger",
-        "downloader",
-        "downloadmanager",
-        "ed2k",
-        "flutter",
-        "ftp",
-        "golang",
-        "hls-downloader",
-        "http",
-        "https",
-        "ios",
-        "m3u8-downloader",
-        "macos",
-        "magnet",
-        "torrent",
-        "ubuntu",
-        "windows"
-      ],
-      "topicCodes": [
-        "networking"
-      ],
-      "releasesUrl": "https://github.com/GopeedLab/gopeed/releases",
-      "updatedAt": "2026-12-01 02:19:44+00",
-      "createdAt": "2019-04-21 07:23:32+00",
-      "pushedAt": "2026-12-05 15:19:56+00",
-      "latestReleaseDate": "2026-11-25 23:38:28+00",
-      "latestReleaseTag": "v2.0.0",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 3024828,
-      "dailyStars": 109,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.0.0",
-          "publishedAt": "2026-11-25T23:38:28Z"
-        },
-        "windows": {
-          "tag": "v2.0.0",
-          "publishedAt": "2026-11-25T23:38:28Z"
-        },
-        "macos": {
-          "tag": "v2.0.0",
-          "publishedAt": "2026-11-25T23:38:28Z"
-        },
-        "linux": {
-          "tag": "v2.0.0",
-          "publishedAt": "2026-11-25T23:38:28Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 198683574,
-      "name": "dolt",
-      "fullName": "dolthub/dolt",
-      "owner": {
-        "login": "dolthub",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/42156961?v=4"
-      },
-      "description": "Dolt – Git for Data",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dolthub/dolt",
-      "stargazersCount": 25054,
-      "forksCount": 932,
-      "openIssuesCount": 668,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
-      "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
-      },
-      "language": "Go",
-      "topics": [
-        "agent-memory",
-        "agent-memory-server",
-        "ai-agents",
-        "ai-database",
-        "data-version-control",
-        "data-versioning",
-        "database",
-        "database-version-control",
-        "database-versioning",
-        "decentralized-database",
-        "git",
-        "git-database",
-        "git-for-data",
-        "git-for-databases",
-        "git-sql",
-        "immutable-database",
-        "mariadb",
-        "mysql",
-        "sql",
-        "version-controlled-database"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/dolthub/dolt/releases",
-      "updatedAt": "2026-12-04 19:50:01+00",
-      "createdAt": "2019-07-24 17:46:25+00",
-      "pushedAt": "2026-12-04 19:30:05+00",
-      "latestReleaseDate": "2026-12-02 19:57:36+00",
-      "latestReleaseTag": "v2.4.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 3688318,
-      "dailyStars": 75,
-      "trendingScore": null,
-      "popularityScore": null,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v2.7.9",
-          "publishedAt": "2026-12-02T19:57:36Z"
-        },
-        "linux": {
-          "tag": "v2.7.9",
-          "publishedAt": "2026-12-02T19:57:36Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 22394357,
-      "name": "osquery",
-      "fullName": "osquery/osquery",
-      "owner": {
-        "login": "osquery",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/8315868?v=4"
-      },
-      "description": "SQL powered operating system instrumentation, monitoring, and analytics.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/osquery/osquery",
-      "stargazersCount": 23826,
-      "forksCount": 2664,
-      "openIssuesCount": 485,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "C++",
-      "topics": [
-        "hacktoberfest",
-        "intrusion-detection",
-        "monitoring",
-        "security",
-        "sql"
-      ],
-      "topicCodes": [
-        "security"
-      ],
-      "releasesUrl": "https://github.com/osquery/osquery/releases",
-      "updatedAt": "2026-12-04 22:48:22+00",
-      "createdAt": "2014-07-29 20:27:33+00",
-      "pushedAt": "2026-12-03 07:04:38+00",
-      "latestReleaseDate": "2026-10-29 01:21:49+00",
-      "latestReleaseTag": "5.23.1",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 3951725,
-      "dailyStars": 2,
-      "trendingScore": 121.63999938964844,
-      "popularityScore": 29154.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "5.24.1",
-          "publishedAt": "2026-10-29T01:21:49Z"
-        },
-        "macos": {
-          "tag": "5.24.1",
-          "publishedAt": "2026-10-29T01:21:49Z"
-        },
-        "linux": {
-          "tag": "5.24.1",
-          "publishedAt": "2026-10-29T01:21:49Z"
         }
       },
       "source_host": null,
