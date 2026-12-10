@@ -1,9 +1,68 @@
 {
   "category": "topics/media",
   "platform": "macos",
-  "lastUpdated": "2026-12-09T14:36:32.443529Z",
-  "totalCount": 74,
+  "lastUpdated": "2026-12-10T16:42:20.451774Z",
+  "totalCount": 83,
   "repositories": [
+    {
+      "id": 783330609,
+      "name": "Youamp",
+      "fullName": "siper/Youamp",
+      "owner": {
+        "login": "siper",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1479676?v=4"
+      },
+      "description": "Material You kotlin multiplatform player for subsonic music stream servers ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/siper/Youamp",
+      "stargazersCount": 274,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "airsonic",
+        "android",
+        "compose-multiplatform",
+        "jetpack-compose",
+        "kmp",
+        "kmp-app",
+        "material-design",
+        "multiplatform",
+        "music-player",
+        "subsonic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/siper/Youamp/releases{/id}",
+      "updatedAt": "2026-11-27T21:00:20Z",
+      "createdAt": "2024-04-07T15:39:05Z",
+      "pushedAt": "2026-11-15T18:01:19Z",
+      "downloadCount": 4404,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.5",
+          "publishedAt": "2026-02-22T05:12:17Z"
+        },
+        "windows": {
+          "tag": "v2.1.5",
+          "publishedAt": "2026-02-22T05:12:17Z"
+        },
+        "macos": {
+          "tag": "v2.1.5",
+          "publishedAt": "2026-02-22T05:12:17Z"
+        },
+        "linux": {
+          "tag": "v2.1.5",
+          "publishedAt": "2026-02-22T05:12:17Z"
+        }
+      },
+      "latestReleaseDate": "2026-02-22T05:12:17Z",
+      "releaseRecency": 291,
+      "releaseRecencyText": "Released 291 days ago"
+    },
     {
       "id": 754217830,
       "name": "PodAura",
@@ -44,7 +103,7 @@
       "updatedAt": "2026-12-08T03:19:28Z",
       "createdAt": "2024-02-07T16:20:43Z",
       "pushedAt": "2026-11-28T18:06:33Z",
-      "downloadCount": 12959,
+      "downloadCount": 12976,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -62,8 +121,8 @@
         }
       },
       "latestReleaseDate": "2026-11-15T16:36:10Z",
-      "releaseRecency": 23,
-      "releaseRecencyText": "Released 23 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 1207521722,
@@ -92,7 +151,7 @@
       "updatedAt": "2026-12-07T16:38:03Z",
       "createdAt": "2026-04-11T03:31:36Z",
       "pushedAt": "2026-11-15T14:06:10Z",
-      "downloadCount": 12632,
+      "downloadCount": 12639,
       "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -118,8 +177,77 @@
         }
       },
       "latestReleaseDate": "2026-11-15T15:29:10Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
+    },
+    {
+      "id": 1326314334,
+      "name": "TMPlayer",
+      "fullName": "dracu-lah/TMPlayer",
+      "owner": {
+        "login": "dracu-lah",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/110589548?v=4"
+      },
+      "description": "TMPlayer is a free, open source, unofficial Telegram media player that plays the videos in your own Telegram chats on Android TV, Fire TV, Android phones, Windows, macOS and Linux, while they are still downloading.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dracu-lah/TMPlayer",
+      "stargazersCount": 285,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "compose-multiplatform",
+        "exoplayer",
+        "fire-tv",
+        "google-tv",
+        "gpl3",
+        "jetpack-compose",
+        "kotlin",
+        "linux",
+        "media-player",
+        "media3",
+        "mpv",
+        "open-source",
+        "streaming",
+        "tdlib",
+        "telegram",
+        "telegram-client",
+        "telegram-video-player",
+        "video-player",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dracu-lah/TMPlayer/releases{/id}",
+      "updatedAt": "2026-12-10T14:08:56Z",
+      "createdAt": "2026-08-07T06:53:04Z",
+      "pushedAt": "2026-12-10T12:38:56Z",
+      "downloadCount": 23874,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.29.0",
+          "publishedAt": "2026-11-26T05:04:07Z"
+        },
+        "windows": {
+          "tag": "v1.29.0",
+          "publishedAt": "2026-11-26T05:04:07Z"
+        },
+        "macos": {
+          "tag": "v1.29.0",
+          "publishedAt": "2026-11-26T05:04:07Z"
+        },
+        "linux": {
+          "tag": "v1.29.0",
+          "publishedAt": "2026-11-26T05:04:07Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-26T05:04:07Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     },
     {
       "id": 1416352714,
@@ -132,8 +260,8 @@
       "description": "Multiplatform music player.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ymusic-io/YMusicV4",
-      "stargazersCount": 384,
-      "forksCount": 93,
+      "stargazersCount": 390,
+      "forksCount": 94,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -142,11 +270,11 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/ymusic-io/YMusicV4/releases{/id}",
-      "updatedAt": "2026-12-09T15:10:03Z",
+      "updatedAt": "2026-12-10T13:31:14Z",
       "createdAt": "2026-10-13T02:31:05Z",
       "pushedAt": "2026-12-08T05:58:00Z",
-      "downloadCount": 4022954,
-      "openIssuesCount": 111,
+      "downloadCount": 4162508,
+      "openIssuesCount": 114,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -171,8 +299,71 @@
         }
       },
       "latestReleaseDate": "2026-12-08T07:09:07Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1279786714,
+      "name": "FuoEvolve",
+      "fullName": "feeluown/FuoEvolve",
+      "owner": {
+        "login": "feeluown",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46749747?v=4"
+      },
+      "description": "Opensource multi-platform music player, based on FeelUOwn.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/feeluown/FuoEvolve",
+      "stargazersCount": 276,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-music-player",
+        "chaquopy",
+        "compose-multiplatform",
+        "feeluown",
+        "feeluown-mobile",
+        "gplv3",
+        "ios",
+        "kmp",
+        "kotlin-multiplatform",
+        "media3",
+        "music-player",
+        "open-source",
+        "python"
+      ],
+      "releasesUrl": "https://api.github.com/repos/feeluown/FuoEvolve/releases{/id}",
+      "updatedAt": "2026-12-10T09:28:56Z",
+      "createdAt": "2026-06-25T02:37:32Z",
+      "pushedAt": "2026-12-07T14:51:32Z",
+      "downloadCount": 6800,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.6.3",
+          "publishedAt": "2026-09-23T15:30:58Z"
+        },
+        "windows": {
+          "tag": "1.6.3",
+          "publishedAt": "2026-09-23T15:30:58Z"
+        },
+        "macos": {
+          "tag": "1.6.3",
+          "publishedAt": "2026-09-23T15:30:58Z"
+        },
+        "linux": {
+          "tag": "1.6.3",
+          "publishedAt": "2026-09-23T15:30:58Z"
+        }
+      },
+      "latestReleaseDate": "2026-09-23T15:30:58Z",
+      "releaseRecency": 78,
+      "releaseRecencyText": "Released 78 days ago"
     },
     {
       "id": 1265227367,
@@ -185,7 +376,7 @@
       "description": "A cross-platform music player with synced lyrics and source plugins, built with Compose Multiplatform.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/TIMER-err/qplayer",
-      "stargazersCount": 570,
+      "stargazersCount": 571,
       "forksCount": 44,
       "language": "Java",
       "topics": [
@@ -200,11 +391,11 @@
         "skia"
       ],
       "releasesUrl": "https://api.github.com/repos/TIMER-err/qplayer/releases{/id}",
-      "updatedAt": "2026-12-08T14:04:44Z",
+      "updatedAt": "2026-12-10T10:22:59Z",
       "createdAt": "2026-06-10T15:24:28Z",
-      "pushedAt": "2026-12-09T01:29:19Z",
-      "downloadCount": 46879,
-      "openIssuesCount": 40,
+      "pushedAt": "2026-12-10T14:50:07Z",
+      "downloadCount": 47320,
+      "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -212,25 +403,25 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.2.3",
-          "publishedAt": "2026-12-07T04:23:07Z"
+          "tag": "v3.2.4",
+          "publishedAt": "2026-12-10T14:54:50Z"
         },
         "windows": {
-          "tag": "v3.2.3",
-          "publishedAt": "2026-12-07T04:23:07Z"
+          "tag": "v3.2.4",
+          "publishedAt": "2026-12-10T14:54:50Z"
         },
         "macos": {
-          "tag": "v3.2.3",
-          "publishedAt": "2026-12-07T04:23:07Z"
+          "tag": "v3.2.4",
+          "publishedAt": "2026-12-10T14:54:50Z"
         },
         "linux": {
-          "tag": "v3.2.3",
-          "publishedAt": "2026-12-07T04:23:07Z"
+          "tag": "v3.2.4",
+          "publishedAt": "2026-12-10T14:54:50Z"
         }
       },
-      "latestReleaseDate": "2026-12-07T04:23:07Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "latestReleaseDate": "2026-12-10T14:54:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 998120819,
@@ -243,15 +434,15 @@
       "description": "Multiplatform Music Player",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fast4x/RiPlay",
-      "stargazersCount": 527,
+      "stargazersCount": 526,
       "forksCount": 41,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/fast4x/RiPlay/releases{/id}",
-      "updatedAt": "2026-12-09T12:49:25Z",
+      "updatedAt": "2026-12-10T09:10:30Z",
       "createdAt": "2025-06-07T22:50:24Z",
-      "pushedAt": "2026-12-09T15:16:13Z",
-      "downloadCount": 192083,
+      "pushedAt": "2026-12-10T17:32:47Z",
+      "downloadCount": 192860,
       "openIssuesCount": 24,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -277,8 +468,8 @@
         }
       },
       "latestReleaseDate": "2026-12-04T22:17:17Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 670590841,
@@ -291,7 +482,7 @@
       "description": "Navidrome, Jellyfin and Emby music player for Android, iOS, macOS, Windows, Linux and Android TV. CarPlay, Android Auto, offline downloads, casting.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/avdept/JellyBoxPlayer",
-      "stargazersCount": 911,
+      "stargazersCount": 912,
       "forksCount": 38,
       "language": "Dart",
       "topics": [
@@ -316,11 +507,11 @@
         "subsonic-client"
       ],
       "releasesUrl": "https://api.github.com/repos/avdept/JellyBoxPlayer/releases{/id}",
-      "updatedAt": "2026-12-09T11:52:33Z",
+      "updatedAt": "2026-12-10T15:03:50Z",
       "createdAt": "2023-07-25T11:48:59Z",
-      "pushedAt": "2026-12-09T14:15:08Z",
-      "downloadCount": 13379,
-      "openIssuesCount": 46,
+      "pushedAt": "2026-12-10T14:29:28Z",
+      "downloadCount": 13460,
+      "openIssuesCount": 47,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -345,8 +536,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T13:49:36Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 606369386,
@@ -359,7 +550,7 @@
       "description": "Music, radio, television and podcast player for Ubuntu, MacOs and maybe soon Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ubuntu-flutter-community/musicpod",
-      "stargazersCount": 672,
+      "stargazersCount": 673,
       "forksCount": 76,
       "language": "Dart",
       "topics": [
@@ -379,10 +570,10 @@
         "ubuntu"
       ],
       "releasesUrl": "https://api.github.com/repos/ubuntu-flutter-community/musicpod/releases{/id}",
-      "updatedAt": "2026-12-07T15:10:46Z",
+      "updatedAt": "2026-12-09T21:00:12Z",
       "createdAt": "2023-02-25T09:25:24Z",
       "pushedAt": "2026-12-05T03:04:17Z",
-      "downloadCount": 18800,
+      "downloadCount": 18809,
       "openIssuesCount": 63,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -400,8 +591,8 @@
         }
       },
       "latestReleaseDate": "2026-10-17T17:57:52Z",
-      "releaseRecency": 52,
-      "releaseRecencyText": "Released 52 days ago"
+      "releaseRecency": 53,
+      "releaseRecencyText": "Released 53 days ago"
     },
     {
       "id": 1239881449,
@@ -414,7 +605,7 @@
       "description": "Cross-platform native music player for local/remote libraries and music servers",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rufin-app/rufin",
-      "stargazersCount": 403,
+      "stargazersCount": 407,
       "forksCount": 24,
       "language": "Rust",
       "topics": [
@@ -440,11 +631,11 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/rufin-app/rufin/releases{/id}",
-      "updatedAt": "2026-12-09T12:43:16Z",
+      "updatedAt": "2026-12-10T14:37:06Z",
       "createdAt": "2026-05-15T14:38:46Z",
-      "pushedAt": "2026-12-09T03:40:26Z",
-      "downloadCount": 9128,
-      "openIssuesCount": 29,
+      "pushedAt": "2026-12-10T17:25:07Z",
+      "downloadCount": 9256,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -469,8 +660,8 @@
         }
       },
       "latestReleaseDate": "2026-11-30T06:12:24Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 1080157453,
@@ -483,8 +674,8 @@
       "description": "Modern cross-platform media server client built with Flutter",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/edde746/plezy",
-      "stargazersCount": 4386,
-      "forksCount": 543,
+      "stargazersCount": 4395,
+      "forksCount": 546,
       "language": "Dart",
       "topics": [
         "cross-platform",
@@ -500,11 +691,11 @@
         "plexmediaserver"
       ],
       "releasesUrl": "https://api.github.com/repos/edde746/plezy/releases{/id}",
-      "updatedAt": "2026-12-09T14:47:32Z",
+      "updatedAt": "2026-12-10T14:48:22Z",
       "createdAt": "2025-10-21T00:37:03Z",
-      "pushedAt": "2026-12-09T15:30:24Z",
-      "downloadCount": 422099,
-      "openIssuesCount": 385,
+      "pushedAt": "2026-12-10T10:45:44Z",
+      "downloadCount": 423272,
+      "openIssuesCount": 388,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -529,8 +720,8 @@
         }
       },
       "latestReleaseDate": "2026-11-09T01:46:46Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago"
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago"
     },
     {
       "id": 24413103,
@@ -564,9 +755,9 @@
       "releasesUrl": "https://api.github.com/repos/zaps166/QMPlay2/releases{/id}",
       "updatedAt": "2026-12-06T08:29:05Z",
       "createdAt": "2014-09-24T11:56:50Z",
-      "pushedAt": "2026-12-07T18:21:22Z",
-      "downloadCount": 759240,
-      "openIssuesCount": 134,
+      "pushedAt": "2026-12-09T16:41:27Z",
+      "downloadCount": 759521,
+      "openIssuesCount": 133,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -587,8 +778,8 @@
         }
       },
       "latestReleaseDate": "2026-08-02T11:24:01Z",
-      "releaseRecency": 129,
-      "releaseRecencyText": "Released 129 days ago"
+      "releaseRecency": 130,
+      "releaseRecencyText": "Released 130 days ago"
     },
     {
       "id": 696575257,
@@ -608,8 +799,8 @@
       "releasesUrl": "https://api.github.com/repos/pure-music/PureMusic/releases{/id}",
       "updatedAt": "2026-12-07T14:44:18Z",
       "createdAt": "2023-09-26T02:53:20Z",
-      "pushedAt": "2026-12-09T11:58:53Z",
-      "downloadCount": 107739,
+      "pushedAt": "2026-12-10T06:28:15Z",
+      "downloadCount": 111102,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -618,21 +809,21 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v6.0.7",
-          "publishedAt": "2026-12-08T04:17:00Z"
+          "tag": "v6.0.10",
+          "publishedAt": "2026-12-10T06:43:37Z"
         },
         "windows": {
-          "tag": "v6.0.7",
-          "publishedAt": "2026-12-08T04:17:00Z"
+          "tag": "v6.0.10",
+          "publishedAt": "2026-12-10T06:43:37Z"
         },
         "macos": {
-          "tag": "v6.0.7",
-          "publishedAt": "2026-12-08T04:17:00Z"
+          "tag": "v6.0.10",
+          "publishedAt": "2026-12-10T06:43:37Z"
         }
       },
-      "latestReleaseDate": "2026-12-08T04:17:00Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-10T06:43:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 774580896,
@@ -646,7 +837,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/adeeteya/Classipod",
       "stargazersCount": 379,
-      "forksCount": 51,
+      "forksCount": 52,
       "language": "Dart",
       "topics": [
         "android",
@@ -673,9 +864,9 @@
       "releasesUrl": "https://api.github.com/repos/adeeteya/Classipod/releases{/id}",
       "updatedAt": "2026-12-09T14:09:55Z",
       "createdAt": "2024-03-19T19:54:43Z",
-      "pushedAt": "2026-12-09T10:12:33Z",
-      "downloadCount": 18905,
-      "openIssuesCount": 25,
+      "pushedAt": "2026-12-09T15:48:57Z",
+      "downloadCount": 18964,
+      "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -700,8 +891,8 @@
         }
       },
       "latestReleaseDate": "2026-10-01T16:43:42Z",
-      "releaseRecency": 68,
-      "releaseRecencyText": "Released 68 days ago"
+      "releaseRecency": 70,
+      "releaseRecencyText": "Released 70 days ago"
     },
     {
       "id": 4591214,
@@ -715,7 +906,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/UniversalMediaServer/UniversalMediaServer",
       "stargazersCount": 2684,
-      "forksCount": 532,
+      "forksCount": 533,
       "language": "Java",
       "topics": [
         "angular",
@@ -731,9 +922,9 @@
       "releasesUrl": "https://api.github.com/repos/UniversalMediaServer/UniversalMediaServer/releases{/id}",
       "updatedAt": "2026-12-08T23:17:32Z",
       "createdAt": "2012-06-07T22:23:22Z",
-      "pushedAt": "2026-12-09T00:20:55Z",
-      "downloadCount": 1958282,
-      "openIssuesCount": 415,
+      "pushedAt": "2026-12-10T08:00:46Z",
+      "downloadCount": 1962520,
+      "openIssuesCount": 417,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -754,8 +945,8 @@
         }
       },
       "latestReleaseDate": "2026-11-01T03:23:59Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago"
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago"
     },
     {
       "id": 1449548089,
@@ -768,8 +959,8 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 14523,
-      "forksCount": 1436,
+      "stargazersCount": 14971,
+      "forksCount": 1501,
       "language": "JavaScript",
       "topics": [
         "android",
@@ -791,11 +982,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-09T15:35:53Z",
+      "updatedAt": "2026-12-10T17:41:32Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-09T11:20:03Z",
-      "downloadCount": 1305263,
-      "openIssuesCount": 39,
+      "pushedAt": "2026-12-10T16:59:45Z",
+      "downloadCount": 1407462,
+      "openIssuesCount": 77,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -803,21 +994,21 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v0.10.20",
-          "publishedAt": "2026-12-08T09:20:05Z"
+          "tag": "v0.11.0",
+          "publishedAt": "2026-12-09T19:59:37Z"
         },
         "windows": {
-          "tag": "v0.10.20",
-          "publishedAt": "2026-12-08T09:20:05Z"
+          "tag": "v0.11.0",
+          "publishedAt": "2026-12-09T19:59:37Z"
         },
         "macos": {
-          "tag": "v0.10.20",
-          "publishedAt": "2026-12-08T09:20:05Z"
+          "tag": "v0.11.0",
+          "publishedAt": "2026-12-09T19:59:37Z"
         }
       },
-      "latestReleaseDate": "2026-12-08T09:20:05Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-09T19:59:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 1129465041,
@@ -848,8 +1039,8 @@
       "releasesUrl": "https://api.github.com/repos/dupitydumb/Audion/releases{/id}",
       "updatedAt": "2026-12-09T03:40:26Z",
       "createdAt": "2026-01-07T06:06:07Z",
-      "pushedAt": "2026-12-09T08:48:27Z",
-      "downloadCount": 4697,
+      "pushedAt": "2026-12-10T03:36:45Z",
+      "downloadCount": 5181,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -875,8 +1066,8 @@
         }
       },
       "latestReleaseDate": "2026-12-04T10:14:45Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 1105953775,
@@ -889,8 +1080,8 @@
       "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chthollyphile/folia-major",
-      "stargazersCount": 14281,
-      "forksCount": 1521,
+      "stargazersCount": 14334,
+      "forksCount": 1526,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -904,11 +1095,11 @@
         "vercel-deployment"
       ],
       "releasesUrl": "https://api.github.com/repos/chthollyphile/folia-major/releases{/id}",
-      "updatedAt": "2026-12-09T15:15:07Z",
+      "updatedAt": "2026-12-10T17:22:27Z",
       "createdAt": "2025-11-28T11:58:07Z",
-      "pushedAt": "2026-12-09T05:35:04Z",
-      "downloadCount": 3277187,
-      "openIssuesCount": 149,
+      "pushedAt": "2026-12-10T10:39:47Z",
+      "downloadCount": 3307663,
+      "openIssuesCount": 151,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -929,8 +1120,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T19:27:23Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago"
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     },
     {
       "id": 1444372497,
@@ -943,8 +1134,8 @@
       "description": "Plug-in media player",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Minireel/HGhub",
-      "stargazersCount": 13583,
-      "forksCount": 9695,
+      "stargazersCount": 13774,
+      "forksCount": 9734,
       "language": "Rust",
       "topics": [
         "android",
@@ -955,11 +1146,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Minireel/HGhub/releases{/id}",
-      "updatedAt": "2026-12-09T15:36:49Z",
+      "updatedAt": "2026-12-10T16:48:50Z",
       "createdAt": "2026-11-03T14:04:27Z",
-      "pushedAt": "2026-12-09T08:13:46Z",
-      "downloadCount": 95363,
-      "openIssuesCount": 17,
+      "pushedAt": "2026-12-10T12:21:52Z",
+      "downloadCount": 99331,
+      "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -984,8 +1175,8 @@
         }
       },
       "latestReleaseDate": "2026-12-09T08:28:26Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 1081230042,
@@ -998,8 +1189,8 @@
       "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nexmoe/VidBee",
-      "stargazersCount": 11269,
-      "forksCount": 879,
+      "stargazersCount": 11280,
+      "forksCount": 881,
       "language": "TypeScript",
       "topics": [
         "ai-summary",
@@ -1024,10 +1215,10 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/nexmoe/VidBee/releases{/id}",
-      "updatedAt": "2026-12-09T14:23:40Z",
+      "updatedAt": "2026-12-10T17:27:36Z",
       "createdAt": "2025-10-22T13:43:42Z",
       "pushedAt": "2026-12-05T10:48:38Z",
-      "downloadCount": 1120384,
+      "downloadCount": 1124488,
       "openIssuesCount": 70,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1049,8 +1240,8 @@
         }
       },
       "latestReleaseDate": "2026-12-05T11:03:02Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 334485392,
@@ -1063,7 +1254,7 @@
       "description": "Cross-platform video downloader — sniff and grab m3u8/HLS streams, Bilibili, YouTube and more. Desktop + Docker + 🦞.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mediago-dev/mediago",
-      "stargazersCount": 9447,
+      "stargazersCount": 9450,
       "forksCount": 837,
       "language": "TypeScript",
       "topics": [
@@ -1078,10 +1269,10 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/mediago-dev/mediago/releases{/id}",
-      "updatedAt": "2026-12-09T15:05:50Z",
+      "updatedAt": "2026-12-10T15:40:38Z",
       "createdAt": "2021-01-30T18:39:00Z",
       "pushedAt": "2026-12-07T17:54:50Z",
-      "downloadCount": 1875383,
+      "downloadCount": 1877117,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1103,8 +1294,8 @@
         }
       },
       "latestReleaseDate": "2026-04-21T16:38:05Z",
-      "releaseRecency": 231,
-      "releaseRecencyText": "Released 231 days ago"
+      "releaseRecency": 233,
+      "releaseRecencyText": "Released 233 days ago"
     },
     {
       "id": 155110271,
@@ -1117,7 +1308,7 @@
       "description": "Cross-platform application to open any website or media in a floating window",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/nilbuild/pennywise",
-      "stargazersCount": 3874,
+      "stargazersCount": 3875,
       "forksCount": 226,
       "language": "JavaScript",
       "topics": [
@@ -1129,10 +1320,10 @@
         "video"
       ],
       "releasesUrl": "https://api.github.com/repos/nilbuild/pennywise/releases{/id}",
-      "updatedAt": "2026-12-09T01:29:24Z",
+      "updatedAt": "2026-12-10T11:20:40Z",
       "createdAt": "2018-10-28T20:01:19Z",
       "pushedAt": "2025-12-22T08:55:32Z",
-      "downloadCount": 271974,
+      "downloadCount": 272116,
       "openIssuesCount": 56,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1154,8 +1345,8 @@
         }
       },
       "latestReleaseDate": "2019-06-29T05:38:49Z",
-      "releaseRecency": 2720,
-      "releaseRecencyText": "Released 2720 days ago"
+      "releaseRecency": 2721,
+      "releaseRecencyText": "Released 2721 days ago"
     },
     {
       "id": 31598574,
@@ -1169,7 +1360,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/martpie/museeks",
       "stargazersCount": 2143,
-      "forksCount": 231,
+      "forksCount": 232,
       "language": "TypeScript",
       "topics": [
         "cross-platform",
@@ -1183,7 +1374,7 @@
       "updatedAt": "2026-12-08T16:50:45Z",
       "createdAt": "2015-03-03T13:01:31Z",
       "pushedAt": "2026-07-03T11:38:11Z",
-      "downloadCount": 981489,
+      "downloadCount": 982470,
       "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1205,8 +1396,8 @@
         }
       },
       "latestReleaseDate": "2026-02-19T11:38:24Z",
-      "releaseRecency": 293,
-      "releaseRecencyText": "Released 293 days ago"
+      "releaseRecency": 294,
+      "releaseRecencyText": "Released 294 days ago"
     },
     {
       "id": 1182488900,
@@ -1219,7 +1410,7 @@
       "description": "🎵 Cross-platform desktop music player with rich lyric support and wide audio format compatibility. 跨平台桌面音乐播放器，支持丰富歌词与多种音频格式",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/SPlayer-Dev/SPlayer-Next",
-      "stargazersCount": 1799,
+      "stargazersCount": 1812,
       "forksCount": 197,
       "language": "TypeScript",
       "topics": [
@@ -1233,11 +1424,11 @@
         "vue"
       ],
       "releasesUrl": "https://api.github.com/repos/SPlayer-Dev/SPlayer-Next/releases{/id}",
-      "updatedAt": "2026-12-09T13:53:37Z",
+      "updatedAt": "2026-12-10T14:04:30Z",
       "createdAt": "2026-03-15T15:37:41Z",
       "pushedAt": "2026-12-09T04:13:21Z",
-      "downloadCount": 192484,
-      "openIssuesCount": 123,
+      "downloadCount": 195030,
+      "openIssuesCount": 124,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1258,8 +1449,8 @@
         }
       },
       "latestReleaseDate": "2026-12-01T16:36:37Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 1340959016,
@@ -1272,8 +1463,8 @@
       "description": "🔥💿 Liner is a desktop player for Windows and Linux that lets you pull your music and playlists from other platforms into one clean app. No ads and bloated features, just synced lyrics and your tracks without anything getting in the way.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tryliner/desktop",
-      "stargazersCount": 1294,
-      "forksCount": 176,
+      "stargazersCount": 1306,
+      "forksCount": 175,
       "language": "TypeScript",
       "topics": [
         "audio",
@@ -1290,11 +1481,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/tryliner/desktop/releases{/id}",
-      "updatedAt": "2026-12-09T15:27:43Z",
+      "updatedAt": "2026-12-10T16:59:56Z",
       "createdAt": "2026-08-20T17:15:43Z",
       "pushedAt": "2026-12-07T21:51:42Z",
-      "downloadCount": 1522369,
-      "openIssuesCount": 91,
+      "downloadCount": 1550175,
+      "openIssuesCount": 92,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1315,8 +1506,8 @@
         }
       },
       "latestReleaseDate": "2026-11-29T22:37:57Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 262680908,
@@ -1348,7 +1539,7 @@
       "updatedAt": "2026-12-06T05:12:57Z",
       "createdAt": "2020-05-10T00:02:32Z",
       "pushedAt": "2026-05-05T07:16:55Z",
-      "downloadCount": 1497,
+      "downloadCount": 1501,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1366,8 +1557,8 @@
         }
       },
       "latestReleaseDate": "2025-02-22T16:06:28Z",
-      "releaseRecency": 654,
-      "releaseRecencyText": "Released 654 days ago"
+      "releaseRecency": 656,
+      "releaseRecencyText": "Released 656 days ago"
     },
     {
       "id": 1177118047,
@@ -1380,7 +1571,7 @@
       "description": "Native desktop music player for Navidrome and other Subsonic servers: a fast local library, smart playlists, lyrics, scrobbling, themes and Orbit for listening together with friends. No telemetry, 16 languages.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Psysonic/psysonic",
-      "stargazersCount": 608,
+      "stargazersCount": 611,
       "forksCount": 74,
       "language": "TypeScript",
       "topics": [
@@ -1404,11 +1595,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Psysonic/psysonic/releases{/id}",
-      "updatedAt": "2026-12-08T19:08:46Z",
+      "updatedAt": "2026-12-10T15:10:18Z",
       "createdAt": "2026-03-09T17:58:53Z",
-      "pushedAt": "2026-12-08T23:53:06Z",
-      "downloadCount": 76274,
-      "openIssuesCount": 62,
+      "pushedAt": "2026-12-10T12:20:41Z",
+      "downloadCount": 76459,
+      "openIssuesCount": 53,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1429,8 +1620,8 @@
         }
       },
       "latestReleaseDate": "2026-10-26T00:01:03Z",
-      "releaseRecency": 44,
-      "releaseRecencyText": "Released 44 days ago"
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago"
     },
     {
       "id": 1138110218,
@@ -1443,7 +1634,7 @@
       "description": "Audiophile music player with gapless playback, parametric EQ, AutoEQ import, and real-time DSP visualizers",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/Boof2015/astra",
-      "stargazersCount": 536,
+      "stargazersCount": 537,
       "forksCount": 25,
       "language": "TypeScript",
       "topics": [
@@ -1457,10 +1648,10 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/Boof2015/astra/releases{/id}",
-      "updatedAt": "2026-12-08T23:51:07Z",
+      "updatedAt": "2026-12-09T19:54:48Z",
       "createdAt": "2026-01-20T08:58:20Z",
       "pushedAt": "2026-12-07T09:04:33Z",
-      "downloadCount": 18540,
+      "downloadCount": 18633,
       "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1482,8 +1673,68 @@
         }
       },
       "latestReleaseDate": "2026-10-07T21:25:19Z",
-      "releaseRecency": 62,
-      "releaseRecencyText": "Released 62 days ago"
+      "releaseRecency": 63,
+      "releaseRecencyText": "Released 63 days ago"
+    },
+    {
+      "id": 492203893,
+      "name": "Amethyst",
+      "fullName": "Geoxor/Amethyst",
+      "owner": {
+        "login": "Geoxor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34042825?v=4"
+      },
+      "description": "A cross-platform music player made with Typescript",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Geoxor/Amethyst",
+      "stargazersCount": 323,
+      "forksCount": 44,
+      "language": "Vue",
+      "topics": [
+        "android-app",
+        "audio",
+        "audio-player",
+        "cross-platform",
+        "electron",
+        "flac",
+        "music",
+        "music-player",
+        "node-graph",
+        "typescript",
+        "vue"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Geoxor/Amethyst/releases{/id}",
+      "updatedAt": "2026-11-29T16:23:44Z",
+      "createdAt": "2022-05-14T12:02:23Z",
+      "pushedAt": "2026-09-21T11:22:36Z",
+      "downloadCount": 191623,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.8",
+          "publishedAt": "2026-01-06T09:05:15Z"
+        },
+        "windows": {
+          "tag": "v2.1.8",
+          "publishedAt": "2026-01-06T09:05:15Z"
+        },
+        "macos": {
+          "tag": "v2.1.8",
+          "publishedAt": "2026-01-06T09:05:15Z"
+        },
+        "linux": {
+          "tag": "v2.1.8",
+          "publishedAt": "2026-01-06T09:05:15Z"
+        }
+      },
+      "latestReleaseDate": "2026-09-21T11:22:37Z",
+      "releaseRecency": 80,
+      "releaseRecencyText": "Released 80 days ago"
     },
     {
       "id": 302603001,
@@ -1496,8 +1747,8 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/qier222/YesPlayMusic",
-      "stargazersCount": 33971,
-      "forksCount": 4687,
+      "stargazersCount": 33999,
+      "forksCount": 4689,
       "language": "Dart",
       "topics": [
         "desktop-app",
@@ -1522,11 +1773,11 @@
         "yesplaymusic-plugin"
       ],
       "releasesUrl": "https://api.github.com/repos/qier222/YesPlayMusic/releases{/id}",
-      "updatedAt": "2026-12-09T15:30:03Z",
+      "updatedAt": "2026-12-10T16:26:08Z",
       "createdAt": "2020-10-09T10:04:21Z",
       "pushedAt": "2026-12-06T08:53:52Z",
-      "downloadCount": 4568680,
-      "openIssuesCount": 38,
+      "downloadCount": 4571259,
+      "openIssuesCount": 42,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1547,8 +1798,8 @@
         }
       },
       "latestReleaseDate": "2026-12-01T12:51:41Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 330576649,
@@ -1561,16 +1812,16 @@
       "description": "Media Downloader is a Qt/C++ front end to yt-dlp, youtube-dl, gallery-dl, lux, you-get, svtplay-dl, aria2c, wget and safari books..",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mhogomchungu/media-downloader",
-      "stargazersCount": 5174,
+      "stargazersCount": 5177,
       "forksCount": 350,
       "language": "C++",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/mhogomchungu/media-downloader/releases{/id}",
-      "updatedAt": "2026-12-09T08:39:36Z",
+      "updatedAt": "2026-12-10T07:10:09Z",
       "createdAt": "2021-01-18T06:36:04Z",
-      "pushedAt": "2026-12-09T12:16:26Z",
-      "downloadCount": 692832,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-10T08:47:18Z",
+      "downloadCount": 693400,
+      "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1587,8 +1838,8 @@
         }
       },
       "latestReleaseDate": "2026-11-04T08:45:16Z",
-      "releaseRecency": 35,
-      "releaseRecencyText": "Released 35 days ago"
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago"
     },
     {
       "id": 14979312,
@@ -1615,8 +1866,8 @@
       "releasesUrl": "https://api.github.com/repos/clementine-player/Clementine/releases{/id}",
       "updatedAt": "2026-12-07T21:24:53Z",
       "createdAt": "2013-12-06T09:55:15Z",
-      "pushedAt": "2026-12-09T03:21:10Z",
-      "downloadCount": 4125406,
+      "pushedAt": "2026-12-10T17:39:19Z",
+      "downloadCount": 4155444,
       "openIssuesCount": 2429,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1638,8 +1889,8 @@
         }
       },
       "latestReleaseDate": "2026-12-07T10:13:21Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 754190568,
@@ -1652,7 +1903,7 @@
       "description": "The Discord music status that works with any media player",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ungive/discord-music-presence",
-      "stargazersCount": 3707,
+      "stargazersCount": 3709,
       "forksCount": 141,
       "language": "C++",
       "topics": [
@@ -1676,11 +1927,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ungive/discord-music-presence/releases{/id}",
-      "updatedAt": "2026-12-09T14:14:27Z",
+      "updatedAt": "2026-12-10T15:04:46Z",
       "createdAt": "2024-02-07T15:20:17Z",
-      "pushedAt": "2026-12-09T01:22:08Z",
-      "downloadCount": 583058,
-      "openIssuesCount": 71,
+      "pushedAt": "2026-12-09T20:42:19Z",
+      "downloadCount": 583995,
+      "openIssuesCount": 69,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1701,8 +1952,8 @@
         }
       },
       "latestReleaseDate": "2026-07-09T16:59:15Z",
-      "releaseRecency": 152,
-      "releaseRecencyText": "Released 152 days ago"
+      "releaseRecency": 154,
+      "releaseRecencyText": "Released 154 days ago"
     },
     {
       "id": 505401707,
@@ -1715,7 +1966,7 @@
       "description": "A customisable music player",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/fooyin/fooyin",
-      "stargazersCount": 2777,
+      "stargazersCount": 2779,
       "forksCount": 133,
       "language": "C++",
       "topics": [
@@ -1740,11 +1991,11 @@
         "waveform"
       ],
       "releasesUrl": "https://api.github.com/repos/fooyin/fooyin/releases{/id}",
-      "updatedAt": "2026-12-09T10:55:46Z",
+      "updatedAt": "2026-12-10T13:37:39Z",
       "createdAt": "2022-06-20T10:52:24Z",
-      "pushedAt": "2026-12-09T14:47:34Z",
-      "downloadCount": 56070,
-      "openIssuesCount": 383,
+      "pushedAt": "2026-12-10T16:53:55Z",
+      "downloadCount": 56671,
+      "openIssuesCount": 387,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1765,8 +2016,8 @@
         }
       },
       "latestReleaseDate": "2026-12-08T19:44:38Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 211858553,
@@ -1779,8 +2030,8 @@
       "description": "The home of Raspberry Pi Imager, a user-friendly tool for creating bootable media for Raspberry Pi devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/raspberrypi/rpi-imager",
-      "stargazersCount": 2694,
-      "forksCount": 479,
+      "stargazersCount": 2695,
+      "forksCount": 480,
       "language": "C++",
       "topics": [
         "raspberry-pi",
@@ -1798,10 +2049,10 @@
         "raspberrypi4"
       ],
       "releasesUrl": "https://api.github.com/repos/raspberrypi/rpi-imager/releases{/id}",
-      "updatedAt": "2026-12-09T11:52:07Z",
+      "updatedAt": "2026-12-10T02:56:20Z",
       "createdAt": "2019-09-30T12:49:05Z",
-      "pushedAt": "2026-12-09T15:17:57Z",
-      "downloadCount": 3403763,
+      "pushedAt": "2026-12-09T16:03:51Z",
+      "downloadCount": 3409106,
       "openIssuesCount": 117,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1823,8 +2074,8 @@
         }
       },
       "latestReleaseDate": "2026-10-08T16:36:14Z",
-      "releaseRecency": 61,
-      "releaseRecencyText": "Released 61 days ago"
+      "releaseRecency": 63,
+      "releaseRecencyText": "Released 63 days ago"
     },
     {
       "id": 58723373,
@@ -1837,7 +2088,7 @@
       "description": "Fedora Media Writer - Write Fedora Images to Portable Media",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FedoraQt/MediaWriter",
-      "stargazersCount": 1457,
+      "stargazersCount": 1459,
       "forksCount": 230,
       "language": "C++",
       "topics": [
@@ -1849,10 +2100,10 @@
         "live-usb"
       ],
       "releasesUrl": "https://api.github.com/repos/FedoraQt/MediaWriter/releases{/id}",
-      "updatedAt": "2026-12-09T12:17:21Z",
+      "updatedAt": "2026-12-10T14:08:00Z",
       "createdAt": "2016-05-13T09:26:16Z",
       "pushedAt": "2026-12-08T10:54:09Z",
-      "downloadCount": 2055165,
+      "downloadCount": 2058419,
       "openIssuesCount": 61,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1870,8 +2121,8 @@
         }
       },
       "latestReleaseDate": "2026-07-13T13:18:04Z",
-      "releaseRecency": 149,
-      "releaseRecencyText": "Released 149 days ago"
+      "releaseRecency": 150,
+      "releaseRecencyText": "Released 150 days ago"
     },
     {
       "id": 1392075712,
@@ -1884,7 +2135,7 @@
       "description": "Native Windows music player: your Spotify library, played from YouTube. No ads, no Premium. C++ / Direct2D, 11 languages.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/shadesofdeath/ShadeTube",
-      "stargazersCount": 372,
+      "stargazersCount": 380,
       "forksCount": 41,
       "language": "C++",
       "topics": [
@@ -1900,11 +2151,11 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/shadesofdeath/ShadeTube/releases{/id}",
-      "updatedAt": "2026-12-08T22:59:15Z",
+      "updatedAt": "2026-12-10T11:15:08Z",
       "createdAt": "2026-09-28T07:03:17Z",
       "pushedAt": "2026-12-08T22:40:46Z",
-      "downloadCount": 4815,
-      "openIssuesCount": 2,
+      "downloadCount": 5046,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1929,8 +2180,52 @@
         }
       },
       "latestReleaseDate": "2026-12-08T18:12:17Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 910489113,
+      "name": "rein_player",
+      "fullName": "Ahurein/rein_player",
+      "owner": {
+        "login": "Ahurein",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43067990?v=4"
+      },
+      "description": "A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Ahurein/rein_player",
+      "stargazersCount": 286,
+      "forksCount": 16,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Ahurein/rein_player/releases{/id}",
+      "updatedAt": "2026-12-09T07:49:10Z",
+      "createdAt": "2024-12-31T12:16:43Z",
+      "pushedAt": "2026-09-26T21:30:36Z",
+      "downloadCount": 12407,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "macos": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-02-08T03:30:08Z"
+        },
+        "linux": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-02-08T03:30:08Z"
+        },
+        "windows": {
+          "tag": "v1.0.1",
+          "publishedAt": "2025-06-06T03:03:55Z"
+        }
+      },
+      "latestReleaseDate": "2026-02-08T03:30:08Z",
+      "releaseRecency": 305,
+      "releaseRecencyText": "Released 305 days ago"
     },
     {
       "id": 468576001,
@@ -1943,7 +2238,7 @@
       "description": "An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Sandakan/Nora",
-      "stargazersCount": 1267,
+      "stargazersCount": 1269,
       "forksCount": 64,
       "language": "TypeScript",
       "topics": [
@@ -1955,10 +2250,10 @@
         "reactjs"
       ],
       "releasesUrl": "https://api.github.com/repos/Sandakan/Nora/releases{/id}",
-      "updatedAt": "2026-12-08T15:19:08Z",
+      "updatedAt": "2026-12-10T17:27:46Z",
       "createdAt": "2022-03-11T02:08:39Z",
-      "pushedAt": "2026-12-09T08:23:19Z",
-      "downloadCount": 375240,
+      "pushedAt": "2026-12-09T18:02:12Z",
+      "downloadCount": 375458,
       "openIssuesCount": 110,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1980,8 +2275,8 @@
         }
       },
       "latestReleaseDate": "2025-03-29T11:40:31Z",
-      "releaseRecency": 620,
-      "releaseRecencyText": "Released 620 days ago"
+      "releaseRecency": 621,
+      "releaseRecencyText": "Released 621 days ago"
     },
     {
       "id": 1416231572,
@@ -1994,16 +2289,16 @@
       "description": "Open-source music player for YouTube Music's catalog, with genres, full albums and playlists. Windows, macOS, Linux, Android, iPhone and Docker. No account needed.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Ernani1234/musike",
-      "stargazersCount": 869,
-      "forksCount": 109,
+      "stargazersCount": 871,
+      "forksCount": 110,
       "language": "TypeScript",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Ernani1234/musike/releases{/id}",
-      "updatedAt": "2026-12-09T06:30:13Z",
+      "updatedAt": "2026-12-10T10:21:44Z",
       "createdAt": "2026-10-12T23:27:38Z",
       "pushedAt": "2026-12-02T22:50:39Z",
-      "downloadCount": 17209,
-      "openIssuesCount": 22,
+      "downloadCount": 17456,
+      "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -2028,8 +2323,8 @@
         }
       },
       "latestReleaseDate": "2026-12-02T22:57:49Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 387501920,
@@ -2055,7 +2350,7 @@
       "updatedAt": "2026-12-08T02:41:30Z",
       "createdAt": "2021-07-19T14:57:15Z",
       "pushedAt": "2026-12-07T01:29:39Z",
-      "downloadCount": 2002526,
+      "downloadCount": 2003795,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2077,8 +2372,8 @@
         }
       },
       "latestReleaseDate": "2026-11-08T19:59:40Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago"
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago"
     },
     {
       "id": 1424819645,
@@ -2091,7 +2386,7 @@
       "description": "Native music player for YouTube Music and Spotify on Android, iOS (Developer Preview), macOS, Windows and Linux with 363+ Built-in App Features, Community Themes and Plugins. Optional webview, fast UI rendering, no ads, no analytics, just mix music! 🎶",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fzn0x/mixmusic",
-      "stargazersCount": 499,
+      "stargazersCount": 502,
       "forksCount": 45,
       "language": "Go",
       "topics": [
@@ -2115,11 +2410,11 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/fzn0x/mixmusic/releases{/id}",
-      "updatedAt": "2026-12-09T12:45:50Z",
+      "updatedAt": "2026-12-10T15:48:19Z",
       "createdAt": "2026-10-18T21:02:40Z",
-      "pushedAt": "2026-12-09T15:26:44Z",
-      "downloadCount": 12437,
-      "openIssuesCount": 51,
+      "pushedAt": "2026-12-10T16:33:16Z",
+      "downloadCount": 12959,
+      "openIssuesCount": 45,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -2144,8 +2439,8 @@
         }
       },
       "latestReleaseDate": "2026-12-05T23:57:55Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 76838017,
@@ -2158,7 +2453,7 @@
       "description": "The modern video player for macOS.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/iina/iina",
-      "stargazersCount": 47496,
+      "stargazersCount": 47504,
       "forksCount": 3029,
       "language": "Swift",
       "topics": [
@@ -2170,11 +2465,11 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/iina/iina/releases{/id}",
-      "updatedAt": "2026-12-09T14:57:18Z",
+      "updatedAt": "2026-12-10T13:56:16Z",
       "createdAt": "2016-12-19T07:18:45Z",
-      "pushedAt": "2026-12-08T18:34:13Z",
-      "downloadCount": 1493933,
-      "openIssuesCount": 2041,
+      "pushedAt": "2026-12-09T21:45:05Z",
+      "downloadCount": 1494851,
+      "openIssuesCount": 2042,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -2187,8 +2482,8 @@
         }
       },
       "latestReleaseDate": "2026-11-29T04:58:35Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 182306991,
@@ -2201,8 +2496,8 @@
       "description": "Pear 🍐 is extension for music player",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/pear-devs/pear-desktop",
-      "stargazersCount": 34209,
-      "forksCount": 2083,
+      "stargazersCount": 34214,
+      "forksCount": 2085,
       "language": "TypeScript",
       "topics": [
         "desktop-app",
@@ -2218,11 +2513,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/pear-devs/pear-desktop/releases{/id}",
-      "updatedAt": "2026-12-09T14:22:37Z",
+      "updatedAt": "2026-12-10T13:14:29Z",
       "createdAt": "2019-04-19T18:14:40Z",
-      "pushedAt": "2026-12-09T00:10:59Z",
-      "downloadCount": 21979378,
-      "openIssuesCount": 805,
+      "pushedAt": "2026-12-09T21:40:37Z",
+      "downloadCount": 22002211,
+      "openIssuesCount": 810,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2243,8 +2538,8 @@
         }
       },
       "latestReleaseDate": "2026-11-15T07:44:26Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 68968979,
@@ -2257,8 +2552,8 @@
       "description": "Streaming music player that finds free music for you",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/nukeop/nuclear",
-      "stargazersCount": 19128,
-      "forksCount": 1364,
+      "stargazersCount": 19135,
+      "forksCount": 1365,
       "language": "TypeScript",
       "topics": [
         "desktop-app",
@@ -2277,10 +2572,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/nukeop/nuclear/releases{/id}",
-      "updatedAt": "2026-12-09T14:53:20Z",
+      "updatedAt": "2026-12-10T15:47:20Z",
       "createdAt": "2016-09-22T22:58:21Z",
-      "pushedAt": "2026-12-09T08:08:59Z",
-      "downloadCount": 975586,
+      "pushedAt": "2026-12-09T20:58:54Z",
+      "downloadCount": 979667,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2302,8 +2597,8 @@
         }
       },
       "latestReleaseDate": "2026-12-04T14:54:01Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 710867462,
@@ -2316,8 +2611,8 @@
       "description": "一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/algerkong/AlgerMusicPlayer",
-      "stargazersCount": 18246,
-      "forksCount": 1518,
+      "stargazersCount": 18274,
+      "forksCount": 1520,
       "language": "TypeScript",
       "topics": [
         "alger",
@@ -2325,10 +2620,10 @@
         "music-player"
       ],
       "releasesUrl": "https://api.github.com/repos/algerkong/AlgerMusicPlayer/releases{/id}",
-      "updatedAt": "2026-12-09T15:00:27Z",
+      "updatedAt": "2026-12-10T15:54:38Z",
       "createdAt": "2023-10-27T15:52:55Z",
       "pushedAt": "2026-12-09T13:37:04Z",
-      "downloadCount": 3434943,
+      "downloadCount": 3443851,
       "openIssuesCount": 133,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2354,8 +2649,8 @@
         }
       },
       "latestReleaseDate": "2026-03-22T14:55:27Z",
-      "releaseRecency": 262,
-      "releaseRecencyText": "Released 262 days ago"
+      "releaseRecency": 263,
+      "releaseRecencyText": "Released 263 days ago"
     },
     {
       "id": 904490600,
@@ -2368,8 +2663,8 @@
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/krillinai/OpenCreator",
-      "stargazersCount": 14988,
-      "forksCount": 1721,
+      "stargazersCount": 15016,
+      "forksCount": 1724,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -2386,10 +2681,10 @@
         "video-translation"
       ],
       "releasesUrl": "https://api.github.com/repos/krillinai/OpenCreator/releases{/id}",
-      "updatedAt": "2026-12-09T15:10:29Z",
+      "updatedAt": "2026-12-10T16:34:52Z",
       "createdAt": "2024-12-17T01:59:22Z",
-      "pushedAt": "2026-12-08T00:57:53Z",
-      "downloadCount": 96062,
+      "pushedAt": "2026-12-10T13:39:40Z",
+      "downloadCount": 97043,
       "openIssuesCount": 51,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2407,8 +2702,8 @@
         }
       },
       "latestReleaseDate": "2026-12-07T11:15:11Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 517572452,
@@ -2421,8 +2716,8 @@
       "description": "A modern self-hosted music player.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/jeffvli/feishin",
-      "stargazersCount": 10625,
-      "forksCount": 639,
+      "stargazersCount": 10637,
+      "forksCount": 642,
       "language": "TypeScript",
       "topics": [
         "jellyfin",
@@ -2433,11 +2728,11 @@
         "subsonic-client"
       ],
       "releasesUrl": "https://api.github.com/repos/jeffvli/feishin/releases{/id}",
-      "updatedAt": "2026-12-09T13:22:06Z",
+      "updatedAt": "2026-12-10T14:36:31Z",
       "createdAt": "2022-07-25T08:02:56Z",
-      "pushedAt": "2026-11-30T17:51:44Z",
-      "downloadCount": 5460242,
-      "openIssuesCount": 378,
+      "pushedAt": "2026-12-10T02:38:53Z",
+      "downloadCount": 5469438,
+      "openIssuesCount": 382,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2458,8 +2753,8 @@
         }
       },
       "latestReleaseDate": "2026-09-15T08:42:26Z",
-      "releaseRecency": 85,
-      "releaseRecencyText": "Released 85 days ago"
+      "releaseRecency": 86,
+      "releaseRecencyText": "Released 86 days ago"
     },
     {
       "id": 1293138603,
@@ -2472,8 +2767,8 @@
       "description": "Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & 1,800+ sites. Built with Tauri 2.0, Rust & Svelte.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OpenSelena/libreget",
-      "stargazersCount": 7823,
-      "forksCount": 994,
+      "stargazersCount": 7848,
+      "forksCount": 996,
       "language": "Rust",
       "topics": [
         "downloadmanager",
@@ -2498,10 +2793,10 @@
         "ytdlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenSelena/libreget/releases{/id}",
-      "updatedAt": "2026-12-09T15:00:37Z",
+      "updatedAt": "2026-12-10T16:49:13Z",
       "createdAt": "2026-07-08T06:17:59Z",
-      "pushedAt": "2026-12-08T17:30:12Z",
-      "downloadCount": 139231,
+      "pushedAt": "2026-12-10T12:58:50Z",
+      "downloadCount": 140616,
       "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2523,8 +2818,8 @@
         }
       },
       "latestReleaseDate": "2026-11-23T05:01:31Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago"
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago"
     },
     {
       "id": 31169720,
@@ -2554,8 +2849,8 @@
       "releasesUrl": "https://api.github.com/repos/Tautulli/Tautulli/releases{/id}",
       "updatedAt": "2026-12-09T10:30:36Z",
       "createdAt": "2015-02-22T16:36:06Z",
-      "pushedAt": "2026-12-08T20:24:57Z",
-      "downloadCount": 634364,
+      "pushedAt": "2026-12-10T06:30:31Z",
+      "downloadCount": 635378,
       "openIssuesCount": 112,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2573,8 +2868,8 @@
         }
       },
       "latestReleaseDate": "2026-12-08T06:14:23Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 708618207,
@@ -2587,7 +2882,7 @@
       "description": "Open-source media server with a web interface and desktop app for anime and manga.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/5rahim/seanime",
-      "stargazersCount": 4391,
+      "stargazersCount": 4394,
       "forksCount": 331,
       "language": "Go",
       "topics": [
@@ -2604,10 +2899,10 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/5rahim/seanime/releases{/id}",
-      "updatedAt": "2026-12-09T13:45:03Z",
+      "updatedAt": "2026-12-10T16:02:04Z",
       "createdAt": "2023-10-23T03:05:04Z",
       "pushedAt": "2026-11-21T09:08:39Z",
-      "downloadCount": 7523060,
+      "downloadCount": 7541163,
       "openIssuesCount": 109,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2629,8 +2924,8 @@
         }
       },
       "latestReleaseDate": "2026-11-21T09:29:58Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago"
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago"
     },
     {
       "id": 337278770,
@@ -2643,15 +2938,15 @@
       "description": "Open-source platform that transforms your personal media library into live, custom TV channels.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ErsatzTV/legacy",
-      "stargazersCount": 3065,
+      "stargazersCount": 3067,
       "forksCount": 227,
       "language": "C#",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/ErsatzTV/legacy/releases{/id}",
-      "updatedAt": "2026-12-09T04:02:13Z",
+      "updatedAt": "2026-12-10T01:47:29Z",
       "createdAt": "2021-02-09T03:15:10Z",
-      "pushedAt": "2026-12-08T18:21:42Z",
-      "downloadCount": 96405,
+      "pushedAt": "2026-12-10T03:34:32Z",
+      "downloadCount": 96504,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2665,8 +2960,8 @@
         }
       },
       "latestReleaseDate": "2026-12-05T15:50:51Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 51886700,
@@ -2679,8 +2974,8 @@
       "description": "Music player from another galaxy :milky_way:",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Taiko2k/Tauon",
-      "stargazersCount": 3024,
-      "forksCount": 177,
+      "stargazersCount": 3028,
+      "forksCount": 178,
       "language": "Python",
       "topics": [
         "audio",
@@ -2698,11 +2993,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Taiko2k/Tauon/releases{/id}",
-      "updatedAt": "2026-12-09T14:22:17Z",
+      "updatedAt": "2026-12-10T15:43:09Z",
       "createdAt": "2016-02-17T02:11:56Z",
-      "pushedAt": "2026-12-09T09:24:33Z",
-      "downloadCount": 125669,
-      "openIssuesCount": 85,
+      "pushedAt": "2026-12-10T08:50:47Z",
+      "downloadCount": 126596,
+      "openIssuesCount": 84,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2710,19 +3005,19 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v15.1.0",
-          "publishedAt": "2026-12-08T22:48:40Z"
+          "tag": "v15.1.1",
+          "publishedAt": "2026-12-10T02:16:49Z"
         },
         "macos": {
-          "tag": "v15.1.0",
-          "publishedAt": "2026-12-08T22:48:40Z"
+          "tag": "v15.1.1",
+          "publishedAt": "2026-12-10T02:16:49Z"
         },
         "linux": {
           "tag": "Extras",
           "publishedAt": "2026-03-03T11:44:17Z"
         }
       },
-      "latestReleaseDate": "2026-12-08T22:48:40Z",
+      "latestReleaseDate": "2026-12-10T02:16:49Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -2755,9 +3050,9 @@
       "releasesUrl": "https://api.github.com/repos/chrisbenincasa/tunarr/releases{/id}",
       "updatedAt": "2026-12-09T09:53:34Z",
       "createdAt": "2024-01-18T20:21:20Z",
-      "pushedAt": "2026-12-09T15:19:19Z",
-      "downloadCount": 61528,
-      "openIssuesCount": 194,
+      "pushedAt": "2026-12-10T15:53:43Z",
+      "downloadCount": 61662,
+      "openIssuesCount": 192,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2774,8 +3069,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T12:48:24Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 4732425,
@@ -2788,16 +3083,16 @@
       "description": "Client/server to synchronize media playback on mpv/VLC/MPC-HC/MPC-BE on many computers",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Syncplay/syncplay",
-      "stargazersCount": 2742,
-      "forksCount": 272,
+      "stargazersCount": 2743,
+      "forksCount": 273,
       "language": "Python",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Syncplay/syncplay/releases{/id}",
-      "updatedAt": "2026-12-08T16:23:17Z",
+      "updatedAt": "2026-12-09T16:12:20Z",
       "createdAt": "2012-06-20T22:49:36Z",
       "pushedAt": "2026-10-12T22:22:57Z",
-      "downloadCount": 989717,
-      "openIssuesCount": 74,
+      "downloadCount": 990116,
+      "openIssuesCount": 75,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2818,8 +3113,8 @@
         }
       },
       "latestReleaseDate": "2026-08-04T18:07:03Z",
-      "releaseRecency": 126,
-      "releaseRecencyText": "Released 126 days ago"
+      "releaseRecency": 127,
+      "releaseRecencyText": "Released 127 days ago"
     },
     {
       "id": 1473475459,
@@ -2832,8 +3127,8 @@
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sol1560/Captae",
-      "stargazersCount": 2308,
-      "forksCount": 284,
+      "stargazersCount": 2348,
+      "forksCount": 287,
       "language": "Rust",
       "topics": [
         "browser-extension",
@@ -2846,10 +3141,10 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/sol1560/Captae/releases{/id}",
-      "updatedAt": "2026-12-09T15:40:38Z",
+      "updatedAt": "2026-12-10T17:03:28Z",
       "createdAt": "2026-11-26T17:28:47Z",
       "pushedAt": "2026-12-03T00:24:39Z",
-      "downloadCount": 28878,
+      "downloadCount": 31118,
       "openIssuesCount": 11,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2871,8 +3166,8 @@
         }
       },
       "latestReleaseDate": "2026-12-02T18:21:56Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 1275653543,
@@ -2885,7 +3180,7 @@
       "description": "巡影 · 开源 AI 影视自动追更与多网盘媒体库整理工具 / Open-source AI agent for cloud drive media tracking & NAS (夸克 Quark / UC / 115 / 123 / 光鸭 Guangya / 天翼 Tianyi)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fancydirty/mediary-scout",
-      "stargazersCount": 2039,
+      "stargazersCount": 2054,
       "forksCount": 165,
       "language": "TypeScript",
       "topics": [
@@ -2906,10 +3201,10 @@
         "vidhub"
       ],
       "releasesUrl": "https://api.github.com/repos/fancydirty/mediary-scout/releases{/id}",
-      "updatedAt": "2026-12-09T07:10:48Z",
+      "updatedAt": "2026-12-10T17:38:58Z",
       "createdAt": "2026-06-21T01:25:20Z",
-      "pushedAt": "2026-12-09T13:37:25Z",
-      "downloadCount": 8692,
+      "pushedAt": "2026-12-10T10:22:27Z",
+      "downloadCount": 8758,
       "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2927,8 +3222,8 @@
         }
       },
       "latestReleaseDate": "2026-11-29T04:00:35Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 1071031551,
@@ -2941,8 +3236,8 @@
       "description": "Your next music player",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Kopuz-org/kopuz",
-      "stargazersCount": 2029,
-      "forksCount": 126,
+      "stargazersCount": 2030,
+      "forksCount": 127,
       "language": "Rust",
       "topics": [
         "applemusic",
@@ -2961,11 +3256,11 @@
         "yt-music"
       ],
       "releasesUrl": "https://api.github.com/repos/Kopuz-org/kopuz/releases{/id}",
-      "updatedAt": "2026-12-08T20:57:38Z",
+      "updatedAt": "2026-12-10T12:22:46Z",
       "createdAt": "2025-10-06T19:13:18Z",
-      "pushedAt": "2026-12-09T13:36:10Z",
-      "downloadCount": 28486,
-      "openIssuesCount": 69,
+      "pushedAt": "2026-12-10T15:32:55Z",
+      "downloadCount": 28687,
+      "openIssuesCount": 72,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -2990,8 +3285,8 @@
         }
       },
       "latestReleaseDate": "2026-12-06T14:03:59Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 1187686777,
@@ -3004,8 +3299,8 @@
       "description": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hanliang97/MatrixMedia",
-      "stargazersCount": 1971,
-      "forksCount": 300,
+      "stargazersCount": 1975,
+      "forksCount": 302,
       "language": "JavaScript",
       "topics": [
         "autovideo",
@@ -3015,11 +3310,11 @@
         "workbuddy-skill"
       ],
       "releasesUrl": "https://api.github.com/repos/hanliang97/MatrixMedia/releases{/id}",
-      "updatedAt": "2026-12-09T13:46:47Z",
+      "updatedAt": "2026-12-10T06:30:12Z",
       "createdAt": "2026-03-21T02:53:24Z",
-      "pushedAt": "2026-12-08T09:48:59Z",
-      "downloadCount": 12161,
-      "openIssuesCount": 10,
+      "pushedAt": "2026-12-10T12:05:27Z",
+      "downloadCount": 12404,
+      "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -3027,21 +3322,21 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.15.5",
-          "publishedAt": "2026-12-08T09:57:51Z"
+          "tag": "v0.15.6",
+          "publishedAt": "2026-12-10T12:15:28Z"
         },
         "macos": {
-          "tag": "v0.15.5",
-          "publishedAt": "2026-12-08T09:57:51Z"
+          "tag": "v0.15.6",
+          "publishedAt": "2026-12-10T12:15:28Z"
         },
         "linux": {
-          "tag": "v0.15.5",
-          "publishedAt": "2026-12-08T09:57:51Z"
+          "tag": "v0.15.6",
+          "publishedAt": "2026-12-10T12:15:28Z"
         }
       },
-      "latestReleaseDate": "2026-12-08T09:57:51Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-10T12:15:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 1093624725,
@@ -3054,8 +3349,8 @@
       "description": "Open-source music player for the desktop and the terminal. Spotify with one sign-in and no developer app, plus YouTube, local files, Subsonic/Navidrome, radio and Qobuz in one queue. Written in Rust.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LargeModGames/spotatui",
-      "stargazersCount": 1924,
-      "forksCount": 246,
+      "stargazersCount": 1927,
+      "forksCount": 249,
       "language": "Rust",
       "topics": [
         "cli",
@@ -3080,11 +3375,11 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/LargeModGames/spotatui/releases{/id}",
-      "updatedAt": "2026-12-08T21:38:07Z",
+      "updatedAt": "2026-12-10T15:56:29Z",
       "createdAt": "2025-11-10T16:10:29Z",
-      "pushedAt": "2026-12-09T14:08:46Z",
-      "downloadCount": 116517,
-      "openIssuesCount": 62,
+      "pushedAt": "2026-12-10T17:12:49Z",
+      "downloadCount": 117481,
+      "openIssuesCount": 57,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -3105,8 +3400,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T11:39:42Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 969355437,
@@ -3119,8 +3414,8 @@
       "description": "An offline macOS music player",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kushalpandya/Petrichor",
-      "stargazersCount": 1804,
-      "forksCount": 82,
+      "stargazersCount": 1806,
+      "forksCount": 83,
       "language": "Swift",
       "topics": [
         "audio-player",
@@ -3134,11 +3429,11 @@
         "ogg-vorbis"
       ],
       "releasesUrl": "https://api.github.com/repos/kushalpandya/Petrichor/releases{/id}",
-      "updatedAt": "2026-12-09T11:02:59Z",
+      "updatedAt": "2026-12-10T13:52:58Z",
       "createdAt": "2025-04-20T00:38:01Z",
       "pushedAt": "2026-11-28T06:01:01Z",
-      "downloadCount": 37989,
-      "openIssuesCount": 37,
+      "downloadCount": 38082,
+      "openIssuesCount": 40,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -3151,8 +3446,8 @@
         }
       },
       "latestReleaseDate": "2026-11-01T18:17:13Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago"
+      "releaseRecency": 38,
+      "releaseRecencyText": "Released 38 days ago"
     },
     {
       "id": 1445695976,
@@ -3165,15 +3460,15 @@
       "description": "A native music player you extend with plugins",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/egoist/mygo-music",
-      "stargazersCount": 1696,
-      "forksCount": 278,
+      "stargazersCount": 1715,
+      "forksCount": 283,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/egoist/mygo-music/releases{/id}",
-      "updatedAt": "2026-12-09T14:13:27Z",
+      "updatedAt": "2026-12-10T13:03:25Z",
       "createdAt": "2026-11-04T13:27:14Z",
       "pushedAt": "2026-12-07T10:06:31Z",
-      "downloadCount": 124043,
+      "downloadCount": 126404,
       "openIssuesCount": 127,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3195,8 +3490,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T05:08:37Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 1310162837,
@@ -3209,7 +3504,7 @@
       "description": "Open-source Grok App — desktop workbench (GUI) for the local Grok Build CLI: sessions, projects, media, automations. Tauri 2.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/RongleCat/grok-app",
-      "stargazersCount": 1575,
+      "stargazersCount": 1574,
       "forksCount": 206,
       "language": "TypeScript",
       "topics": [
@@ -3222,10 +3517,10 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/RongleCat/grok-app/releases{/id}",
-      "updatedAt": "2026-12-08T01:16:22Z",
+      "updatedAt": "2026-12-10T15:47:59Z",
       "createdAt": "2026-07-23T16:43:40Z",
       "pushedAt": "2026-12-09T03:21:14Z",
-      "downloadCount": 318534,
+      "downloadCount": 325124,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3247,8 +3542,8 @@
         }
       },
       "latestReleaseDate": "2026-11-14T15:57:48Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago"
     },
     {
       "id": 1091873942,
@@ -3290,7 +3585,7 @@
       "updatedAt": "2026-12-08T17:54:56Z",
       "createdAt": "2025-11-07T16:41:57Z",
       "pushedAt": "2026-10-23T18:42:38Z",
-      "downloadCount": 329,
+      "downloadCount": 337,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3312,8 +3607,8 @@
         }
       },
       "latestReleaseDate": "2026-07-12T10:50:06Z",
-      "releaseRecency": 150,
-      "releaseRecencyText": "Released 150 days ago"
+      "releaseRecency": 151,
+      "releaseRecencyText": "Released 151 days ago"
     },
     {
       "id": 826280820,
@@ -3333,9 +3628,9 @@
       "releasesUrl": "https://api.github.com/repos/Losses/rune/releases{/id}",
       "updatedAt": "2026-12-04T20:00:47Z",
       "createdAt": "2024-07-09T12:01:46Z",
-      "pushedAt": "2026-12-09T06:41:17Z",
-      "downloadCount": 21571,
-      "openIssuesCount": 11,
+      "pushedAt": "2026-12-10T15:59:22Z",
+      "downloadCount": 21628,
+      "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -3352,8 +3647,8 @@
         }
       },
       "latestReleaseDate": "2025-01-12T04:13:29Z",
-      "releaseRecency": 696,
-      "releaseRecencyText": "Released 696 days ago"
+      "releaseRecency": 697,
+      "releaseRecencyText": "Released 697 days ago"
     },
     {
       "id": 1404772297,
@@ -3366,7 +3661,7 @@
       "description": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/rootscripts/riff",
-      "stargazersCount": 983,
+      "stargazersCount": 986,
       "forksCount": 105,
       "language": "JavaScript",
       "topics": [
@@ -3379,11 +3674,11 @@
         "spotify"
       ],
       "releasesUrl": "https://api.github.com/repos/rootscripts/riff/releases{/id}",
-      "updatedAt": "2026-12-08T19:32:56Z",
+      "updatedAt": "2026-12-10T10:37:13Z",
       "createdAt": "2026-10-04T19:32:53Z",
-      "pushedAt": "2026-12-06T20:17:24Z",
-      "downloadCount": 510359,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-09T19:46:38Z",
+      "downloadCount": 518581,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -3391,21 +3686,21 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.8.1",
-          "publishedAt": "2026-12-01T20:34:43Z"
+          "tag": "v0.8.2",
+          "publishedAt": "2026-12-09T19:46:11Z"
         },
         "macos": {
-          "tag": "v0.8.1",
-          "publishedAt": "2026-12-01T20:34:43Z"
+          "tag": "v0.8.2",
+          "publishedAt": "2026-12-09T19:46:11Z"
         },
         "linux": {
-          "tag": "v0.8.1",
-          "publishedAt": "2026-12-01T20:34:43Z"
+          "tag": "v0.8.2",
+          "publishedAt": "2026-12-09T19:46:11Z"
         }
       },
-      "latestReleaseDate": "2026-12-01T20:34:43Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "latestReleaseDate": "2026-12-09T19:46:11Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 528107459,
@@ -3444,7 +3739,7 @@
       "updatedAt": "2026-12-08T17:10:22Z",
       "createdAt": "2022-08-23T18:00:49Z",
       "pushedAt": "2026-08-08T14:43:01Z",
-      "downloadCount": 8032,
+      "downloadCount": 8052,
       "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3466,8 +3761,8 @@
         }
       },
       "latestReleaseDate": "2026-04-05T15:34:01Z",
-      "releaseRecency": 248,
-      "releaseRecencyText": "Released 248 days ago"
+      "releaseRecency": 249,
+      "releaseRecencyText": "Released 249 days ago"
     },
     {
       "id": 80358021,
@@ -3494,8 +3789,8 @@
       "releasesUrl": "https://api.github.com/repos/icidasset/diffuse/releases{/id}",
       "updatedAt": "2026-12-08T02:37:30Z",
       "createdAt": "2017-01-29T16:49:25Z",
-      "pushedAt": "2026-12-06T18:13:58Z",
-      "downloadCount": 34140,
+      "pushedAt": "2026-12-10T17:04:36Z",
+      "downloadCount": 34164,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3517,8 +3812,8 @@
         }
       },
       "latestReleaseDate": "2025-02-17T16:10:37Z",
-      "releaseRecency": 659,
-      "releaseRecencyText": "Released 659 days ago"
+      "releaseRecency": 661,
+      "releaseRecencyText": "Released 661 days ago"
     },
     {
       "id": 676230189,
@@ -3549,7 +3844,7 @@
       "updatedAt": "2026-12-09T07:30:33Z",
       "createdAt": "2023-08-08T18:13:49Z",
       "pushedAt": "2026-10-03T02:13:54Z",
-      "downloadCount": 41554,
+      "downloadCount": 41619,
       "openIssuesCount": 43,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3571,8 +3866,8 @@
         }
       },
       "latestReleaseDate": "2026-05-13T08:18:54Z",
-      "releaseRecency": 210,
-      "releaseRecencyText": "Released 210 days ago"
+      "releaseRecency": 211,
+      "releaseRecencyText": "Released 211 days ago"
     },
     {
       "id": 826815138,
@@ -3585,7 +3880,7 @@
       "description": "[mirror] Modern music player written in Rust using GPUI with a focus on design and performance",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/hummingbird-player/hummingbird",
-      "stargazersCount": 695,
+      "stargazersCount": 699,
       "forksCount": 43,
       "language": "Rust",
       "topics": [
@@ -3594,10 +3889,10 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/hummingbird-player/hummingbird/releases{/id}",
-      "updatedAt": "2026-12-08T13:28:10Z",
+      "updatedAt": "2026-12-10T17:27:14Z",
       "createdAt": "2024-07-10T12:36:41Z",
       "pushedAt": "2026-12-01T13:58:12Z",
-      "downloadCount": 2757,
+      "downloadCount": 2773,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3619,8 +3914,8 @@
         }
       },
       "latestReleaseDate": "2026-11-26T22:30:15Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago"
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
     },
     {
       "id": 1094316389,
@@ -3650,8 +3945,8 @@
       "updatedAt": "2026-12-07T01:10:57Z",
       "createdAt": "2025-11-11T14:50:32Z",
       "pushedAt": "2026-10-19T15:10:42Z",
-      "downloadCount": 2515,
-      "openIssuesCount": 72,
+      "downloadCount": 2519,
+      "openIssuesCount": 73,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -3672,8 +3967,8 @@
         }
       },
       "latestReleaseDate": "2026-09-24T15:31:43Z",
-      "releaseRecency": 76,
-      "releaseRecencyText": "Released 76 days ago"
+      "releaseRecency": 77,
+      "releaseRecencyText": "Released 77 days ago"
     },
     {
       "id": 1254444652,
@@ -3694,7 +3989,7 @@
       "updatedAt": "2026-12-09T12:55:09Z",
       "createdAt": "2026-05-30T15:17:20Z",
       "pushedAt": "2026-05-31T13:57:40Z",
-      "downloadCount": 35637,
+      "downloadCount": 35899,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3716,8 +4011,8 @@
         }
       },
       "latestReleaseDate": "2026-05-31T14:02:08Z",
-      "releaseRecency": 192,
-      "releaseRecencyText": "Released 192 days ago"
+      "releaseRecency": 193,
+      "releaseRecencyText": "Released 193 days ago"
     },
     {
       "id": 531785468,
@@ -3759,7 +4054,7 @@
       "updatedAt": "2026-12-06T00:32:35Z",
       "createdAt": "2022-09-02T04:52:00Z",
       "pushedAt": "2026-11-10T01:11:11Z",
-      "downloadCount": 10710,
+      "downloadCount": 10716,
       "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3777,8 +4072,8 @@
         }
       },
       "latestReleaseDate": "2026-10-29T19:03:59Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago"
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago"
     },
     {
       "id": 1427550791,
@@ -3792,7 +4087,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mornyeapp/Mornye-Desktop",
       "stargazersCount": 430,
-      "forksCount": 12,
+      "forksCount": 13,
       "language": null,
       "topics": [
         "desktop",
@@ -3816,8 +4111,8 @@
       "updatedAt": "2026-12-09T15:15:10Z",
       "createdAt": "2026-10-20T20:50:25Z",
       "pushedAt": "2026-12-05T19:47:21Z",
-      "downloadCount": 148851,
-      "openIssuesCount": 67,
+      "downloadCount": 152150,
+      "openIssuesCount": 69,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -3838,8 +4133,8 @@
         }
       },
       "latestReleaseDate": "2026-12-05T19:47:21Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 387292838,
@@ -3859,8 +4154,8 @@
       "releasesUrl": "https://api.github.com/repos/rekkyrosso/ampcast/releases{/id}",
       "updatedAt": "2026-12-07T17:36:01Z",
       "createdAt": "2021-07-19T00:04:53Z",
-      "pushedAt": "2026-12-07T21:04:08Z",
-      "downloadCount": 64321,
+      "pushedAt": "2026-12-09T16:51:21Z",
+      "downloadCount": 64451,
       "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -3882,8 +4177,8 @@
         }
       },
       "latestReleaseDate": "2026-10-04T21:21:55Z",
-      "releaseRecency": 65,
-      "releaseRecencyText": "Released 65 days ago"
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago"
     },
     {
       "id": 1183299705,
@@ -3896,8 +4191,8 @@
       "description": "🕶️ Glassy Music is extension for music player",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/NanKillBro/glassy-music-nankill",
-      "stargazersCount": 370,
-      "forksCount": 22,
+      "stargazersCount": 372,
+      "forksCount": 21,
       "language": "TypeScript",
       "topics": [
         "betterlyrics",
@@ -3918,11 +4213,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/NanKillBro/glassy-music-nankill/releases{/id}",
-      "updatedAt": "2026-11-30T17:49:10Z",
+      "updatedAt": "2026-12-10T14:57:26Z",
       "createdAt": "2026-03-16T13:23:35Z",
-      "pushedAt": "2026-12-09T14:16:10Z",
-      "downloadCount": 308643,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-10T02:48:30Z",
+      "downloadCount": 310512,
+      "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -3943,8 +4238,8 @@
         }
       },
       "latestReleaseDate": "2026-11-28T16:19:07Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 1185907462,
@@ -3957,8 +4252,8 @@
       "description": "A modern lossless music player built on Avalonia with rich library features",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/heartached/Noctis",
-      "stargazersCount": 364,
-      "forksCount": 26,
+      "stargazersCount": 365,
+      "forksCount": 27,
       "language": "C#",
       "topics": [
         "audiophile",
@@ -3977,11 +4272,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/heartached/Noctis/releases{/id}",
-      "updatedAt": "2026-12-08T15:21:56Z",
+      "updatedAt": "2026-12-10T02:53:18Z",
       "createdAt": "2026-03-19T04:00:49Z",
       "pushedAt": "2026-12-07T14:44:07Z",
-      "downloadCount": 29966,
-      "openIssuesCount": 18,
+      "downloadCount": 30135,
+      "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -4002,8 +4297,8 @@
         }
       },
       "latestReleaseDate": "2026-11-28T21:29:37Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 1102605468,
@@ -4035,7 +4330,7 @@
       "updatedAt": "2026-12-05T11:08:18Z",
       "createdAt": "2025-11-23T18:56:22Z",
       "pushedAt": "2026-01-19T06:06:31Z",
-      "downloadCount": 8391,
+      "downloadCount": 8402,
       "openIssuesCount": 29,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -4049,8 +4344,224 @@
         }
       },
       "latestReleaseDate": "2026-01-13T17:50:33Z",
-      "releaseRecency": 329,
-      "releaseRecencyText": "Released 329 days ago"
+      "releaseRecency": 330,
+      "releaseRecencyText": "Released 330 days ago"
+    },
+    {
+      "id": 848319999,
+      "name": "rockboxd",
+      "fullName": "tsirysndr/rockboxd",
+      "owner": {
+        "login": "tsirysndr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15877106?v=4"
+      },
+      "description": "A modern, network-enabled music player platform built on Rockbox technology https://www.rockbox.org",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/tsirysndr/rockboxd",
+      "stargazersCount": 305,
+      "forksCount": 5,
+      "language": "C",
+      "topics": [
+        "airplay",
+        "audio",
+        "flatpak",
+        "graphql",
+        "grpc",
+        "libadwaita",
+        "macosx",
+        "mpd",
+        "mpris",
+        "music-player",
+        "music-streaming",
+        "navidrome",
+        "rockbox",
+        "rust",
+        "self-hosted",
+        "snapcast",
+        "tokio",
+        "typescript",
+        "typesense",
+        "zig"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tsirysndr/rockboxd/releases{/id}",
+      "updatedAt": "2026-11-20T05:51:46Z",
+      "createdAt": "2024-08-27T14:45:36Z",
+      "pushedAt": "2026-11-10T01:30:53Z",
+      "downloadCount": 9263,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2026.10.30",
+          "publishedAt": "2026-10-30T06:08:24Z"
+        },
+        "macos": {
+          "tag": "2026.10.30",
+          "publishedAt": "2026-10-30T06:08:24Z"
+        },
+        "linux": {
+          "tag": "2026.10.30",
+          "publishedAt": "2026-10-30T06:08:24Z"
+        }
+      },
+      "latestReleaseDate": "2026-10-30T06:08:24Z",
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago"
+    },
+    {
+      "id": 1160059994,
+      "name": "Snowify",
+      "fullName": "nyakuoff/Snowify",
+      "owner": {
+        "login": "nyakuoff",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/88291924?v=4"
+      },
+      "description": "A desktop music player built with Electron that streams audio from YouTube Music. Clean UI, no accounts, no ads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nyakuoff/Snowify",
+      "stargazersCount": 304,
+      "forksCount": 15,
+      "language": "JavaScript",
+      "topics": [
+        "desktop",
+        "electron",
+        "music",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nyakuoff/Snowify/releases{/id}",
+      "updatedAt": "2026-12-03T18:13:46Z",
+      "createdAt": "2026-02-17T13:51:27Z",
+      "pushedAt": "2026-11-12T16:02:15Z",
+      "downloadCount": 65070,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.3.6",
+          "publishedAt": "2026-11-12T16:02:15Z"
+        },
+        "macos": {
+          "tag": "v1.3.6",
+          "publishedAt": "2026-11-12T16:02:15Z"
+        },
+        "linux": {
+          "tag": "v1.3.6",
+          "publishedAt": "2026-11-12T16:02:15Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-12T16:02:15Z",
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago"
+    },
+    {
+      "id": 1468070204,
+      "name": "Soranix",
+      "fullName": "mixooo/Soranix",
+      "owner": {
+        "login": "mixooo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/101706561?v=4"
+      },
+      "description": "Soranix: classic-style desktop music player for Spotify Premium, SoundCloud and YouTube Music",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mixooo/Soranix",
+      "stargazersCount": 293,
+      "forksCount": 33,
+      "language": "JavaScript",
+      "topics": [
+        "butterchurn",
+        "desktop-app",
+        "electron",
+        "lyrics",
+        "milkdrop",
+        "music-player",
+        "spotify",
+        "spotify-web-api",
+        "winamp",
+        "windows",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mixooo/Soranix/releases{/id}",
+      "updatedAt": "2026-12-10T17:29:05Z",
+      "createdAt": "2026-11-22T23:06:44Z",
+      "pushedAt": "2026-12-09T21:16:25Z",
+      "downloadCount": 1803,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.345",
+          "publishedAt": "2026-12-09T21:16:26Z"
+        },
+        "macos": {
+          "tag": "v1.0.345",
+          "publishedAt": "2026-12-09T21:16:26Z"
+        },
+        "linux": {
+          "tag": "v1.0.345",
+          "publishedAt": "2026-12-09T21:16:26Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-09T21:16:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1130663984,
+      "name": "shellbeats",
+      "fullName": "lalo-space/shellbeats",
+      "owner": {
+        "login": "lalo-space",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/61689946?v=4"
+      },
+      "description": "CLI music player for Linux/Mac. Stream YouTube audio and mp3 download. Minimal, fast, keyboard driven.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lalo-space/shellbeats",
+      "stargazersCount": 257,
+      "forksCount": 38,
+      "language": "C",
+      "topics": [
+        "linux",
+        "music",
+        "music-player",
+        "terminal",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lalo-space/shellbeats/releases{/id}",
+      "updatedAt": "2026-12-05T03:40:41Z",
+      "createdAt": "2026-01-08T20:38:48Z",
+      "pushedAt": "2026-06-18T12:54:46Z",
+      "downloadCount": 586,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "shellbeatsNG",
+          "publishedAt": "2026-04-08T13:49:58Z"
+        },
+        "macos": {
+          "tag": "shellbeatsNG",
+          "publishedAt": "2026-04-08T13:49:58Z"
+        }
+      },
+      "latestReleaseDate": "2026-04-08T13:49:58Z",
+      "releaseRecency": 246,
+      "releaseRecencyText": "Released 246 days ago"
     }
   ]
 }
