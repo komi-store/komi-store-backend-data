@@ -1,246 +1,9 @@
 {
   "category": "topics/networking",
   "platform": "android",
-  "lastUpdated": "2026-12-10T16:42:20.451774Z",
-  "totalCount": 38,
+  "lastUpdated": "2026-12-11T17:56:08.786098Z",
+  "totalCount": 14,
   "repositories": [
-    {
-      "id": 1154162014,
-      "name": "blockads-android",
-      "fullName": "pass-with-high-score/blockads-android",
-      "owner": {
-        "login": "pass-with-high-score",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/173918919?v=4"
-      },
-      "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/pass-with-high-score/blockads-android",
-      "stargazersCount": 2978,
-      "forksCount": 190,
-      "language": "Kotlin",
-      "topics": [
-        "adblocker",
-        "android",
-        "block-ads",
-        "blockads",
-        "dns",
-        "dns-filter",
-        "firewall",
-        "go-mobile",
-        "golang",
-        "https-filtering",
-        "jetpack-compose",
-        "kotlin",
-        "no-root",
-        "privacy",
-        "root",
-        "vpn",
-        "wireguard"
-      ],
-      "releasesUrl": "https://api.github.com/repos/pass-with-high-score/blockads-android/releases{/id}",
-      "updatedAt": "2026-12-10T13:56:45Z",
-      "createdAt": "2026-02-10T04:35:15Z",
-      "pushedAt": "2026-12-10T17:05:46Z",
-      "downloadCount": 209124,
-      "openIssuesCount": 41,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v7.2.2",
-          "publishedAt": "2026-11-29T14:10:13Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-29T14:10:13Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
-    },
-    {
-      "id": 1182138518,
-      "name": "ClintBrowser",
-      "fullName": "jhaiian/ClintBrowser",
-      "owner": {
-        "login": "jhaiian",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/233434694?v=4"
-      },
-      "description": "Lightweight browser with ADM, ad blocking, media capture, and multi-profile support",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jhaiian/ClintBrowser",
-      "stargazersCount": 191,
-      "forksCount": 31,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "arkstore",
-        "browser",
-        "downloder",
-        "jetpack-compose",
-        "kotlin",
-        "material-design",
-        "video-downlaoder"
-      ],
-      "releasesUrl": "https://api.github.com/repos/jhaiian/ClintBrowser/releases{/id}",
-      "updatedAt": "2026-12-10T17:01:27Z",
-      "createdAt": "2026-03-15T04:55:23Z",
-      "pushedAt": "2026-12-09T16:16:29Z",
-      "downloadCount": 10131,
-      "openIssuesCount": 34,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.2.7-r2",
-          "publishedAt": "2026-11-24T07:43:53Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-24T07:43:53Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago"
-    },
-    {
-      "id": 948390891,
-      "name": "Athena",
-      "fullName": "Kin69/Athena",
-      "owner": {
-        "login": "Kin69",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/109698804?v=4"
-      },
-      "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 759,
-      "forksCount": 45,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "dns",
-        "dynamic-colo",
-        "firewall",
-        "foss",
-        "kotlin",
-        "kotlin-android",
-        "material",
-        "mvvm",
-        "network",
-        "opensource",
-        "packets",
-        "privacy",
-        "protection",
-        "root",
-        "secure",
-        "security",
-        "vpn"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
-      "updatedAt": "2026-12-09T23:02:22Z",
-      "createdAt": "2025-03-14T08:56:31Z",
-      "pushedAt": "2026-12-08T14:37:03Z",
-      "downloadCount": 48043,
-      "openIssuesCount": 43,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "1.8",
-          "publishedAt": "2026-01-18T13:36:44Z"
-        }
-      },
-      "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "releaseRecency": 326,
-      "releaseRecencyText": "Released 326 days ago"
-    },
-    {
-      "id": 89195894,
-      "name": "Virtual-Hosts",
-      "fullName": "x-falcon/Virtual-Hosts",
-      "owner": {
-        "login": "x-falcon",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/5160100?v=4"
-      },
-      "description": "hosts for android,implement by vpn mode,supports wildcard DNS records",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/x-falcon/Virtual-Hosts",
-      "stargazersCount": 1681,
-      "forksCount": 288,
-      "language": "Java",
-      "topics": [
-        "android",
-        "dns",
-        "hosts",
-        "java",
-        "virtual",
-        "vpn"
-      ],
-      "releasesUrl": "https://api.github.com/repos/x-falcon/Virtual-Hosts/releases{/id}",
-      "updatedAt": "2026-12-10T14:02:58Z",
-      "createdAt": "2017-04-24T03:54:49Z",
-      "pushedAt": "2026-01-06T14:39:21Z",
-      "downloadCount": 200302,
-      "openIssuesCount": 12,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "2.1.0",
-          "publishedAt": "2019-10-09T13:18:32Z"
-        }
-      },
-      "latestReleaseDate": "2019-10-09T13:18:32Z",
-      "releaseRecency": 2619,
-      "releaseRecencyText": "Released 2619 days ago"
-    },
-    {
-      "id": 87080888,
-      "name": "Daedalus",
-      "fullName": "iTXTech/Daedalus",
-      "owner": {
-        "login": "iTXTech",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/15979485?v=4"
-      },
-      "description": "No root required Android DNS modifier and Hosts/DNSMasq resolver.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/iTXTech/Daedalus",
-      "stargazersCount": 1463,
-      "forksCount": 209,
-      "language": "Java",
-      "topics": [
-        "android",
-        "dns-proxy",
-        "java"
-      ],
-      "releasesUrl": "https://api.github.com/repos/iTXTech/Daedalus/releases{/id}",
-      "updatedAt": "2026-12-06T10:18:09Z",
-      "createdAt": "2017-04-03T14:03:13Z",
-      "pushedAt": "2026-09-26T10:07:16Z",
-      "downloadCount": 180292,
-      "openIssuesCount": 13,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.15.0",
-          "publishedAt": "2022-06-15T07:30:46Z"
-        }
-      },
-      "latestReleaseDate": "2022-06-15T07:30:46Z",
-      "releaseRecency": 1639,
-      "releaseRecencyText": "Released 1639 days ago"
-    },
     {
       "id": 270683546,
       "name": "rethink-app",
@@ -252,8 +15,8 @@
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/celzero/rethink-app",
-      "stargazersCount": 6102,
-      "forksCount": 402,
+      "stargazersCount": 6105,
+      "forksCount": 406,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -274,11 +37,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/celzero/rethink-app/releases{/id}",
-      "updatedAt": "2026-12-10T17:21:15Z",
+      "updatedAt": "2026-12-11T17:45:38Z",
       "createdAt": "2020-06-08T13:41:18Z",
       "pushedAt": "2026-12-05T19:48:08Z",
-      "downloadCount": 310007,
-      "openIssuesCount": 683,
+      "downloadCount": 311132,
+      "openIssuesCount": 686,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -291,456 +54,8 @@
         }
       },
       "latestReleaseDate": "2026-10-13T20:51:16Z",
-      "releaseRecency": 57,
-      "releaseRecencyText": "Released 57 days ago"
-    },
-    {
-      "id": 1396565186,
-      "name": "ZedSecure",
-      "fullName": "CluvexStudio/ZedSecure",
-      "owner": {
-        "login": "CluvexStudio",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/125141320?v=4"
-      },
-      "description": "Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/CluvexStudio/ZedSecure",
-      "stargazersCount": 1152,
-      "forksCount": 146,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "proxy",
-        "shadowsocks",
-        "sing-box",
-        "socks5",
-        "v2ray",
-        "vless",
-        "vmess",
-        "vpn",
-        "xray",
-        "xray-core",
-        "xtls"
-      ],
-      "releasesUrl": "https://api.github.com/repos/CluvexStudio/ZedSecure/releases{/id}",
-      "updatedAt": "2026-12-10T14:20:31Z",
-      "createdAt": "2026-09-29T20:36:24Z",
-      "pushedAt": "2026-11-20T06:48:50Z",
-      "downloadCount": 124199,
-      "openIssuesCount": 34,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.2.0",
-          "publishedAt": "2026-11-19T20:18:55Z"
-        },
-        "windows": {
-          "tag": "v3.2.0",
-          "publishedAt": "2026-11-19T20:18:55Z"
-        },
-        "macos": {
-          "tag": "v3.2.0",
-          "publishedAt": "2026-11-19T20:18:55Z"
-        },
-        "linux": {
-          "tag": "v3.2.0",
-          "publishedAt": "2026-11-19T20:18:55Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-19T20:18:55Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago"
-    },
-    {
-      "id": 843422414,
-      "name": "super-video-downloader",
-      "fullName": "alexch33/super-video-downloader",
-      "owner": {
-        "login": "alexch33",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/33638165?v=4"
-      },
-      "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/alexch33/super-video-downloader",
-      "stargazersCount": 1045,
-      "forksCount": 139,
-      "language": "Kotlin",
-      "topics": [
-        "ad-block",
-        "all-in-one-video-downloader",
-        "all-video-downloader",
-        "android",
-        "android-video-downloader",
-        "audio",
-        "audio-downloader",
-        "download-manager",
-        "downloader-for-youtube",
-        "livestream",
-        "m3u8-downloader",
-        "mpd-downloader",
-        "video",
-        "video-download",
-        "video-download-tool",
-        "video-downloader",
-        "videoplayer",
-        "web-browser",
-        "youtube-dlp"
-      ],
-      "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
-      "updatedAt": "2026-12-09T23:12:06Z",
-      "createdAt": "2024-08-16T13:33:09Z",
-      "pushedAt": "2026-12-06T09:27:05Z",
-      "downloadCount": 125331,
-      "openIssuesCount": 12,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.9.2.2.1",
-          "publishedAt": "2026-12-06T07:59:18Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-06T07:59:18Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
-    },
-    {
-      "id": 1204820321,
-      "name": "adns",
-      "fullName": "eyalm2000/adns",
-      "owner": {
-        "login": "eyalm2000",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/141010573?v=4"
-      },
-      "description": "Android's Private DNS Supercharged",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/eyalm2000/adns",
-      "stargazersCount": 804,
-      "forksCount": 33,
-      "language": "Kotlin",
-      "topics": [
-        "adblock",
-        "adblocker",
-        "android",
-        "dns",
-        "material-3",
-        "material-3-expressive",
-        "nextdns",
-        "nextdns-android",
-        "private-dns",
-        "shizuku"
-      ],
-      "releasesUrl": "https://api.github.com/repos/eyalm2000/adns/releases{/id}",
-      "updatedAt": "2026-12-09T18:27:43Z",
-      "createdAt": "2026-04-08T11:14:02Z",
-      "pushedAt": "2026-11-11T22:53:12Z",
-      "downloadCount": 69359,
-      "openIssuesCount": 19,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.1.9",
-          "publishedAt": "2026-11-03T17:48:55Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-03T17:48:55Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago"
-    },
-    {
-      "id": 1444612309,
-      "name": "android",
-      "fullName": "AnantPlay/android",
-      "owner": {
-        "login": "AnantPlay",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/352088691?v=4"
-      },
-      "description": "AnantPlay: any streaming site, a real player. A TV-first Android app with a native player, ad blocking, in-app WARP and IPTV. Ships with no sources: add them in Settings.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/AnantPlay/android",
-      "stargazersCount": 469,
-      "forksCount": 36,
-      "language": "Java",
-      "topics": [
-        "android",
-        "android-tv",
-        "exoplayer",
-        "iptv",
-        "streaming"
-      ],
-      "releasesUrl": "https://api.github.com/repos/AnantPlay/android/releases{/id}",
-      "updatedAt": "2026-12-10T06:24:58Z",
-      "createdAt": "2026-11-03T17:24:14Z",
-      "pushedAt": "2026-12-08T20:04:11Z",
-      "downloadCount": 24681,
-      "openIssuesCount": 3,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.30.1",
-          "publishedAt": "2026-12-08T20:02:28Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-08T20:02:28Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
-    },
-    {
-      "id": 1297304324,
-      "name": "aerium-browser-core",
-      "fullName": "aerium-browser/aerium-browser-core",
-      "owner": {
-        "login": "aerium-browser",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/307560897?v=4"
-      },
-      "description": "Fast, private Chromium browser for Android with desktop extensions and a built-in ad blocker using extensions.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/aerium-browser/aerium-browser-core",
-      "stargazersCount": 343,
-      "forksCount": 9,
-      "language": "Java",
-      "topics": [
-        "ad-block",
-        "android",
-        "android-browser",
-        "anti-fingerprinting",
-        "anti-tracking",
-        "browser",
-        "chrome-extensions",
-        "chromium",
-        "chromium-browser",
-        "chromium-fork",
-        "extensions",
-        "mobile-browers",
-        "mobile-browsers",
-        "open-source",
-        "privacy",
-        "privacy-browser",
-        "privacy-focused",
-        "ublock-origin",
-        "web-browser"
-      ],
-      "releasesUrl": "https://api.github.com/repos/aerium-browser/aerium-browser-core/releases{/id}",
-      "updatedAt": "2026-12-10T15:58:49Z",
-      "createdAt": "2026-07-11T09:26:28Z",
-      "pushedAt": "2026-12-10T03:24:24Z",
-      "downloadCount": 16433,
-      "openIssuesCount": 7,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v160.0.8195.15",
-          "publishedAt": "2026-12-07T16:03:46Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-07T16:03:46Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
-    },
-    {
-      "id": 397230660,
-      "name": "PrivateDNSAndroid",
-      "fullName": "karasevm/PrivateDNSAndroid",
-      "owner": {
-        "login": "karasevm",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/55098497?v=4"
-      },
-      "description": "Quick settings tile to switch active private DNS server",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/karasevm/PrivateDNSAndroid",
-      "stargazersCount": 1085,
-      "forksCount": 135,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-quicksettings",
-        "dns-over-https",
-        "dns-over-tls",
-        "private-dns"
-      ],
-      "releasesUrl": "https://api.github.com/repos/karasevm/PrivateDNSAndroid/releases{/id}",
-      "updatedAt": "2026-12-08T20:29:41Z",
-      "createdAt": "2021-08-17T11:36:34Z",
-      "pushedAt": "2026-10-29T21:27:39Z",
-      "downloadCount": 54685,
-      "openIssuesCount": 12,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.11.0",
-          "publishedAt": "2025-08-05T11:32:57Z"
-        }
-      },
-      "latestReleaseDate": "2025-08-05T11:32:57Z",
-      "releaseRecency": 492,
-      "releaseRecencyText": "Released 492 days ago"
-    },
-    {
-      "id": 1025906588,
-      "name": "com.wizpizz.reddidnt",
-      "fullName": "Xposed-Modules-Repo/com.wizpizz.reddidnt",
-      "owner": {
-        "login": "Xposed-Modules-Repo",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/78217009?v=4"
-      },
-      "description": "LSPosed Reddit Ad Blocker | Reddidn't",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Xposed-Modules-Repo/com.wizpizz.reddidnt",
-      "stargazersCount": 228,
-      "forksCount": 3,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-application",
-        "lsposed",
-        "lsposed-module",
-        "reddit",
-        "reddit-client",
-        "root",
-        "xposed",
-        "xposed-module"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Xposed-Modules-Repo/com.wizpizz.reddidnt/releases{/id}",
-      "updatedAt": "2026-11-25T23:40:44Z",
-      "createdAt": "2025-07-25T02:26:30Z",
-      "pushedAt": "2026-11-20T17:41:29Z",
-      "downloadCount": 41981,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "8-2.0.0",
-          "publishedAt": "2026-07-18T11:20:03Z"
-        }
-      },
-      "latestReleaseDate": "2026-07-18T11:20:03Z",
-      "releaseRecency": 145,
-      "releaseRecencyText": "Released 145 days ago"
-    },
-    {
-      "id": 1147541225,
-      "name": "SlipNet",
-      "fullName": "anonvector/SlipNet",
-      "owner": {
-        "login": "anonvector",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/258689915?v=4"
-      },
-      "description": "Android VPN client with DNS tunneling (DNSTT, NoizDNS & Slipstream), NaiveProxy, SSH, Tor, and DoH support — featuring a built-in DNS scanner.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/anonvector/SlipNet",
-      "stargazersCount": 1618,
-      "forksCount": 154,
-      "language": "C",
-      "topics": [
-        "android",
-        "dnstt",
-        "kotlin",
-        "slipstream",
-        "tunneling"
-      ],
-      "releasesUrl": "https://api.github.com/repos/anonvector/SlipNet/releases{/id}",
-      "updatedAt": "2026-12-09T21:15:25Z",
-      "createdAt": "2026-02-01T22:36:34Z",
-      "pushedAt": "2026-11-03T06:44:40Z",
-      "downloadCount": 165309,
-      "openIssuesCount": 43,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.5.6",
-          "publishedAt": "2026-11-03T06:14:09Z"
-        },
-        "windows": {
-          "tag": "v2.5.3",
-          "publishedAt": "2026-04-26T17:09:55Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-03T06:14:09Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago"
-    },
-    {
-      "id": 1325352831,
-      "name": "MSN-GUARD",
-      "fullName": "mbm110/MSN-GUARD",
-      "owner": {
-        "login": "mbm110",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/46137296?v=4"
-      },
-      "description": "Device-wide Android VPN for difficult networks. Methods: WARP, MASQUE, WireGuard, Psiphon, Tor, Foxy, SHARD, Lantern, and DNS Tunneling (StormDNS, MasterDNS, CottenDNS, Soar, DNSTT, VayDNS, NoizDNS).",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/mbm110/MSN-GUARD",
-      "stargazersCount": 816,
-      "forksCount": 141,
-      "language": "C",
-      "topics": [
-        "android",
-        "censorship-circumvention",
-        "dpi-bypass",
-        "http3",
-        "iran",
-        "kotlin",
-        "masque",
-        "psiphon",
-        "quic",
-        "rust",
-        "tun2socks",
-        "vpn",
-        "vpnservice",
-        "wireguard"
-      ],
-      "releasesUrl": "https://api.github.com/repos/mbm110/MSN-GUARD/releases{/id}",
-      "updatedAt": "2026-12-10T16:40:40Z",
-      "createdAt": "2026-08-06T14:32:50Z",
-      "pushedAt": "2026-12-10T16:57:20Z",
-      "downloadCount": 295504,
-      "openIssuesCount": 14,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.5",
-          "publishedAt": "2026-12-10T10:42:51Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-10T10:42:51Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago"
     },
     {
       "id": 678716433,
@@ -753,8 +68,8 @@
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/concord-net/FlClash",
-      "stargazersCount": 68592,
-      "forksCount": 4595,
+      "stargazersCount": 68799,
+      "forksCount": 4611,
       "language": "Dart",
       "topics": [
         "clash",
@@ -768,11 +83,11 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/concord-net/FlClash/releases{/id}",
-      "updatedAt": "2026-12-10T17:33:12Z",
+      "updatedAt": "2026-12-11T18:42:56Z",
       "createdAt": "2023-08-15T07:47:22Z",
-      "pushedAt": "2026-12-10T02:29:52Z",
-      "downloadCount": 20956220,
-      "openIssuesCount": 173,
+      "pushedAt": "2026-12-11T16:40:51Z",
+      "downloadCount": 21009146,
+      "openIssuesCount": 176,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -797,8 +112,8 @@
         }
       },
       "latestReleaseDate": "2026-11-26T08:31:49Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 643504282,
@@ -811,8 +126,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hiddify/hiddify-app",
-      "stargazersCount": 34962,
-      "forksCount": 3333,
+      "stargazersCount": 34986,
+      "forksCount": 3336,
       "language": "Dart",
       "topics": [
         "clash",
@@ -835,11 +150,11 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/hiddify/hiddify-app/releases{/id}",
-      "updatedAt": "2026-12-10T17:47:54Z",
+      "updatedAt": "2026-12-11T18:02:51Z",
       "createdAt": "2023-05-21T11:30:14Z",
       "pushedAt": "2026-12-10T11:25:40Z",
-      "downloadCount": 25261674,
-      "openIssuesCount": 110,
+      "downloadCount": 25292932,
+      "openIssuesCount": 116,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -864,8 +179,8 @@
         }
       },
       "latestReleaseDate": "2026-11-19T07:44:59Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago"
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago"
     },
     {
       "id": 71009741,
@@ -900,120 +215,8 @@
         }
       },
       "latestReleaseDate": "2017-06-02T07:19:36Z",
-      "releaseRecency": 3478,
-      "releaseRecencyText": "Released 3478 days ago"
-    },
-    {
-      "id": 3280827,
-      "name": "proxydroid",
-      "fullName": "madeye/proxydroid",
-      "owner": {
-        "login": "madeye",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/627917?v=4"
-      },
-      "description": "Global Proxy for Android",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/madeye/proxydroid",
-      "stargazersCount": 2570,
-      "forksCount": 751,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/madeye/proxydroid/releases{/id}",
-      "updatedAt": "2026-12-09T14:12:49Z",
-      "createdAt": "2012-01-27T07:20:07Z",
-      "pushedAt": "2026-05-12T06:40:47Z",
-      "downloadCount": 16312,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.4.0",
-          "publishedAt": "2026-02-06T02:02:26Z"
-        }
-      },
-      "latestReleaseDate": "2026-02-06T02:02:26Z",
-      "releaseRecency": 307,
-      "releaseRecencyText": "Released 307 days ago"
-    },
-    {
-      "id": 1234380117,
-      "name": "WhiteDNS-Android",
-      "fullName": "WhiteDNS/WhiteDNS-Android",
-      "owner": {
-        "login": "WhiteDNS",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/294980615?v=4"
-      },
-      "description": "Source-available Android DNS tunneling client with VPN and proxy modes, backed by MasterDNS & StormDNS.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/WhiteDNS/WhiteDNS-Android",
-      "stargazersCount": 1555,
-      "forksCount": 103,
-      "language": "Kotlin",
-      "topics": [
-        "masterdns",
-        "vpn",
-        "vpn-client"
-      ],
-      "releasesUrl": "https://api.github.com/repos/WhiteDNS/WhiteDNS-Android/releases{/id}",
-      "updatedAt": "2026-12-10T17:38:09Z",
-      "createdAt": "2026-05-10T05:27:42Z",
-      "pushedAt": "2026-12-09T05:04:07Z",
-      "downloadCount": 200063,
-      "openIssuesCount": 32,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "1.6.18",
-          "publishedAt": "2026-12-09T05:18:12Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-09T05:18:12Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
-    },
-    {
-      "id": 789066441,
-      "name": "DNSNet",
-      "fullName": "t895/DNSNet",
-      "owner": {
-        "login": "t895",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/14132249?v=4"
-      },
-      "description": "DNS filter for Android",
-      "defaultBranch": "a-couple-updates",
-      "htmlUrl": "https://github.com/t895/DNSNet",
-      "stargazersCount": 1006,
-      "forksCount": 46,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/t895/DNSNet/releases{/id}",
-      "updatedAt": "2026-12-10T16:44:04Z",
-      "createdAt": "2024-04-19T16:36:07Z",
-      "pushedAt": "2026-12-05T22:29:49Z",
-      "downloadCount": 73427,
-      "openIssuesCount": 36,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "1.3.17",
-          "publishedAt": "2026-10-08T11:14:57Z"
-        }
-      },
-      "latestReleaseDate": "2026-10-08T11:14:57Z",
-      "releaseRecency": 63,
-      "releaseRecencyText": "Released 63 days ago"
+      "releaseRecency": 3479,
+      "releaseRecencyText": "Released 3479 days ago"
     },
     {
       "id": 5057173,
@@ -1026,7 +229,7 @@
       "description": "AdAway is a free and open source ad blocker for Android. ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/AdAway/AdAway",
-      "stargazersCount": 9728,
+      "stargazersCount": 9734,
       "forksCount": 741,
       "language": "C",
       "topics": [
@@ -1037,10 +240,10 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/AdAway/AdAway/releases{/id}",
-      "updatedAt": "2026-12-10T13:34:08Z",
+      "updatedAt": "2026-12-11T13:21:49Z",
       "createdAt": "2012-07-15T15:34:47Z",
       "pushedAt": "2026-11-11T10:34:54Z",
-      "downloadCount": 2753351,
+      "downloadCount": 2754222,
       "openIssuesCount": 678,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1054,130 +257,8 @@
         }
       },
       "latestReleaseDate": "2024-10-27T14:19:54Z",
-      "releaseRecency": 774,
-      "releaseRecencyText": "Released 774 days ago"
-    },
-    {
-      "id": 377236919,
-      "name": "Exclave",
-      "fullName": "ExclaveNetwork/Exclave",
-      "owner": {
-        "login": "ExclaveNetwork",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/287472751?v=4"
-      },
-      "description": "Proxy client",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/ExclaveNetwork/Exclave",
-      "stargazersCount": 3017,
-      "forksCount": 192,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/ExclaveNetwork/Exclave/releases{/id}",
-      "updatedAt": "2026-12-10T13:54:41Z",
-      "createdAt": "2021-06-15T17:04:29Z",
-      "pushedAt": "2026-12-10T09:46:57Z",
-      "downloadCount": 703888,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "0.17.81",
-          "publishedAt": "2026-12-09T16:36:36Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-09T16:36:36Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
-    },
-    {
-      "id": 561890229,
-      "name": "box_for_magisk",
-      "fullName": "taamarin/box_for_magisk",
-      "owner": {
-        "login": "taamarin",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/71506581?v=4"
-      },
-      "description": "Transparent Proxy for Android(root) ",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/taamarin/box_for_magisk",
-      "stargazersCount": 2542,
-      "forksCount": 300,
-      "language": "Shell",
-      "topics": [
-        "android",
-        "clash",
-        "hysteria",
-        "hysteria2",
-        "magisk-module",
-        "mihomo",
-        "root",
-        "shell-scripts",
-        "sing-box",
-        "tunnel",
-        "v2ray",
-        "vpn-client",
-        "xray"
-      ],
-      "releasesUrl": "https://api.github.com/repos/taamarin/box_for_magisk/releases{/id}",
-      "updatedAt": "2026-12-09T14:08:24Z",
-      "createdAt": "2022-11-04T18:17:34Z",
-      "pushedAt": "2026-10-12T15:12:03Z",
-      "downloadCount": 127672,
-      "openIssuesCount": 82,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.10.2",
-          "publishedAt": "2025-09-05T12:45:22Z"
-        }
-      },
-      "latestReleaseDate": "2025-09-05T12:45:22Z",
-      "releaseRecency": 461,
-      "releaseRecencyText": "Released 461 days ago"
-    },
-    {
-      "id": 1166160613,
-      "name": "RVX-Spotify",
-      "fullName": "simoabid/RVX-Spotify",
-      "owner": {
-        "login": "simoabid",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/169913102?v=4"
-      },
-      "description": "The goal of this fork is to: - Fix Ad blocking issues, - Fix bugs and compatibility issues, - Keep the project working with newer dependencies, - Improve stability and maintainability, - Continue development where the original repository stopped",
-      "defaultBranch": "fix/fix-auto-logouts",
-      "htmlUrl": "https://github.com/simoabid/RVX-Spotify",
-      "stargazersCount": 189,
-      "forksCount": 8,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/simoabid/RVX-Spotify/releases{/id}",
-      "updatedAt": "2026-12-08T08:10:50Z",
-      "createdAt": "2026-02-24T23:55:16Z",
-      "pushedAt": "2026-03-23T02:43:55Z",
-      "downloadCount": 15212,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v260318",
-          "publishedAt": "2026-03-18T01:58:09Z"
-        }
-      },
-      "latestReleaseDate": "2026-03-18T01:58:09Z",
-      "releaseRecency": 267,
-      "releaseRecencyText": "Released 267 days ago"
+      "releaseRecency": 775,
+      "releaseRecencyText": "Released 775 days ago"
     },
     {
       "id": 1217102150,
@@ -1191,7 +272,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/therealaleph/MasterHttpRelayVPN-RUST",
       "stargazersCount": 3660,
-      "forksCount": 541,
+      "forksCount": 540,
       "language": "Rust",
       "topics": [
         "anti-censorship",
@@ -1213,10 +294,10 @@
         "tls"
       ],
       "releasesUrl": "https://api.github.com/repos/therealaleph/MasterHttpRelayVPN-RUST/releases{/id}",
-      "updatedAt": "2026-12-10T12:56:38Z",
+      "updatedAt": "2026-12-10T22:30:22Z",
       "createdAt": "2026-04-21T14:46:31Z",
       "pushedAt": "2026-10-12T18:35:32Z",
-      "downloadCount": 3655025,
+      "downloadCount": 3655309,
       "openIssuesCount": 184,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1234,8 +315,8 @@
         }
       },
       "latestReleaseDate": "2026-10-12T18:33:58Z",
-      "releaseRecency": 58,
-      "releaseRecencyText": "Released 58 days ago"
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago"
     },
     {
       "id": 714929749,
@@ -1248,16 +329,16 @@
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/KaringX/karing",
-      "stargazersCount": 16574,
-      "forksCount": 1385,
+      "stargazersCount": 16591,
+      "forksCount": 1386,
       "language": "Dart",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/KaringX/karing/releases{/id}",
-      "updatedAt": "2026-12-10T15:06:32Z",
+      "updatedAt": "2026-12-11T16:14:43Z",
       "createdAt": "2023-11-06T06:16:18Z",
-      "pushedAt": "2026-12-10T11:38:27Z",
-      "downloadCount": 7576941,
-      "openIssuesCount": 90,
+      "pushedAt": "2026-12-11T07:58:58Z",
+      "downloadCount": 7616943,
+      "openIssuesCount": 92,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1282,8 +363,8 @@
         }
       },
       "latestReleaseDate": "2026-11-19T03:17:40Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago"
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago"
     },
     {
       "id": 649662864,
@@ -1296,7 +377,7 @@
       "description": "Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wanghongenpin/proxypin",
-      "stargazersCount": 14610,
+      "stargazersCount": 14613,
       "forksCount": 1319,
       "language": "Dart",
       "topics": [
@@ -1308,11 +389,11 @@
         "zhuabao"
       ],
       "releasesUrl": "https://api.github.com/repos/wanghongenpin/proxypin/releases{/id}",
-      "updatedAt": "2026-12-10T17:39:38Z",
+      "updatedAt": "2026-12-11T17:58:37Z",
       "createdAt": "2023-06-05T11:16:00Z",
-      "pushedAt": "2026-12-10T13:19:08Z",
-      "downloadCount": 258061,
-      "openIssuesCount": 80,
+      "pushedAt": "2026-12-10T22:41:18Z",
+      "downloadCount": 258653,
+      "openIssuesCount": 74,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1337,8 +418,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T20:00:36Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 257841809,
@@ -1351,15 +432,15 @@
       "description": "Cromite a Bromite fork with ad blocking and privacy enhancements; take back your browser!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/uazo/cromite",
-      "stargazersCount": 8599,
-      "forksCount": 342,
+      "stargazersCount": 8606,
+      "forksCount": 343,
       "language": "C++",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/uazo/cromite/releases{/id}",
-      "updatedAt": "2026-12-10T16:08:50Z",
+      "updatedAt": "2026-12-11T16:44:20Z",
       "createdAt": "2020-04-22T08:38:25Z",
-      "pushedAt": "2026-12-10T15:50:35Z",
-      "downloadCount": 4177966,
+      "pushedAt": "2026-12-11T16:23:54Z",
+      "downloadCount": 4182421,
       "openIssuesCount": 612,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1373,44 +454,8 @@
         }
       },
       "latestReleaseDate": "2026-09-15T11:51:14Z",
-      "releaseRecency": 86,
-      "releaseRecencyText": "Released 86 days ago"
-    },
-    {
-      "id": 1442153820,
-      "name": "BPB-VPN",
-      "fullName": "bia-pain-bache/BPB-VPN",
-      "owner": {
-        "login": "bia-pain-bache",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/155004885?v=4"
-      },
-      "description": "An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/bia-pain-bache/BPB-VPN",
-      "stargazersCount": 562,
-      "forksCount": 38,
-      "language": "Dart",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/bia-pain-bache/BPB-VPN/releases{/id}",
-      "updatedAt": "2026-12-10T11:28:48Z",
-      "createdAt": "2026-11-01T19:17:24Z",
-      "pushedAt": "2026-12-02T21:09:51Z",
-      "downloadCount": 39213,
-      "openIssuesCount": 6,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.3.2",
-          "publishedAt": "2026-11-27T13:56:07Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-27T13:56:07Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago"
+      "releaseRecency": 87,
+      "releaseRecencyText": "Released 87 days ago"
     },
     {
       "id": 509091576,
@@ -1423,15 +468,15 @@
       "description": "The universal proxy platform",
       "defaultBranch": "testing",
       "htmlUrl": "https://github.com/SagerNet/sing-box",
-      "stargazersCount": 40790,
-      "forksCount": 5084,
+      "stargazersCount": 40830,
+      "forksCount": 5089,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/SagerNet/sing-box/releases{/id}",
-      "updatedAt": "2026-12-10T16:24:30Z",
+      "updatedAt": "2026-12-11T18:01:58Z",
       "createdAt": "2022-06-30T13:27:22Z",
-      "pushedAt": "2026-12-10T15:45:18Z",
-      "downloadCount": 32461436,
+      "pushedAt": "2026-12-11T00:57:30Z",
+      "downloadCount": 32605496,
       "openIssuesCount": 449,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1440,25 +485,25 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.14.8",
-          "publishedAt": "2026-12-06T05:54:34Z"
+          "tag": "v1.14.9",
+          "publishedAt": "2026-12-11T00:53:01Z"
         },
         "windows": {
-          "tag": "v1.14.8",
-          "publishedAt": "2026-12-06T05:54:34Z"
+          "tag": "v1.14.9",
+          "publishedAt": "2026-12-11T00:53:01Z"
         },
         "macos": {
-          "tag": "v1.14.8",
-          "publishedAt": "2026-12-06T05:54:34Z"
+          "tag": "v1.14.9",
+          "publishedAt": "2026-12-11T00:53:01Z"
         },
         "linux": {
-          "tag": "v1.14.8",
-          "publishedAt": "2026-12-06T05:54:34Z"
+          "tag": "v1.14.9",
+          "publishedAt": "2026-12-11T00:53:01Z"
         }
       },
-      "latestReleaseDate": "2026-12-06T05:54:34Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "latestReleaseDate": "2026-12-11T00:53:01Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 216103835,
@@ -1471,8 +516,8 @@
       "description": "A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/v2rayA/v2rayA",
-      "stargazersCount": 15956,
-      "forksCount": 1622,
+      "stargazersCount": 15961,
+      "forksCount": 1621,
       "language": "Go",
       "topics": [
         "gfw",
@@ -1487,10 +532,10 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/v2rayA/v2rayA/releases{/id}",
-      "updatedAt": "2026-12-10T13:51:52Z",
+      "updatedAt": "2026-12-11T17:15:59Z",
       "createdAt": "2019-10-18T20:42:06Z",
       "pushedAt": "2026-12-07T16:13:44Z",
-      "downloadCount": 1751375,
+      "downloadCount": 1753191,
       "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1512,8 +557,8 @@
         }
       },
       "latestReleaseDate": "2026-12-03T12:57:45Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 3784017,
@@ -1526,7 +571,7 @@
       "description": "A high-performance web server and reverse proxy, 100% compatible with nginx.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alibaba/tengine",
-      "stargazersCount": 13456,
+      "stargazersCount": 13458,
       "forksCount": 2505,
       "language": "C",
       "topics": [
@@ -1547,10 +592,10 @@
         "web-server"
       ],
       "releasesUrl": "https://api.github.com/repos/alibaba/tengine/releases{/id}",
-      "updatedAt": "2026-12-10T06:35:39Z",
+      "updatedAt": "2026-12-11T18:02:09Z",
       "createdAt": "2012-03-21T06:34:37Z",
-      "pushedAt": "2026-12-10T09:45:07Z",
-      "downloadCount": 7555,
+      "pushedAt": "2026-12-11T07:40:12Z",
+      "downloadCount": 8142,
       "openIssuesCount": 490,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1568,8 +613,8 @@
         }
       },
       "latestReleaseDate": "2026-12-05T12:24:51Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 130578889,
@@ -1582,7 +627,7 @@
       "description": "A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/pymumu/smartdns",
-      "stargazersCount": 11508,
+      "stargazersCount": 11514,
       "forksCount": 1255,
       "language": "C",
       "topics": [
@@ -1604,10 +649,10 @@
         "stubby"
       ],
       "releasesUrl": "https://api.github.com/repos/pymumu/smartdns/releases{/id}",
-      "updatedAt": "2026-12-10T15:25:00Z",
+      "updatedAt": "2026-12-11T17:33:52Z",
       "createdAt": "2018-04-22T15:09:47Z",
       "pushedAt": "2026-12-04T18:15:55Z",
-      "downloadCount": 606500,
+      "downloadCount": 606702,
       "openIssuesCount": 343,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1625,8 +670,8 @@
         }
       },
       "latestReleaseDate": "2026-11-20T01:46:31Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago"
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago"
     },
     {
       "id": 466781739,
@@ -1640,15 +685,15 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
       "stargazersCount": 3873,
-      "forksCount": 767,
+      "forksCount": 768,
       "language": "Lua",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Openwrt-Passwall/openwrt-passwall2/releases{/id}",
-      "updatedAt": "2026-12-10T04:10:42Z",
+      "updatedAt": "2026-12-11T17:58:00Z",
       "createdAt": "2022-03-06T15:46:22Z",
       "pushedAt": "2026-12-09T13:34:33Z",
-      "downloadCount": 668444,
-      "openIssuesCount": 16,
+      "downloadCount": 670043,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1661,173 +706,8 @@
         }
       },
       "latestReleaseDate": "2026-12-01T15:12:33Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
-    },
-    {
-      "id": 240669595,
-      "name": "GlobalProtect-openconnect",
-      "fullName": "yuezk/GlobalProtect-openconnect",
-      "owner": {
-        "login": "yuezk",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3297602?v=4"
-      },
-      "description": "GlobalProtect VPN client for Windows, macOS, Linux, FreeBSD, and OpenBSD. Built in Rust with SAML SSO, MFA, YubiKey, client certificates, and local SOCKS5 proxy mode.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/yuezk/GlobalProtect-openconnect",
-      "stargazersCount": 2373,
-      "forksCount": 273,
-      "language": "Rust",
-      "topics": [
-        "authentication",
-        "client-certificate-authentication",
-        "globalprotect",
-        "gui",
-        "linux",
-        "macos",
-        "mfa",
-        "nsh",
-        "nsh-apps",
-        "okta",
-        "openconnect",
-        "paloaltonetworks",
-        "rust",
-        "saml",
-        "tauri",
-        "tauri-apps",
-        "vpn",
-        "windows",
-        "yubikey",
-        "yubikey-authenticators"
-      ],
-      "releasesUrl": "https://api.github.com/repos/yuezk/GlobalProtect-openconnect/releases{/id}",
-      "updatedAt": "2026-12-10T17:23:56Z",
-      "createdAt": "2020-02-15T08:23:48Z",
-      "pushedAt": "2026-12-10T02:38:30Z",
-      "downloadCount": 261739,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.7.1",
-          "publishedAt": "2026-11-21T15:08:55Z"
-        },
-        "windows": {
-          "tag": "v3.7.1",
-          "publishedAt": "2026-11-21T15:08:55Z"
-        },
-        "macos": {
-          "tag": "v3.7.1",
-          "publishedAt": "2026-11-21T15:08:55Z"
-        },
-        "linux": {
-          "tag": "v3.7.1",
-          "publishedAt": "2026-11-21T15:08:55Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-21T15:08:55Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago"
-    },
-    {
-      "id": 1191410002,
-      "name": "thefeed",
-      "fullName": "sartoopjj/thefeed",
-      "owner": {
-        "login": "sartoopjj",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/188978474?v=4"
-      },
-      "description": "DNS-based feed reader and messenger for networks where only DNS gets through. Read Telegram channels and public X accounts, send end-to-end-encrypted messages to other users, and even log in to your own Telegram account, with the thefeed server acting as the proxy. All over plain DNS.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/sartoopjj/thefeed",
-      "stargazersCount": 1761,
-      "forksCount": 93,
-      "language": "Go",
-      "topics": [
-        "dns",
-        "e2e-chat",
-        "iran",
-        "messager",
-        "network",
-        "telegram",
-        "thefeed",
-        "twitter"
-      ],
-      "releasesUrl": "https://api.github.com/repos/sartoopjj/thefeed/releases{/id}",
-      "updatedAt": "2026-12-10T13:02:19Z",
-      "createdAt": "2026-03-25T08:05:16Z",
-      "pushedAt": "2026-11-15T13:41:11Z",
-      "downloadCount": 264751,
-      "openIssuesCount": 4,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.45.0",
-          "publishedAt": "2026-11-15T13:53:39Z"
-        },
-        "windows": {
-          "tag": "v0.45.0",
-          "publishedAt": "2026-11-15T13:53:39Z"
-        },
-        "macos": {
-          "tag": "v0.45.0",
-          "publishedAt": "2026-11-15T13:53:39Z"
-        }
-      },
-      "latestReleaseDate": "2026-11-15T13:53:39Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago"
-    },
-    {
-      "id": 1359408869,
-      "name": "Re-TeleVIP",
-      "fullName": "Dream1Works/Re-TeleVIP",
-      "owner": {
-        "login": "Dream1Works",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/337150196?v=4"
-      },
-      "description": "Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Dream1Works/Re-TeleVIP",
-      "stargazersCount": 237,
-      "forksCount": 5,
-      "language": null,
-      "topics": [
-        "androidmodule",
-        "mod",
-        "modding",
-        "telegram",
-        "telegram-fix",
-        "vector"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Dream1Works/Re-TeleVIP/releases{/id}",
-      "updatedAt": "2026-12-07T20:13:00Z",
-      "createdAt": "2026-09-06T18:21:21Z",
-      "pushedAt": "2026-12-10T03:14:41Z",
-      "downloadCount": 74685,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.9",
-          "publishedAt": "2026-12-07T19:58:15Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-07T19:58:15Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     }
   ]
 }
