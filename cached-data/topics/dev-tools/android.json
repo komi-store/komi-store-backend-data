@@ -1,9 +1,103 @@
 {
   "category": "topics/dev-tools",
   "platform": "android",
-  "lastUpdated": "2026-12-11T17:56:08.786098Z",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-12T16:46:15.084310Z",
+  "totalCount": 14,
   "repositories": [
+    {
+      "id": 1175248503,
+      "name": "Gitling",
+      "fullName": "maneeshacooray/Gitling",
+      "owner": {
+        "login": "maneeshacooray",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/73420419?v=4"
+      },
+      "description": "Git client for Android, built with Jetpack Compose and Material 3 Expressive. One-tap GitHub sign-in, no ads, no tracking.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maneeshacooray/Gitling",
+      "stargazersCount": 148,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "fdroid",
+        "git",
+        "git-client",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "mobile-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maneeshacooray/Gitling/releases{/id}",
+      "updatedAt": "2026-12-11T14:01:31Z",
+      "createdAt": "2026-03-07T12:54:29Z",
+      "pushedAt": "2026-11-30T17:43:56Z",
+      "downloadCount": 2980,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.67",
+          "publishedAt": "2026-11-27T17:07:09Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-27T17:07:09Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
+    },
+    {
+      "id": 1346055742,
+      "name": "antigem",
+      "fullName": "antigem/antigem",
+      "owner": {
+        "login": "antigem",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/361822076?v=4"
+      },
+      "description": "A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.",
+      "defaultBranch": "standalone",
+      "htmlUrl": "https://github.com/antigem/antigem",
+      "stargazersCount": 798,
+      "forksCount": 236,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-ide",
+        "antigem",
+        "antigem-mini-apps",
+        "antigem-plugins",
+        "antigravity",
+        "claude",
+        "codex",
+        "mobile-development",
+        "mobile-ide",
+        "opencode"
+      ],
+      "releasesUrl": "https://api.github.com/repos/antigem/antigem/releases{/id}",
+      "updatedAt": "2026-12-12T16:27:01Z",
+      "createdAt": "2026-08-25T11:38:00Z",
+      "pushedAt": "2026-12-12T09:41:58Z",
+      "downloadCount": 193139,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.8",
+          "publishedAt": "2026-12-09T09:59:04Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-09T09:59:04Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
+    },
     {
       "id": 44804216,
       "name": "termux-app",
@@ -15,8 +109,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/termux/termux-app",
-      "stargazersCount": 66785,
-      "forksCount": 8663,
+      "stargazersCount": 66851,
+      "forksCount": 8677,
       "language": "Java",
       "topics": [
         "android",
@@ -26,10 +120,10 @@
         "termux"
       ],
       "releasesUrl": "https://api.github.com/repos/termux/termux-app/releases{/id}",
-      "updatedAt": "2026-12-11T18:55:15Z",
+      "updatedAt": "2026-12-12T16:46:16Z",
       "createdAt": "2015-10-23T09:42:46Z",
       "pushedAt": "2026-12-11T13:05:10Z",
-      "downloadCount": 11818752,
+      "downloadCount": 11838926,
       "openIssuesCount": 661,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -43,8 +137,8 @@
         }
       },
       "latestReleaseDate": "2025-05-22T22:47:26Z",
-      "releaseRecency": 567,
-      "releaseRecencyText": "Released 567 days ago"
+      "releaseRecency": 568,
+      "releaseRecencyText": "Released 568 days ago"
     },
     {
       "id": 1289958986,
@@ -57,8 +151,8 @@
       "description": "A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kuddev/pebrel",
-      "stargazersCount": 4103,
-      "forksCount": 235,
+      "stargazersCount": 4108,
+      "forksCount": 236,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -83,11 +177,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Kuddev/pebrel/releases{/id}",
-      "updatedAt": "2026-12-11T11:57:23Z",
+      "updatedAt": "2026-12-12T16:34:51Z",
       "createdAt": "2026-07-05T12:17:36Z",
-      "pushedAt": "2026-12-11T17:34:36Z",
-      "downloadCount": 81546,
-      "openIssuesCount": 176,
+      "pushedAt": "2026-12-12T15:22:51Z",
+      "downloadCount": 82466,
+      "openIssuesCount": 174,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -112,8 +206,8 @@
         }
       },
       "latestReleaseDate": "2026-12-10T12:21:06Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 632255125,
@@ -126,8 +220,8 @@
       "description": "Turn your Android device into a powerful game streaming terminal! Gawr! ✨",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/qiin2333/moonlight-vplus",
-      "stargazersCount": 5100,
-      "forksCount": 149,
+      "stargazersCount": 5120,
+      "forksCount": 151,
       "language": "Kotlin",
       "topics": [
         "cloudgaming",
@@ -136,11 +230,11 @@
         "sunshine"
       ],
       "releasesUrl": "https://api.github.com/repos/qiin2333/moonlight-vplus/releases{/id}",
-      "updatedAt": "2026-12-11T17:32:29Z",
+      "updatedAt": "2026-12-12T16:02:07Z",
       "createdAt": "2023-04-25T03:14:39Z",
-      "pushedAt": "2026-12-11T15:48:52Z",
-      "downloadCount": 435451,
-      "openIssuesCount": 113,
+      "pushedAt": "2026-12-12T14:53:31Z",
+      "downloadCount": 437879,
+      "openIssuesCount": 117,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -153,8 +247,8 @@
         }
       },
       "latestReleaseDate": "2026-12-11T09:16:33Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 32483164,
@@ -167,7 +261,7 @@
       "description": "a cross-platform, terminal-based music player, audio engine, metadata indexer, and server in c++",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/clangen/musikcube",
-      "stargazersCount": 4871,
+      "stargazersCount": 4872,
       "forksCount": 322,
       "language": "C++",
       "topics": [
@@ -186,10 +280,10 @@
         "wasapi"
       ],
       "releasesUrl": "https://api.github.com/repos/clangen/musikcube/releases{/id}",
-      "updatedAt": "2026-12-11T06:20:52Z",
+      "updatedAt": "2026-12-11T22:13:12Z",
       "createdAt": "2015-03-18T20:41:57Z",
-      "pushedAt": "2026-12-10T20:11:59Z",
-      "downloadCount": 153571,
+      "pushedAt": "2026-12-12T05:39:43Z",
+      "downloadCount": 153705,
       "openIssuesCount": 114,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -207,8 +301,52 @@
         }
       },
       "latestReleaseDate": "2025-09-21T07:16:59Z",
-      "releaseRecency": 446,
-      "releaseRecencyText": "Released 446 days ago"
+      "releaseRecency": 447,
+      "releaseRecencyText": "Released 447 days ago"
+    },
+    {
+      "id": 880108124,
+      "name": "PuppyGit",
+      "fullName": "catpuppyapp/PuppyGit",
+      "owner": {
+        "login": "catpuppyapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/186668786?v=4"
+      },
+      "description": "An android git client",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/catpuppyapp/PuppyGit",
+      "stargazersCount": 936,
+      "forksCount": 164,
+      "language": "Kotlin",
+      "topics": [
+        "android-git-client",
+        "android-obsidian-git",
+        "git-client",
+        "git-gui",
+        "markor-sync",
+        "obsidian",
+        "obsidian-sync"
+      ],
+      "releasesUrl": "https://api.github.com/repos/catpuppyapp/PuppyGit/releases{/id}",
+      "updatedAt": "2026-12-12T14:51:46Z",
+      "createdAt": "2024-10-29T06:02:22Z",
+      "pushedAt": "2026-12-10T00:01:03Z",
+      "downloadCount": 19669,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.6.0v137",
+          "publishedAt": "2026-12-10T00:01:04Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-10T00:01:04Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 120568143,
@@ -221,8 +359,8 @@
       "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wezterm/wezterm",
-      "stargazersCount": 29906,
-      "forksCount": 1980,
+      "stargazersCount": 29904,
+      "forksCount": 1984,
       "language": "Rust",
       "topics": [
         "rust",
@@ -233,11 +371,11 @@
         "terminal-emulators"
       ],
       "releasesUrl": "https://api.github.com/repos/wezterm/wezterm/releases{/id}",
-      "updatedAt": "2026-12-11T18:10:51Z",
+      "updatedAt": "2026-12-12T16:16:17Z",
       "createdAt": "2018-02-07T05:35:46Z",
-      "pushedAt": "2026-12-10T08:12:11Z",
-      "downloadCount": 1763856,
-      "openIssuesCount": 2027,
+      "pushedAt": "2026-12-12T11:20:13Z",
+      "downloadCount": 1768249,
+      "openIssuesCount": 2032,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -262,6 +400,47 @@
       "releaseRecencyText": "Released 1042 days ago"
     },
     {
+      "id": 812362660,
+      "name": "GitSync",
+      "fullName": "ViscousPot/GitSync",
+      "owner": {
+        "login": "ViscousPot",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/167028444?v=4"
+      },
+      "description": "Mobile Git client for syncing a repository between remote and a local directory",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ViscousPot/GitSync",
+      "stargazersCount": 2599,
+      "forksCount": 218,
+      "language": "Dart",
+      "topics": [
+        "git",
+        "obsidian",
+        "productivity",
+        "sync"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ViscousPot/GitSync/releases{/id}",
+      "updatedAt": "2026-12-12T13:44:28Z",
+      "createdAt": "2024-06-08T17:10:16Z",
+      "pushedAt": "2026-11-20T20:39:53Z",
+      "downloadCount": 20861,
+      "openIssuesCount": 216,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.66",
+          "publishedAt": "2026-11-18T02:21:21Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-18T02:21:21Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago"
+    },
+    {
       "id": 1191052193,
       "name": "locally-uncensored",
       "fullName": "PurpleDoubleD/locally-uncensored",
@@ -272,8 +451,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stargazersCount": 7952,
-      "forksCount": 1118,
+      "stargazersCount": 8133,
+      "forksCount": 1138,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -298,11 +477,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/PurpleDoubleD/locally-uncensored/releases{/id}",
-      "updatedAt": "2026-12-11T18:54:59Z",
+      "updatedAt": "2026-12-12T16:42:33Z",
       "createdAt": "2026-03-24T21:52:47Z",
-      "pushedAt": "2026-12-10T22:24:51Z",
-      "downloadCount": 1333089,
-      "openIssuesCount": 46,
+      "pushedAt": "2026-12-12T16:52:33Z",
+      "downloadCount": 1351710,
+      "openIssuesCount": 50,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -349,7 +528,7 @@
       "updatedAt": "2026-12-08T09:08:59Z",
       "createdAt": "2024-01-10T00:51:47Z",
       "pushedAt": "2026-09-16T14:00:08Z",
-      "downloadCount": 98270,
+      "downloadCount": 98995,
       "openIssuesCount": 81,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -367,8 +546,8 @@
         }
       },
       "latestReleaseDate": "2025-04-01T23:42:28Z",
-      "releaseRecency": 618,
-      "releaseRecencyText": "Released 618 days ago"
+      "releaseRecency": 619,
+      "releaseRecencyText": "Released 619 days ago"
     },
     {
       "id": 618514446,
@@ -381,8 +560,8 @@
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gptme/gptme",
-      "stargazersCount": 4509,
-      "forksCount": 500,
+      "stargazersCount": 4510,
+      "forksCount": 505,
       "language": "Python",
       "topics": [
         "agent",
@@ -407,11 +586,11 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/gptme/gptme/releases{/id}",
-      "updatedAt": "2026-12-10T20:29:05Z",
+      "updatedAt": "2026-12-12T01:53:29Z",
       "createdAt": "2023-03-24T16:25:01Z",
-      "pushedAt": "2026-12-11T18:48:07Z",
-      "downloadCount": 13915,
-      "openIssuesCount": 111,
+      "pushedAt": "2026-12-12T16:38:43Z",
+      "downloadCount": 14069,
+      "openIssuesCount": 143,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -436,8 +615,8 @@
         }
       },
       "latestReleaseDate": "2026-12-02T14:01:08Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 656839452,
@@ -450,15 +629,15 @@
       "description": "Send emails from your terminal 📬",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/charmbracelet/pop",
-      "stargazersCount": 2940,
+      "stargazersCount": 2942,
       "forksCount": 80,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/charmbracelet/pop/releases{/id}",
-      "updatedAt": "2026-12-11T02:41:57Z",
+      "updatedAt": "2026-12-12T13:26:50Z",
       "createdAt": "2023-06-21T18:45:38Z",
       "pushedAt": "2026-11-09T12:53:15Z",
-      "downloadCount": 26795,
+      "downloadCount": 26973,
       "openIssuesCount": 31,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -476,8 +655,59 @@
         }
       },
       "latestReleaseDate": "2026-08-20T12:29:01Z",
-      "releaseRecency": 113,
-      "releaseRecencyText": "Released 113 days ago"
+      "releaseRecency": 114,
+      "releaseRecencyText": "Released 114 days ago"
+    },
+    {
+      "id": 1177159647,
+      "name": "Sable-Legacy",
+      "fullName": "SableClient/Sable-Legacy",
+      "owner": {
+        "login": "SableClient",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266766652?v=4"
+      },
+      "description": "A never stable Matrix client. | Sable v2 lives on at git.sable.moe.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/SableClient/Sable-Legacy",
+      "stargazersCount": 517,
+      "forksCount": 93,
+      "language": "TypeScript",
+      "topics": [
+        "matrix",
+        "matrix-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SableClient/Sable-Legacy/releases{/id}",
+      "updatedAt": "2026-12-10T08:56:51Z",
+      "createdAt": "2026-03-09T18:53:02Z",
+      "pushedAt": "2026-12-08T01:49:27Z",
+      "downloadCount": 761096,
+      "openIssuesCount": 291,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.22.11",
+          "publishedAt": "2026-09-30T09:39:56Z"
+        },
+        "macos": {
+          "tag": "v1.22.11",
+          "publishedAt": "2026-09-30T09:39:56Z"
+        },
+        "linux": {
+          "tag": "v1.22.11",
+          "publishedAt": "2026-09-30T09:39:56Z"
+        },
+        "windows": {
+          "tag": "v1.22.10",
+          "publishedAt": "2026-09-29T12:25:44Z"
+        }
+      },
+      "latestReleaseDate": "2026-09-30T09:39:56Z",
+      "releaseRecency": 73,
+      "releaseRecencyText": "Released 73 days ago"
     }
   ]
 }
