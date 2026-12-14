@@ -1,8 +1,8 @@
 {
   "category": "topics/productivity",
   "platform": "windows",
-  "lastUpdated": "2026-12-13T15:49:59.037346Z",
-  "totalCount": 41,
+  "lastUpdated": "2026-12-14T17:09:58.518206Z",
+  "totalCount": 53,
   "repositories": [
     {
       "id": 669697660,
@@ -15,7 +15,7 @@
       "description": "A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passkeys, works offline, and runs a Watchtower that finds leaked and reused passwords and other issues.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/AChep/keyguard-app",
-      "stargazersCount": 3765,
+      "stargazersCount": 3771,
       "forksCount": 135,
       "language": "Kotlin",
       "topics": [
@@ -28,11 +28,11 @@
         "multiplatform"
       ],
       "releasesUrl": "https://api.github.com/repos/AChep/keyguard-app/releases{/id}",
-      "updatedAt": "2026-12-13T14:59:17Z",
+      "updatedAt": "2026-12-14T13:43:26Z",
       "createdAt": "2023-07-23T06:12:36Z",
-      "pushedAt": "2026-12-13T13:58:52Z",
-      "downloadCount": 255498,
-      "openIssuesCount": 172,
+      "pushedAt": "2026-12-13T19:39:06Z",
+      "downloadCount": 256747,
+      "openIssuesCount": 178,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -57,8 +57,8 @@
         }
       },
       "latestReleaseDate": "2026-12-12T14:42:34Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 516598834,
@@ -71,8 +71,8 @@
       "description": "The cross-platform open-source app built for handwriting",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/saber-notes/saber",
-      "stargazersCount": 5164,
-      "forksCount": 454,
+      "stargazersCount": 5167,
+      "forksCount": 456,
       "language": "Dart",
       "topics": [
         "android",
@@ -91,11 +91,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/saber-notes/saber/releases{/id}",
-      "updatedAt": "2026-12-13T14:26:47Z",
+      "updatedAt": "2026-12-14T11:25:58Z",
       "createdAt": "2022-07-22T03:39:01Z",
       "pushedAt": "2026-12-12T01:55:14Z",
-      "downloadCount": 182539,
-      "openIssuesCount": 440,
+      "downloadCount": 182882,
+      "openIssuesCount": 441,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -116,8 +116,8 @@
         }
       },
       "latestReleaseDate": "2026-11-21T20:26:35Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago"
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago"
     },
     {
       "id": 323279421,
@@ -155,10 +155,10 @@
         "writing"
       ],
       "releasesUrl": "https://api.github.com/repos/LinwoodDev/Butterfly/releases{/id}",
-      "updatedAt": "2026-12-12T15:14:10Z",
+      "updatedAt": "2026-12-14T15:21:43Z",
       "createdAt": "2020-12-21T08:47:28Z",
-      "pushedAt": "2026-12-12T21:23:01Z",
-      "downloadCount": 224130,
+      "pushedAt": "2026-12-13T21:57:56Z",
+      "downloadCount": 224642,
       "openIssuesCount": 64,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -184,8 +184,54 @@
         }
       },
       "latestReleaseDate": "2026-12-11T14:14:44Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
+    },
+    {
+      "id": 16462032,
+      "name": "mucommander",
+      "fullName": "mucommander/mucommander",
+      "owner": {
+        "login": "mucommander",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6019906?v=4"
+      },
+      "description": "A lightweight, cross-platform file manager with a dual-pane interface",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mucommander/mucommander",
+      "stargazersCount": 1298,
+      "forksCount": 215,
+      "language": "Java",
+      "topics": [
+        "hacktoberfest"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mucommander/mucommander/releases{/id}",
+      "updatedAt": "2026-12-14T13:22:51Z",
+      "createdAt": "2014-02-02T20:07:35Z",
+      "pushedAt": "2026-12-14T12:00:23Z",
+      "downloadCount": 990879,
+      "openIssuesCount": 124,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "1.6.2-1",
+          "publishedAt": "2026-05-14T15:25:55Z"
+        },
+        "macos": {
+          "tag": "1.6.2-1",
+          "publishedAt": "2026-05-14T15:25:55Z"
+        },
+        "linux": {
+          "tag": "1.6.2-1",
+          "publishedAt": "2026-05-14T15:25:55Z"
+        }
+      },
+      "latestReleaseDate": "2026-05-14T15:25:55Z",
+      "releaseRecency": 214,
+      "releaseRecencyText": "Released 214 days ago"
     },
     {
       "id": 48593559,
@@ -198,7 +244,7 @@
       "description": "Fast and beautiful note-taking app written in C++. Write down your thoughts.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/nuttyartist/notes",
-      "stargazersCount": 4269,
+      "stargazersCount": 4270,
       "forksCount": 382,
       "language": "C++",
       "topics": [
@@ -219,10 +265,10 @@
         "qt6"
       ],
       "releasesUrl": "https://api.github.com/repos/nuttyartist/notes/releases{/id}",
-      "updatedAt": "2026-12-13T09:54:08Z",
+      "updatedAt": "2026-12-14T13:00:13Z",
       "createdAt": "2015-12-25T23:10:32Z",
       "pushedAt": "2026-11-08T15:43:23Z",
-      "downloadCount": 1424051,
+      "downloadCount": 1424201,
       "openIssuesCount": 135,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -244,8 +290,8 @@
         }
       },
       "latestReleaseDate": "2024-10-01T12:59:01Z",
-      "releaseRecency": 803,
-      "releaseRecencyText": "Released 803 days ago"
+      "releaseRecency": 804,
+      "releaseRecencyText": "Released 804 days ago"
     },
     {
       "id": 79162682,
@@ -258,8 +304,8 @@
       "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/laurent22/joplin",
-      "stargazersCount": 57595,
-      "forksCount": 6535,
+      "stargazersCount": 57615,
+      "forksCount": 6540,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -282,11 +328,11 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/laurent22/joplin/releases{/id}",
-      "updatedAt": "2026-12-13T15:50:11Z",
+      "updatedAt": "2026-12-14T15:11:16Z",
       "createdAt": "2017-01-16T21:49:41Z",
-      "pushedAt": "2026-12-13T16:12:02Z",
-      "downloadCount": 18392746,
-      "openIssuesCount": 670,
+      "pushedAt": "2026-12-14T13:56:00Z",
+      "downloadCount": 18406945,
+      "openIssuesCount": 675,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -307,8 +353,8 @@
         }
       },
       "latestReleaseDate": "2026-11-19T17:20:16Z",
-      "releaseRecency": 23,
-      "releaseRecencyText": "Released 23 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 1441521221,
@@ -321,8 +367,8 @@
       "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wquguru/cicada",
-      "stargazersCount": 4557,
-      "forksCount": 763,
+      "stargazersCount": 4603,
+      "forksCount": 768,
       "language": "Swift",
       "topics": [
         "android",
@@ -340,11 +386,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/wquguru/cicada/releases{/id}",
-      "updatedAt": "2026-12-13T16:42:05Z",
+      "updatedAt": "2026-12-14T17:11:28Z",
       "createdAt": "2026-11-01T05:41:23Z",
       "pushedAt": "2026-12-12T15:53:49Z",
-      "downloadCount": 34196,
-      "openIssuesCount": 66,
+      "downloadCount": 35329,
+      "openIssuesCount": 71,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -365,8 +411,8 @@
         }
       },
       "latestReleaseDate": "2026-11-29T11:40:08Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 78243781,
@@ -379,8 +425,8 @@
       "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/super-productivity/super-productivity",
-      "stargazersCount": 24591,
-      "forksCount": 2463,
+      "stargazersCount": 24627,
+      "forksCount": 2467,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -405,11 +451,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
-      "updatedAt": "2026-12-13T16:04:30Z",
+      "updatedAt": "2026-12-14T17:45:37Z",
       "createdAt": "2017-01-06T22:30:58Z",
-      "pushedAt": "2026-12-13T11:11:42Z",
-      "downloadCount": 1873681,
-      "openIssuesCount": 1326,
+      "pushedAt": "2026-12-14T08:23:10Z",
+      "downloadCount": 1877164,
+      "openIssuesCount": 1311,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -434,8 +480,8 @@
         }
       },
       "latestReleaseDate": "2026-12-06T13:04:37Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 1076980,
@@ -448,7 +494,7 @@
       "description": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.",
       "defaultBranch": "sources",
       "htmlUrl": "https://github.com/peazip/PeaZip",
-      "stargazersCount": 8280,
+      "stargazersCount": 8286,
       "forksCount": 438,
       "language": "Pascal",
       "topics": [
@@ -464,10 +510,10 @@
         "zstandard"
       ],
       "releasesUrl": "https://api.github.com/repos/peazip/PeaZip/releases{/id}",
-      "updatedAt": "2026-12-13T16:42:41Z",
+      "updatedAt": "2026-12-14T13:30:32Z",
       "createdAt": "2010-11-13T08:47:03Z",
       "pushedAt": "2026-12-13T09:15:40Z",
-      "downloadCount": 16770887,
+      "downloadCount": 16783829,
       "openIssuesCount": 17,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -489,8 +535,8 @@
         }
       },
       "latestReleaseDate": "2026-12-05T08:14:24Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 122294881,
@@ -503,8 +549,8 @@
       "description": "Double Commander is a free cross platform open source file manager with two panels side by side.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/doublecmd/doublecmd",
-      "stargazersCount": 4930,
-      "forksCount": 410,
+      "stargazersCount": 4937,
+      "forksCount": 412,
       "language": "Pascal",
       "topics": [
         "cross-platform",
@@ -512,10 +558,10 @@
         "file-manager"
       ],
       "releasesUrl": "https://api.github.com/repos/doublecmd/doublecmd/releases{/id}",
-      "updatedAt": "2026-12-13T16:42:46Z",
+      "updatedAt": "2026-12-14T13:22:18Z",
       "createdAt": "2018-02-21T05:05:38Z",
-      "pushedAt": "2026-12-13T16:32:43Z",
-      "downloadCount": 1334904,
+      "pushedAt": "2026-12-14T17:22:46Z",
+      "downloadCount": 1341745,
       "openIssuesCount": 658,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -533,8 +579,8 @@
         }
       },
       "latestReleaseDate": "2026-12-12T09:37:10Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 846315744,
@@ -547,7 +593,7 @@
       "description": "A node-based visual tool for organizing thoughts and notes in a non-linear way.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/graphif/project-graph",
-      "stargazersCount": 4590,
+      "stargazersCount": 4592,
       "forksCount": 314,
       "language": "TypeScript",
       "topics": [
@@ -566,10 +612,10 @@
         "vitejs"
       ],
       "releasesUrl": "https://api.github.com/repos/graphif/project-graph/releases{/id}",
-      "updatedAt": "2026-12-13T14:18:39Z",
+      "updatedAt": "2026-12-14T12:45:28Z",
       "createdAt": "2024-08-23T00:32:36Z",
-      "pushedAt": "2026-12-13T11:43:15Z",
-      "downloadCount": 161293,
+      "pushedAt": "2026-12-14T12:29:07Z",
+      "downloadCount": 161917,
       "openIssuesCount": 74,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -591,8 +637,8 @@
         }
       },
       "latestReleaseDate": "2026-12-03T16:06:06Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 1166837809,
@@ -605,7 +651,7 @@
       "description": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/codedogQBY/ReadAny",
-      "stargazersCount": 3082,
+      "stargazersCount": 3087,
       "forksCount": 267,
       "language": "TypeScript",
       "topics": [
@@ -631,11 +677,11 @@
         "vector-search"
       ],
       "releasesUrl": "https://api.github.com/repos/codedogQBY/ReadAny/releases{/id}",
-      "updatedAt": "2026-12-13T14:47:34Z",
+      "updatedAt": "2026-12-14T13:30:59Z",
       "createdAt": "2026-02-25T16:59:27Z",
       "pushedAt": "2026-12-02T14:42:40Z",
-      "downloadCount": 102643,
-      "openIssuesCount": 454,
+      "downloadCount": 103191,
+      "openIssuesCount": 456,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -660,8 +706,122 @@
         }
       },
       "latestReleaseDate": "2026-11-29T11:16:30Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
+    },
+    {
+      "id": 475238966,
+      "name": "mdx-notes",
+      "fullName": "maqi1520/mdx-notes",
+      "owner": {
+        "login": "maqi1520",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9312044?v=4"
+      },
+      "description": "⛷ Cross-platform note-taking software, public layout editor, using MDX ⛷ 跨平台笔记软件，公众号排版编辑器，使用MDX来排版",
+      "defaultBranch": "tauri-app",
+      "htmlUrl": "https://github.com/maqi1520/mdx-notes",
+      "stargazersCount": 1593,
+      "forksCount": 185,
+      "language": "TypeScript",
+      "topics": [
+        "markdown",
+        "markdown-editor",
+        "mdx",
+        "nextjs",
+        "note-taking",
+        "notes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maqi1520/mdx-notes/releases{/id}",
+      "updatedAt": "2026-12-09T00:53:51Z",
+      "createdAt": "2022-03-29T01:35:42Z",
+      "pushedAt": "2026-02-16T05:29:39Z",
+      "downloadCount": 39324,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.3",
+          "publishedAt": "2024-10-28T00:21:21Z"
+        },
+        "macos": {
+          "tag": "v1.0.3",
+          "publishedAt": "2024-10-28T00:21:21Z"
+        },
+        "linux": {
+          "tag": "v1.0.3",
+          "publishedAt": "2024-10-28T00:21:21Z"
+        }
+      },
+      "latestReleaseDate": "2024-10-28T00:21:21Z",
+      "releaseRecency": 777,
+      "releaseRecencyText": "Released 777 days ago"
+    },
+    {
+      "id": 1214821189,
+      "name": "omnyssh",
+      "fullName": "timhartmann7/omnyssh",
+      "owner": {
+        "login": "timhartmann7",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/162906779?v=4"
+      },
+      "description": "Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/timhartmann7/omnyssh",
+      "stargazersCount": 1359,
+      "forksCount": 83,
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "devops",
+        "gui",
+        "homelab",
+        "port-forwarding",
+        "rust",
+        "server-monitoring",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "ssh-manager",
+        "ssh-tunnel",
+        "sysadmin",
+        "tauri",
+        "terminal",
+        "tui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/timhartmann7/omnyssh/releases{/id}",
+      "updatedAt": "2026-12-14T18:01:25Z",
+      "createdAt": "2026-04-19T05:02:19Z",
+      "pushedAt": "2026-10-09T08:23:10Z",
+      "downloadCount": 18056,
+      "openIssuesCount": 45,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-10-09T08:31:50Z"
+        },
+        "macos": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-10-09T08:31:50Z"
+        },
+        "linux": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-10-09T08:31:50Z"
+        }
+      },
+      "latestReleaseDate": "2026-10-09T08:31:50Z",
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago"
     },
     {
       "id": 27436491,
@@ -674,7 +834,7 @@
       "description": "QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pbek/QOwnNotes",
-      "stargazersCount": 5999,
+      "stargazersCount": 6001,
       "forksCount": 496,
       "language": "C++",
       "topics": [
@@ -700,10 +860,10 @@
         "second-brain"
       ],
       "releasesUrl": "https://api.github.com/repos/pbek/QOwnNotes/releases{/id}",
-      "updatedAt": "2026-12-13T12:01:46Z",
+      "updatedAt": "2026-12-14T00:08:31Z",
       "createdAt": "2014-12-02T14:38:05Z",
       "pushedAt": "2026-12-12T12:50:58Z",
-      "downloadCount": 1682724,
+      "downloadCount": 1684214,
       "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -725,8 +885,8 @@
         }
       },
       "latestReleaseDate": "2026-12-11T17:06:56Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 107807404,
@@ -739,7 +899,7 @@
       "description": "File and Archive Manager",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/FarGroup/FarManager",
-      "stargazersCount": 2282,
+      "stargazersCount": 2283,
       "forksCount": 260,
       "language": "C++",
       "topics": [
@@ -765,10 +925,10 @@
         "winscp"
       ],
       "releasesUrl": "https://api.github.com/repos/FarGroup/FarManager/releases{/id}",
-      "updatedAt": "2026-12-12T10:32:53Z",
+      "updatedAt": "2026-12-13T18:56:52Z",
       "createdAt": "2017-10-21T18:55:45Z",
       "pushedAt": "2026-12-12T22:52:08Z",
-      "downloadCount": 314045,
+      "downloadCount": 314208,
       "openIssuesCount": 156,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -782,8 +942,56 @@
         }
       },
       "latestReleaseDate": "2026-12-12T22:52:09Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 933052538,
+      "name": "SpeedyNote",
+      "fullName": "alpha-liu-01/SpeedyNote",
+      "owner": {
+        "login": "alpha-liu-01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/116528196?v=4"
+      },
+      "description": "A simple note app with good performance and PDF import support",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/alpha-liu-01/SpeedyNote",
+      "stargazersCount": 1800,
+      "forksCount": 108,
+      "language": "C++",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/alpha-liu-01/SpeedyNote/releases{/id}",
+      "updatedAt": "2026-12-14T07:44:17Z",
+      "createdAt": "2025-02-15T03:17:58Z",
+      "pushedAt": "2026-11-24T20:52:11Z",
+      "downloadCount": 17817,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.3",
+          "publishedAt": "2026-09-03T05:58:09Z"
+        },
+        "windows": {
+          "tag": "v1.6.3",
+          "publishedAt": "2026-09-03T05:58:09Z"
+        },
+        "macos": {
+          "tag": "v1.6.3",
+          "publishedAt": "2026-09-03T05:58:09Z"
+        },
+        "linux": {
+          "tag": "v1.6.3",
+          "publishedAt": "2026-09-03T05:58:09Z"
+        }
+      },
+      "latestReleaseDate": "2026-09-03T05:58:09Z",
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago"
     },
     {
       "id": 184456251,
@@ -796,8 +1004,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/microsoft/PowerToys",
-      "stargazersCount": 142187,
-      "forksCount": 8787,
+      "stargazersCount": 142251,
+      "forksCount": 8791,
       "language": "C",
       "topics": [
         "advanced-paste",
@@ -814,11 +1022,11 @@
         "windows-11"
       ],
       "releasesUrl": "https://api.github.com/repos/microsoft/PowerToys/releases{/id}",
-      "updatedAt": "2026-12-13T16:39:37Z",
+      "updatedAt": "2026-12-14T17:55:38Z",
       "createdAt": "2019-05-01T17:44:02Z",
-      "pushedAt": "2026-12-13T09:08:33Z",
-      "downloadCount": 157127802,
-      "openIssuesCount": 6989,
+      "pushedAt": "2026-12-14T16:01:18Z",
+      "downloadCount": 157336754,
+      "openIssuesCount": 6670,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -831,8 +1039,8 @@
         }
       },
       "latestReleaseDate": "2026-12-01T04:59:17Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago"
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
     },
     {
       "id": 805155266,
@@ -845,8 +1053,8 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CherryHQ/cherry-studio",
-      "stargazersCount": 54394,
-      "forksCount": 5380,
+      "stargazersCount": 54424,
+      "forksCount": 5388,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -864,11 +1072,11 @@
         "rag"
       ],
       "releasesUrl": "https://api.github.com/repos/CherryHQ/cherry-studio/releases{/id}",
-      "updatedAt": "2026-12-13T16:24:54Z",
+      "updatedAt": "2026-12-14T17:35:59Z",
       "createdAt": "2024-05-24T01:56:26Z",
-      "pushedAt": "2026-12-13T16:26:51Z",
-      "downloadCount": 39782555,
-      "openIssuesCount": 3701,
+      "pushedAt": "2026-12-14T17:54:28Z",
+      "downloadCount": 39900035,
+      "openIssuesCount": 3784,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -889,8 +1097,8 @@
         }
       },
       "latestReleaseDate": "2026-12-10T09:24:13Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 92111509,
@@ -903,7 +1111,7 @@
       "description": "Build your personal knowledge base with Trilium Notes",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TriliumNext/Trilium",
-      "stargazersCount": 39453,
+      "stargazersCount": 39478,
       "forksCount": 2676,
       "language": "TypeScript",
       "topics": [
@@ -928,11 +1136,11 @@
         "wiki"
       ],
       "releasesUrl": "https://api.github.com/repos/TriliumNext/Trilium/releases{/id}",
-      "updatedAt": "2026-12-13T16:33:25Z",
+      "updatedAt": "2026-12-14T17:06:37Z",
       "createdAt": "2017-05-23T00:30:20Z",
-      "pushedAt": "2026-12-13T10:05:39Z",
-      "downloadCount": 1165725,
-      "openIssuesCount": 623,
+      "pushedAt": "2026-12-14T06:27:39Z",
+      "downloadCount": 1168966,
+      "openIssuesCount": 631,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -957,8 +1165,8 @@
         }
       },
       "latestReleaseDate": "2026-12-11T18:55:01Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 908589694,
@@ -971,8 +1179,8 @@
       "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Zackriya-Solutions/meetily",
-      "stargazersCount": 33474,
-      "forksCount": 3740,
+      "stargazersCount": 33496,
+      "forksCount": 3742,
       "language": "Rust",
       "topics": [
         "ai",
@@ -997,11 +1205,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Zackriya-Solutions/meetily/releases{/id}",
-      "updatedAt": "2026-12-13T16:26:31Z",
+      "updatedAt": "2026-12-14T16:22:46Z",
       "createdAt": "2024-12-26T12:52:14Z",
       "pushedAt": "2026-12-08T09:38:20Z",
-      "downloadCount": 916958,
-      "openIssuesCount": 445,
+      "downloadCount": 921951,
+      "openIssuesCount": 446,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1022,8 +1230,8 @@
         }
       },
       "latestReleaseDate": "2026-11-14T13:53:36Z",
-      "releaseRecency": 29,
-      "releaseRecencyText": "Released 29 days ago"
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago"
     },
     {
       "id": 353775942,
@@ -1036,7 +1244,7 @@
       "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/streetwriters/notesnook",
-      "stargazersCount": 15053,
+      "stargazersCount": 15059,
       "forksCount": 1062,
       "language": "TypeScript",
       "topics": [
@@ -1061,11 +1269,11 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/streetwriters/notesnook/releases{/id}",
-      "updatedAt": "2026-12-13T16:13:32Z",
+      "updatedAt": "2026-12-14T16:23:35Z",
       "createdAt": "2021-04-01T17:25:54Z",
-      "pushedAt": "2026-12-12T07:43:37Z",
-      "downloadCount": 9263921,
-      "openIssuesCount": 1232,
+      "pushedAt": "2026-12-14T07:00:27Z",
+      "downloadCount": 9280906,
+      "openIssuesCount": 1237,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1090,8 +1298,8 @@
         }
       },
       "latestReleaseDate": "2026-12-12T07:43:22Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 838659679,
@@ -1104,7 +1312,7 @@
       "description": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/codexu/note-gen",
-      "stargazersCount": 13123,
+      "stargazersCount": 13127,
       "forksCount": 1001,
       "language": "TypeScript",
       "topics": [
@@ -1126,10 +1334,10 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/codexu/note-gen/releases{/id}",
-      "updatedAt": "2026-12-13T16:12:05Z",
+      "updatedAt": "2026-12-14T17:11:06Z",
       "createdAt": "2024-08-06T05:20:16Z",
-      "pushedAt": "2026-12-13T14:35:00Z",
-      "downloadCount": 275324,
+      "pushedAt": "2026-12-14T07:02:23Z",
+      "downloadCount": 276731,
       "openIssuesCount": 94,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1138,25 +1346,25 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "note-gen-v0.40.1",
-          "publishedAt": "2026-11-29T09:03:54Z"
+          "tag": "note-gen-v0.41.0",
+          "publishedAt": "2026-12-14T07:02:23Z"
         },
         "windows": {
-          "tag": "note-gen-v0.40.1",
-          "publishedAt": "2026-11-29T09:03:54Z"
+          "tag": "note-gen-v0.41.0",
+          "publishedAt": "2026-12-14T07:02:23Z"
         },
         "macos": {
-          "tag": "note-gen-v0.40.1",
-          "publishedAt": "2026-11-29T09:03:54Z"
+          "tag": "note-gen-v0.41.0",
+          "publishedAt": "2026-12-14T07:02:23Z"
         },
         "linux": {
-          "tag": "note-gen-v0.40.1",
-          "publishedAt": "2026-11-29T09:03:54Z"
+          "tag": "note-gen-v0.41.0",
+          "publishedAt": "2026-12-14T07:02:23Z"
         }
       },
-      "latestReleaseDate": "2026-11-29T09:03:54Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "latestReleaseDate": "2026-12-14T07:02:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 393045142,
@@ -1188,10 +1396,10 @@
         "wacom-tablet"
       ],
       "releasesUrl": "https://api.github.com/repos/flxzt/rnote/releases{/id}",
-      "updatedAt": "2026-12-13T15:15:33Z",
+      "updatedAt": "2026-12-14T17:09:42Z",
       "createdAt": "2021-08-05T13:04:32Z",
       "pushedAt": "2026-12-12T18:52:59Z",
-      "downloadCount": 133151,
+      "downloadCount": 133444,
       "openIssuesCount": 446,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1205,8 +1413,8 @@
         }
       },
       "latestReleaseDate": "2026-05-01T11:07:16Z",
-      "releaseRecency": 226,
-      "releaseRecencyText": "Released 226 days ago"
+      "releaseRecency": 227,
+      "releaseRecencyText": "Released 227 days ago"
     },
     {
       "id": 877230294,
@@ -1219,7 +1427,7 @@
       "description": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/blinkospace/blinko",
-      "stargazersCount": 11298,
+      "stargazersCount": 11299,
       "forksCount": 812,
       "language": "TypeScript",
       "topics": [
@@ -1233,10 +1441,10 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/blinkospace/blinko/releases{/id}",
-      "updatedAt": "2026-12-12T18:41:16Z",
+      "updatedAt": "2026-12-14T08:15:51Z",
       "createdAt": "2024-10-23T10:04:59Z",
       "pushedAt": "2026-12-08T14:05:26Z",
-      "downloadCount": 39695,
+      "downloadCount": 39817,
       "openIssuesCount": 449,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1262,57 +1470,8 @@
         }
       },
       "latestReleaseDate": "2026-11-05T02:51:35Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago"
-    },
-    {
-      "id": 62500776,
-      "name": "cerebro",
-      "fullName": "cerebroapp/cerebro",
-      "owner": {
-        "login": "cerebroapp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/78750988?v=4"
-      },
-      "description": "🔵 Cerebro is an open-source launcher to improve your productivity and efficiency",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/cerebroapp/cerebro",
-      "stargazersCount": 8576,
-      "forksCount": 452,
-      "language": "JavaScript",
-      "topics": [
-        "cerebro",
-        "electron",
-        "launcher",
-        "search"
-      ],
-      "releasesUrl": "https://api.github.com/repos/cerebroapp/cerebro/releases{/id}",
-      "updatedAt": "2026-12-13T06:21:55Z",
-      "createdAt": "2016-07-03T14:42:01Z",
-      "pushedAt": "2026-12-08T17:43:06Z",
-      "downloadCount": 2316942,
-      "openIssuesCount": 75,
-      "archived": false,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v0.11.0",
-          "publishedAt": "2023-02-09T01:27:03Z"
-        },
-        "macos": {
-          "tag": "v0.11.0",
-          "publishedAt": "2023-02-09T01:27:03Z"
-        },
-        "linux": {
-          "tag": "v0.11.0",
-          "publishedAt": "2023-02-09T01:27:03Z"
-        }
-      },
-      "latestReleaseDate": "2023-02-09T01:27:03Z",
-      "releaseRecency": 1403,
-      "releaseRecencyText": "Released 1403 days ago"
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago"
     },
     {
       "id": 1449695486,
@@ -1325,8 +1484,8 @@
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gelenmedya/rustyfiles",
-      "stargazersCount": 8489,
-      "forksCount": 515,
+      "stargazersCount": 10143,
+      "forksCount": 590,
       "language": "Rust",
       "topics": [
         "archive-manager",
@@ -1351,11 +1510,11 @@
         "windows-explorer"
       ],
       "releasesUrl": "https://api.github.com/repos/gelenmedya/rustyfiles/releases{/id}",
-      "updatedAt": "2026-12-13T16:43:49Z",
+      "updatedAt": "2026-12-14T18:03:40Z",
       "createdAt": "2026-11-07T19:58:59Z",
-      "pushedAt": "2026-12-13T16:23:44Z",
-      "downloadCount": 5303463,
-      "openIssuesCount": 646,
+      "pushedAt": "2026-12-14T17:52:17Z",
+      "downloadCount": 6005750,
+      "openIssuesCount": 536,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1363,17 +1522,66 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "windows": {
-          "tag": "v1.2.1",
-          "publishedAt": "2026-12-12T15:00:53Z"
+          "tag": "v1.2.2",
+          "publishedAt": "2026-12-13T21:36:56Z"
         },
         "macos": {
-          "tag": "v1.2.1",
-          "publishedAt": "2026-12-12T15:00:53Z"
+          "tag": "v1.2.2",
+          "publishedAt": "2026-12-13T21:36:56Z"
         }
       },
-      "latestReleaseDate": "2026-12-12T15:00:53Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-13T21:36:56Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 62500776,
+      "name": "cerebro",
+      "fullName": "cerebroapp/cerebro",
+      "owner": {
+        "login": "cerebroapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78750988?v=4"
+      },
+      "description": "🔵 Cerebro is an open-source launcher to improve your productivity and efficiency",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/cerebroapp/cerebro",
+      "stargazersCount": 8575,
+      "forksCount": 452,
+      "language": "JavaScript",
+      "topics": [
+        "cerebro",
+        "electron",
+        "launcher",
+        "search"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cerebroapp/cerebro/releases{/id}",
+      "updatedAt": "2026-12-14T05:59:42Z",
+      "createdAt": "2016-07-03T14:42:01Z",
+      "pushedAt": "2026-12-08T17:43:06Z",
+      "downloadCount": 2317603,
+      "openIssuesCount": 75,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.11.0",
+          "publishedAt": "2023-02-09T01:27:03Z"
+        },
+        "macos": {
+          "tag": "v0.11.0",
+          "publishedAt": "2023-02-09T01:27:03Z"
+        },
+        "linux": {
+          "tag": "v0.11.0",
+          "publishedAt": "2023-02-09T01:27:03Z"
+        }
+      },
+      "latestReleaseDate": "2023-02-09T01:27:03Z",
+      "releaseRecency": 1404,
+      "releaseRecencyText": "Released 1404 days ago"
     },
     {
       "id": 370679811,
@@ -1386,7 +1594,7 @@
       "description": "\"Sigma File Manager\" is a free, open-source, quickly evolving, modern file manager (explorer / browser) app for Windows and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aleksey-hoffman/sigma-file-manager",
-      "stargazersCount": 7179,
+      "stargazersCount": 7188,
       "forksCount": 334,
       "language": "TypeScript",
       "topics": [
@@ -1401,11 +1609,11 @@
         "vue"
       ],
       "releasesUrl": "https://api.github.com/repos/aleksey-hoffman/sigma-file-manager/releases{/id}",
-      "updatedAt": "2026-12-13T15:08:35Z",
+      "updatedAt": "2026-12-14T14:50:04Z",
       "createdAt": "2021-05-25T12:08:52Z",
-      "pushedAt": "2026-12-12T13:40:10Z",
-      "downloadCount": 174568,
-      "openIssuesCount": 280,
+      "pushedAt": "2026-12-14T09:58:58Z",
+      "downloadCount": 174848,
+      "openIssuesCount": 279,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1426,8 +1634,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T17:10:24Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago"
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago"
     },
     {
       "id": 475337801,
@@ -1440,8 +1648,8 @@
       "description": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/massCodeIO/massCode",
-      "stargazersCount": 7129,
-      "forksCount": 288,
+      "stargazersCount": 7130,
+      "forksCount": 289,
       "language": "TypeScript",
       "topics": [
         "ai-assistant",
@@ -1466,11 +1674,11 @@
         "postman-alternative"
       ],
       "releasesUrl": "https://api.github.com/repos/massCodeIO/massCode/releases{/id}",
-      "updatedAt": "2026-12-12T22:28:26Z",
+      "updatedAt": "2026-12-14T17:40:54Z",
       "createdAt": "2022-03-29T07:54:21Z",
-      "pushedAt": "2026-12-13T16:12:14Z",
-      "downloadCount": 726910,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-14T08:02:06Z",
+      "downloadCount": 730520,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1491,8 +1699,8 @@
         }
       },
       "latestReleaseDate": "2026-11-24T08:24:12Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago"
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago"
     },
     {
       "id": 75675698,
@@ -1505,7 +1713,7 @@
       "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/standardnotes/app",
-      "stargazersCount": 6760,
+      "stargazersCount": 6762,
       "forksCount": 578,
       "language": "TypeScript",
       "topics": [
@@ -1519,11 +1727,11 @@
         "snippets"
       ],
       "releasesUrl": "https://api.github.com/repos/standardnotes/app/releases{/id}",
-      "updatedAt": "2026-12-13T15:50:55Z",
+      "updatedAt": "2026-12-14T11:15:43Z",
       "createdAt": "2016-12-05T23:31:33Z",
       "pushedAt": "2026-12-05T04:16:42Z",
-      "downloadCount": 47833634,
-      "openIssuesCount": 100,
+      "downloadCount": 47889218,
+      "openIssuesCount": 101,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1544,8 +1752,8 @@
         }
       },
       "latestReleaseDate": "2026-11-02T14:54:13Z",
-      "releaseRecency": 41,
-      "releaseRecencyText": "Released 41 days ago"
+      "releaseRecency": 42,
+      "releaseRecencyText": "Released 42 days ago"
     },
     {
       "id": 1246399437,
@@ -1558,16 +1766,16 @@
       "description": "Task-oriented AI Agent productivity platform",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OpenBMB/PilotDeck",
-      "stargazersCount": 5068,
+      "stargazersCount": 5070,
       "forksCount": 580,
       "language": "TypeScript",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/OpenBMB/PilotDeck/releases{/id}",
-      "updatedAt": "2026-12-12T16:32:20Z",
+      "updatedAt": "2026-12-14T08:41:02Z",
       "createdAt": "2026-05-22T06:50:28Z",
-      "pushedAt": "2026-12-12T15:53:07Z",
-      "downloadCount": 22573,
-      "openIssuesCount": 188,
+      "pushedAt": "2026-12-14T04:10:15Z",
+      "downloadCount": 22915,
+      "openIssuesCount": 189,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1575,21 +1783,57 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v2026.12.12-r2",
-          "publishedAt": "2026-12-12T09:13:17Z"
+          "tag": "v2026.12.14",
+          "publishedAt": "2026-12-14T04:10:16Z"
         },
         "macos": {
-          "tag": "v2026.12.12-r2",
-          "publishedAt": "2026-12-12T09:13:17Z"
+          "tag": "v2026.12.14",
+          "publishedAt": "2026-12-14T04:10:16Z"
         },
         "linux": {
-          "tag": "v2026.12.12-r2",
-          "publishedAt": "2026-12-12T09:13:17Z"
+          "tag": "v2026.12.14",
+          "publishedAt": "2026-12-14T04:10:16Z"
         }
       },
-      "latestReleaseDate": "2026-12-12T09:13:17Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-14T04:10:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1461522454,
+      "name": "WinRust",
+      "fullName": "Lemxy/WinRust",
+      "owner": {
+        "login": "Lemxy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183076981?v=4"
+      },
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Lemxy/WinRust",
+      "stargazersCount": 5052,
+      "forksCount": 324,
+      "language": "Rust",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Lemxy/WinRust/releases{/id}",
+      "updatedAt": "2026-12-14T17:52:25Z",
+      "createdAt": "2026-11-17T14:27:06Z",
+      "pushedAt": "2026-12-14T17:15:57Z",
+      "downloadCount": 319696,
+      "openIssuesCount": 58,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.8.3",
+          "publishedAt": "2026-12-14T17:16:36Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-14T17:16:36Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 1453132706,
@@ -1602,8 +1846,8 @@
       "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FrigadeHQ/yogurt",
-      "stargazersCount": 4758,
-      "forksCount": 455,
+      "stargazersCount": 4846,
+      "forksCount": 462,
       "language": "TypeScript",
       "topics": [
         "ai-meeting-assistant",
@@ -1628,11 +1872,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/FrigadeHQ/yogurt/releases{/id}",
-      "updatedAt": "2026-12-13T15:59:51Z",
+      "updatedAt": "2026-12-14T18:03:16Z",
       "createdAt": "2026-11-10T20:01:01Z",
-      "pushedAt": "2026-12-13T02:21:49Z",
-      "downloadCount": 187127,
-      "openIssuesCount": 103,
+      "pushedAt": "2026-12-14T18:02:25Z",
+      "downloadCount": 194950,
+      "openIssuesCount": 106,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -1640,55 +1884,19 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.3.117",
-          "publishedAt": "2026-12-11T06:04:45Z"
+          "tag": "v0.3.119",
+          "publishedAt": "2026-12-14T06:50:27Z"
         },
         "macos": {
-          "tag": "v0.3.117",
-          "publishedAt": "2026-12-11T06:04:45Z"
+          "tag": "v0.3.119",
+          "publishedAt": "2026-12-14T06:50:27Z"
         },
         "linux": {
-          "tag": "v0.3.117",
-          "publishedAt": "2026-12-11T06:04:45Z"
+          "tag": "v0.3.119",
+          "publishedAt": "2026-12-14T06:50:27Z"
         }
       },
-      "latestReleaseDate": "2026-12-11T06:04:45Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
-    },
-    {
-      "id": 1461522454,
-      "name": "WinRust",
-      "fullName": "Lemxy/WinRust",
-      "owner": {
-        "login": "Lemxy",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/183076981?v=4"
-      },
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Lemxy/WinRust",
-      "stargazersCount": 4623,
-      "forksCount": 300,
-      "language": "Rust",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/Lemxy/WinRust/releases{/id}",
-      "updatedAt": "2026-12-13T16:30:01Z",
-      "createdAt": "2026-11-17T14:27:06Z",
-      "pushedAt": "2026-12-13T14:11:58Z",
-      "downloadCount": 284167,
-      "openIssuesCount": 81,
-      "archived": false,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "windows": {
-          "tag": "v0.8.2",
-          "publishedAt": "2026-12-13T14:12:14Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-13T14:12:14Z",
+      "latestReleaseDate": "2026-12-14T06:50:27Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1703,8 +1911,8 @@
       "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tianma-if/edgeever",
-      "stargazersCount": 4281,
-      "forksCount": 2263,
+      "stargazersCount": 4312,
+      "forksCount": 2276,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1729,11 +1937,11 @@
         "web-clipper"
       ],
       "releasesUrl": "https://api.github.com/repos/tianma-if/edgeever/releases{/id}",
-      "updatedAt": "2026-12-13T15:48:19Z",
+      "updatedAt": "2026-12-14T17:34:10Z",
       "createdAt": "2026-06-26T06:59:58Z",
-      "pushedAt": "2026-12-13T16:42:26Z",
-      "downloadCount": 258592,
-      "openIssuesCount": 100,
+      "pushedAt": "2026-12-14T17:41:40Z",
+      "downloadCount": 265633,
+      "openIssuesCount": 99,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1741,23 +1949,23 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.54.0",
-          "publishedAt": "2026-12-12T17:37:13Z"
+          "tag": "v2.56.0",
+          "publishedAt": "2026-12-14T17:52:57Z"
         },
         "windows": {
-          "tag": "v2.54.0",
-          "publishedAt": "2026-12-12T17:37:13Z"
+          "tag": "v2.56.0",
+          "publishedAt": "2026-12-14T17:52:57Z"
         },
         "macos": {
-          "tag": "v2.54.0",
-          "publishedAt": "2026-12-12T17:37:13Z"
+          "tag": "v2.56.0",
+          "publishedAt": "2026-12-14T17:52:57Z"
         },
         "linux": {
-          "tag": "v2.54.0",
-          "publishedAt": "2026-12-12T17:37:13Z"
+          "tag": "v2.56.0",
+          "publishedAt": "2026-12-14T17:52:57Z"
         }
       },
-      "latestReleaseDate": "2026-12-12T17:37:13Z",
+      "latestReleaseDate": "2026-12-14T17:52:57Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1772,40 +1980,40 @@
       "description": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/s1dashu/quiet-md",
-      "stargazersCount": 4003,
-      "forksCount": 343,
+      "stargazersCount": 4105,
+      "forksCount": 347,
       "language": "Rust",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/s1dashu/quiet-md/releases{/id}",
-      "updatedAt": "2026-12-13T16:14:18Z",
+      "updatedAt": "2026-12-14T17:06:52Z",
       "createdAt": "2026-11-01T14:22:53Z",
-      "pushedAt": "2026-12-13T13:17:40Z",
-      "downloadCount": 14103,
-      "openIssuesCount": 67,
+      "pushedAt": "2026-12-14T17:06:52Z",
+      "downloadCount": 15169,
+      "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
       "hasInstallersLinux": true,
       "platformReleases": {
-        "android": {
-          "tag": "v0.2.11",
-          "publishedAt": "2026-12-12T20:43:09Z"
-        },
         "windows": {
-          "tag": "v0.2.11",
-          "publishedAt": "2026-12-12T20:43:09Z"
+          "tag": "v0.2.12",
+          "publishedAt": "2026-12-13T19:28:25Z"
         },
         "macos": {
-          "tag": "v0.2.11",
-          "publishedAt": "2026-12-12T20:43:09Z"
+          "tag": "v0.2.12",
+          "publishedAt": "2026-12-13T19:28:25Z"
         },
         "linux": {
+          "tag": "v0.2.12",
+          "publishedAt": "2026-12-13T19:28:25Z"
+        },
+        "android": {
           "tag": "v0.2.11",
           "publishedAt": "2026-12-12T20:43:09Z"
         }
       },
-      "latestReleaseDate": "2026-12-12T20:43:09Z",
+      "latestReleaseDate": "2026-12-13T19:28:25Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1820,7 +2028,7 @@
       "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/golutra/golutra",
-      "stargazersCount": 3890,
+      "stargazersCount": 3889,
       "forksCount": 440,
       "language": "Rust",
       "topics": [
@@ -1846,10 +2054,10 @@
         "workflows"
       ],
       "releasesUrl": "https://api.github.com/repos/golutra/golutra/releases{/id}",
-      "updatedAt": "2026-12-13T14:03:21Z",
+      "updatedAt": "2026-12-14T13:24:56Z",
       "createdAt": "2026-02-15T11:49:39Z",
       "pushedAt": "2026-11-19T11:42:19Z",
-      "downloadCount": 19135,
+      "downloadCount": 19193,
       "openIssuesCount": 47,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1871,8 +2079,8 @@
         }
       },
       "latestReleaseDate": "2026-11-19T09:44:22Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 1079906817,
@@ -1885,7 +2093,7 @@
       "description": "Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/deta/surf",
-      "stargazersCount": 3672,
+      "stargazersCount": 3673,
       "forksCount": 254,
       "language": "TypeScript",
       "topics": [
@@ -1905,10 +2113,10 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/deta/surf/releases{/id}",
-      "updatedAt": "2026-12-13T16:00:23Z",
+      "updatedAt": "2026-12-14T12:10:29Z",
       "createdAt": "2025-10-20T15:09:57Z",
       "pushedAt": "2026-08-24T17:05:49Z",
-      "downloadCount": 19765,
+      "downloadCount": 19809,
       "openIssuesCount": 37,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1930,8 +2138,8 @@
         }
       },
       "latestReleaseDate": "2026-04-29T21:15:25Z",
-      "releaseRecency": 227,
-      "releaseRecencyText": "Released 227 days ago"
+      "releaseRecency": 228,
+      "releaseRecencyText": "Released 228 days ago"
     },
     {
       "id": 436414970,
@@ -1944,8 +2152,8 @@
       "description": "Terminal file manager",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/antonmedv/walk",
-      "stargazersCount": 3655,
-      "forksCount": 116,
+      "stargazersCount": 3656,
+      "forksCount": 117,
       "language": "Go",
       "topics": [
         "cli",
@@ -1953,10 +2161,10 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/antonmedv/walk/releases{/id}",
-      "updatedAt": "2026-12-12T23:47:17Z",
+      "updatedAt": "2026-12-14T17:05:47Z",
       "createdAt": "2021-12-08T22:50:51Z",
       "pushedAt": "2026-11-21T14:50:27Z",
-      "downloadCount": 58105,
+      "downloadCount": 58260,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1970,8 +2178,8 @@
         }
       },
       "latestReleaseDate": "2026-11-21T14:16:20Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago"
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago"
     },
     {
       "id": 1143312686,
@@ -1984,8 +2192,8 @@
       "description": "Natively: AI meeting assistant, interview copilot and note taker.  Free with your own API keys (BYOK) or local models, or a fully managed Natively API plan with zero hassle. Best alternative to Cluely, Parakeet AI ,LockedIn AI ,Verve AI ,Hedy AI, Fathom, Jamie , Krisp, Sensei AI ,Otter, Granola, Final Round AI, Fireflies and Interview Coder. No dat",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
-      "stargazersCount": 3518,
-      "forksCount": 746,
+      "stargazersCount": 3528,
+      "forksCount": 748,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -2010,11 +2218,11 @@
         "trending-repositories"
       ],
       "releasesUrl": "https://api.github.com/repos/Natively-AI-assistant/natively-cluely-ai-assistant/releases{/id}",
-      "updatedAt": "2026-12-13T11:14:14Z",
+      "updatedAt": "2026-12-14T15:59:19Z",
       "createdAt": "2026-01-27T12:32:08Z",
-      "pushedAt": "2026-12-13T06:05:03Z",
-      "downloadCount": 339729,
-      "openIssuesCount": 89,
+      "pushedAt": "2026-12-14T09:03:05Z",
+      "downloadCount": 341978,
+      "openIssuesCount": 87,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2031,8 +2239,8 @@
         }
       },
       "latestReleaseDate": "2026-12-07T00:44:07Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 1250907197,
@@ -2045,8 +2253,8 @@
       "description": "A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/snownico0722/PaperTodo",
-      "stargazersCount": 2929,
-      "forksCount": 154,
+      "stargazersCount": 2934,
+      "forksCount": 155,
       "language": "C#",
       "topics": [
         "avalonedit",
@@ -2063,10 +2271,10 @@
         "wpf"
       ],
       "releasesUrl": "https://api.github.com/repos/snownico0722/PaperTodo/releases{/id}",
-      "updatedAt": "2026-12-13T14:35:05Z",
+      "updatedAt": "2026-12-14T16:06:32Z",
       "createdAt": "2026-05-27T04:28:22Z",
-      "pushedAt": "2026-12-13T05:44:07Z",
-      "downloadCount": 48882,
+      "pushedAt": "2026-12-14T02:42:18Z",
+      "downloadCount": 49151,
       "openIssuesCount": 45,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2080,8 +2288,8 @@
         }
       },
       "latestReleaseDate": "2026-10-20T15:48:13Z",
-      "releaseRecency": 54,
-      "releaseRecencyText": "Released 54 days ago"
+      "releaseRecency": 55,
+      "releaseRecencyText": "Released 55 days ago"
     },
     {
       "id": 260150521,
@@ -2122,9 +2330,9 @@
       "releasesUrl": "https://api.github.com/repos/antares-sql/antares/releases{/id}",
       "updatedAt": "2026-12-13T13:01:03Z",
       "createdAt": "2020-04-30T08:05:37Z",
-      "pushedAt": "2026-12-13T15:26:45Z",
-      "downloadCount": 637239,
-      "openIssuesCount": 123,
+      "pushedAt": "2026-12-14T15:38:04Z",
+      "downloadCount": 641622,
+      "openIssuesCount": 58,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2132,21 +2340,21 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.7.35",
-          "publishedAt": "2025-06-20T07:32:20Z"
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-14T12:23:18Z"
         },
         "macos": {
-          "tag": "v0.7.35",
-          "publishedAt": "2025-06-20T07:32:20Z"
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-14T12:23:18Z"
         },
         "linux": {
-          "tag": "v0.7.35",
-          "publishedAt": "2025-06-20T07:32:20Z"
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-14T12:23:18Z"
         }
       },
-      "latestReleaseDate": "2025-06-20T07:32:20Z",
-      "releaseRecency": 541,
-      "releaseRecencyText": "Released 541 days ago"
+      "latestReleaseDate": "2026-12-14T12:23:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 663395949,
@@ -2183,7 +2391,7 @@
       "updatedAt": "2026-12-13T11:26:12Z",
       "createdAt": "2023-07-07T07:44:02Z",
       "pushedAt": "2026-11-15T14:50:46Z",
-      "downloadCount": 25117,
+      "downloadCount": 25123,
       "openIssuesCount": 90,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2201,8 +2409,8 @@
         }
       },
       "latestReleaseDate": "2024-01-10T13:11:17Z",
-      "releaseRecency": 1068,
-      "releaseRecencyText": "Released 1068 days ago"
+      "releaseRecency": 1069,
+      "releaseRecencyText": "Released 1069 days ago"
     },
     {
       "id": 1207965399,
@@ -2215,7 +2423,7 @@
       "description": "Keyboard-first local Markdown notes with Vim motions, diagrams, and MCP integration.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ZenNotes/zennotes",
-      "stargazersCount": 2634,
+      "stargazersCount": 2635,
       "forksCount": 159,
       "language": "TypeScript",
       "topics": [
@@ -2227,11 +2435,11 @@
         "vim"
       ],
       "releasesUrl": "https://api.github.com/repos/ZenNotes/zennotes/releases{/id}",
-      "updatedAt": "2026-12-13T08:10:19Z",
+      "updatedAt": "2026-12-13T18:05:35Z",
       "createdAt": "2026-04-11T16:32:15Z",
-      "pushedAt": "2026-12-11T11:06:51Z",
-      "downloadCount": 334169,
-      "openIssuesCount": 119,
+      "pushedAt": "2026-12-14T17:17:35Z",
+      "downloadCount": 336120,
+      "openIssuesCount": 120,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -2252,8 +2460,8 @@
         }
       },
       "latestReleaseDate": "2026-12-07T18:27:46Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 624122214,
@@ -2267,7 +2475,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/satellitecomponent/Neurite",
       "stargazersCount": 2179,
-      "forksCount": 173,
+      "forksCount": 174,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -2292,10 +2500,10 @@
         "web-desktop"
       ],
       "releasesUrl": "https://api.github.com/repos/satellitecomponent/Neurite/releases{/id}",
-      "updatedAt": "2026-12-08T03:39:00Z",
+      "updatedAt": "2026-12-14T14:33:47Z",
       "createdAt": "2023-04-05T19:43:37Z",
       "pushedAt": "2026-03-16T18:51:10Z",
-      "downloadCount": 4015,
+      "downloadCount": 4024,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2317,8 +2525,8 @@
         }
       },
       "latestReleaseDate": "2025-06-18T23:45:30Z",
-      "releaseRecency": 542,
-      "releaseRecencyText": "Released 542 days ago"
+      "releaseRecency": 543,
+      "releaseRecencyText": "Released 543 days ago"
     },
     {
       "id": 271776886,
@@ -2359,8 +2567,8 @@
       "releasesUrl": "https://api.github.com/repos/tiddly-gittly/TidGi-Desktop/releases{/id}",
       "updatedAt": "2026-12-11T16:19:58Z",
       "createdAt": "2020-06-12T10:59:18Z",
-      "pushedAt": "2026-12-13T14:06:57Z",
-      "downloadCount": 80125,
+      "pushedAt": "2026-12-13T21:48:23Z",
+      "downloadCount": 81854,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -2369,17 +2577,432 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.14.5",
-          "publishedAt": "2026-12-13T15:39:19Z"
+          "tag": "v0.14.6",
+          "publishedAt": "2026-12-13T22:40:25Z"
         },
         "linux": {
-          "tag": "v0.14.5",
-          "publishedAt": "2026-12-13T15:39:19Z"
+          "tag": "v0.14.6",
+          "publishedAt": "2026-12-13T22:40:25Z"
         }
       },
-      "latestReleaseDate": "2026-12-13T15:39:19Z",
+      "latestReleaseDate": "2026-12-13T22:40:25Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 151837779,
+      "name": "yarle",
+      "fullName": "akosbalasko/yarle",
+      "owner": {
+        "login": "akosbalasko",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11886731?v=4"
+      },
+      "description": "Yarle - The ultimate converter of Evernote notes to Markdown",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/akosbalasko/yarle",
+      "stargazersCount": 1816,
+      "forksCount": 113,
+      "language": "TypeScript",
+      "topics": [
+        "converter",
+        "desktop-application",
+        "electron-app",
+        "enex",
+        "enex-files",
+        "evernote",
+        "evernote-enex",
+        "evernote-export",
+        "evernote-markup-language",
+        "evernote-to-logseq",
+        "logseq",
+        "markdown",
+        "markdown-converter",
+        "metadata",
+        "note-taking",
+        "obsidian",
+        "obsidian-md",
+        "ultimate-converter",
+        "zero-install",
+        "zettelkasten"
+      ],
+      "releasesUrl": "https://api.github.com/repos/akosbalasko/yarle/releases{/id}",
+      "updatedAt": "2026-11-28T05:50:59Z",
+      "createdAt": "2018-10-06T12:27:54Z",
+      "pushedAt": "2026-03-31T19:44:02Z",
+      "downloadCount": 67569,
+      "openIssuesCount": 93,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v6.16.1",
+          "publishedAt": "2026-03-05T07:32:28Z"
+        },
+        "macos": {
+          "tag": "v6.16.1",
+          "publishedAt": "2026-03-05T07:32:28Z"
+        },
+        "linux": {
+          "tag": "v6.16.1",
+          "publishedAt": "2026-03-05T07:32:28Z"
+        }
+      },
+      "latestReleaseDate": "2026-03-05T07:32:28Z",
+      "releaseRecency": 284,
+      "releaseRecencyText": "Released 284 days ago"
+    },
+    {
+      "id": 1176808813,
+      "name": "opencove",
+      "fullName": "DeadWaveWave/opencove",
+      "owner": {
+        "login": "DeadWaveWave",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/90459902?v=4"
+      },
+      "description": "Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DeadWaveWave/opencove",
+      "stargazersCount": 1682,
+      "forksCount": 152,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "canvas",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "electron",
+        "gemini",
+        "infinite-canvas",
+        "react",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DeadWaveWave/opencove/releases{/id}",
+      "updatedAt": "2026-12-13T20:41:36Z",
+      "createdAt": "2026-03-09T11:56:55Z",
+      "pushedAt": "2026-12-14T13:55:35Z",
+      "downloadCount": 40459,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.6.0",
+          "publishedAt": "2026-12-14T07:52:07Z"
+        },
+        "macos": {
+          "tag": "v0.6.0",
+          "publishedAt": "2026-12-14T07:52:07Z"
+        },
+        "linux": {
+          "tag": "v0.6.0",
+          "publishedAt": "2026-12-14T07:52:07Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-14T07:52:07Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1146390057,
+      "name": "scratch",
+      "fullName": "erictli/scratch",
+      "owner": {
+        "login": "erictli",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16714122?v=4"
+      },
+      "description": "A minimalist, offline-first markdown note-taking app",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/erictli/scratch",
+      "stargazersCount": 1664,
+      "forksCount": 163,
+      "language": "TypeScript",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/erictli/scratch/releases{/id}",
+      "updatedAt": "2026-12-14T14:26:35Z",
+      "createdAt": "2026-01-31T02:45:07Z",
+      "pushedAt": "2026-07-28T01:12:57Z",
+      "downloadCount": 108259,
+      "openIssuesCount": 95,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-07-28T03:19:02Z"
+        },
+        "macos": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-07-28T03:19:02Z"
+        },
+        "linux": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-07-28T03:19:02Z"
+        }
+      },
+      "latestReleaseDate": "2026-07-28T03:19:02Z",
+      "releaseRecency": 139,
+      "releaseRecencyText": "Released 139 days ago"
+    },
+    {
+      "id": 1263494700,
+      "name": "reflect-open",
+      "fullName": "team-reflect/reflect-open",
+      "owner": {
+        "login": "team-reflect",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/73365487?v=4"
+      },
+      "description": "Open-source Reflect rewrite: A local-first AI agent-friendly Markdown note-taking app",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/team-reflect/reflect-open",
+      "stargazersCount": 1651,
+      "forksCount": 148,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "markdown",
+        "note-taking"
+      ],
+      "releasesUrl": "https://api.github.com/repos/team-reflect/reflect-open/releases{/id}",
+      "updatedAt": "2026-12-14T06:30:31Z",
+      "createdAt": "2026-06-09T02:23:15Z",
+      "pushedAt": "2026-12-14T16:38:49Z",
+      "downloadCount": 103504,
+      "openIssuesCount": 114,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.22.0",
+          "publishedAt": "2026-12-12T05:51:57Z"
+        },
+        "macos": {
+          "tag": "v0.22.0",
+          "publishedAt": "2026-12-12T05:51:57Z"
+        },
+        "linux": {
+          "tag": "v0.22.0",
+          "publishedAt": "2026-12-12T05:51:57Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-12T05:51:57Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1324755488,
+      "name": "Lertaro",
+      "fullName": "Lertaro/Lertaro",
+      "owner": {
+        "login": "Lertaro",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/313702004?v=4"
+      },
+      "description": "A modern, high-performance local file search and productivity tool for Windows. A sleek, customizable alternative to Everything and Listary built with C# WPF and NT Services, featuring instant NTFS MFT parsing, real-time USN monitoring, and plugin support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Lertaro/Lertaro",
+      "stargazersCount": 1595,
+      "forksCount": 81,
+      "language": "C#",
+      "topics": [
+        "application-launcher",
+        "desktop",
+        "efficiency",
+        "everyting",
+        "keyboard-launcher",
+        "launcher",
+        "listary",
+        "plugins",
+        "productivity",
+        "productivity-tools",
+        "search",
+        "windows",
+        "windows-search"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Lertaro/Lertaro/releases{/id}",
+      "updatedAt": "2026-12-14T14:22:33Z",
+      "createdAt": "2026-08-06T05:00:57Z",
+      "pushedAt": "2026-12-14T11:59:48Z",
+      "downloadCount": 138277,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v5.14.7",
+          "publishedAt": "2026-12-14T09:04:48Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-14T09:04:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1114124458,
+      "name": "browserwing",
+      "fullName": "browserwing/browserwing",
+      "owner": {
+        "login": "browserwing",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/248979480?v=4"
+      },
+      "description": "BrowserWing turns your browser actions into MCP commands Or Claude Skill, allowing AI agents to control browsers efficiently and reliably. Say goodbye to slow, token-heavy LLM interactions — let agents call commands directly for faster automation. Perfect for AI-driven tasks, browser automation, and boosting productivity.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/browserwing/browserwing",
+      "stargazersCount": 1426,
+      "forksCount": 132,
+      "language": "Go",
+      "topics": [
+        "aibrowser",
+        "golang",
+        "llm",
+        "react"
+      ],
+      "releasesUrl": "https://api.github.com/repos/browserwing/browserwing/releases{/id}",
+      "updatedAt": "2026-12-12T14:02:11Z",
+      "createdAt": "2025-12-10T23:54:17Z",
+      "pushedAt": "2026-08-08T05:47:13Z",
+      "downloadCount": 8760,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-01-25T15:07:45Z"
+        }
+      },
+      "latestReleaseDate": "2026-04-20T05:36:44Z",
+      "releaseRecency": 238,
+      "releaseRecencyText": "Released 238 days ago"
+    },
+    {
+      "id": 665999824,
+      "name": "Beaver-Notes",
+      "fullName": "Beaver-Notes/Beaver-Notes",
+      "owner": {
+        "login": "Beaver-Notes",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/169441317?v=4"
+      },
+      "description": "Open-source, local-first workspace for notes, projects, and meetings. Your data stays yours.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Beaver-Notes/Beaver-Notes",
+      "stargazersCount": 1393,
+      "forksCount": 69,
+      "language": "JavaScript",
+      "topics": [
+        "beaver-notes",
+        "linux-app",
+        "macos-app",
+        "note-taking-app",
+        "notes",
+        "open-source",
+        "privacy",
+        "windows-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Beaver-Notes/Beaver-Notes/releases{/id}",
+      "updatedAt": "2026-12-12T19:03:12Z",
+      "createdAt": "2023-07-13T13:26:05Z",
+      "pushedAt": "2026-12-09T17:22:11Z",
+      "downloadCount": 208946,
+      "openIssuesCount": 25,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.0.1",
+          "publishedAt": "2026-12-01T16:13:25Z"
+        },
+        "windows": {
+          "tag": "v5.0.1",
+          "publishedAt": "2026-12-01T16:13:25Z"
+        },
+        "macos": {
+          "tag": "v5.0.1",
+          "publishedAt": "2026-12-01T16:13:25Z"
+        },
+        "linux": {
+          "tag": "v5.0.1",
+          "publishedAt": "2026-12-01T16:13:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-01T16:13:25Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
+    },
+    {
+      "id": 160967201,
+      "name": "dstask",
+      "fullName": "naggie/dstask",
+      "owner": {
+        "login": "naggie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/208440?v=4"
+      },
+      "description": "Git powered terminal-based todo/note manager --  markdown note page per task. Single binary!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/naggie/dstask",
+      "stargazersCount": 1230,
+      "forksCount": 73,
+      "language": "Go",
+      "topics": [
+        "bash",
+        "cli",
+        "command-line",
+        "git",
+        "gtd",
+        "notes",
+        "notes-app",
+        "notes-management-system",
+        "notes-tool",
+        "sync",
+        "task",
+        "taskwarrior",
+        "terminal",
+        "terminal-based",
+        "todo",
+        "zsh"
+      ],
+      "releasesUrl": "https://api.github.com/repos/naggie/dstask/releases{/id}",
+      "updatedAt": "2026-12-12T12:49:33Z",
+      "createdAt": "2018-12-08T18:26:53Z",
+      "pushedAt": "2026-12-14T10:07:46Z",
+      "downloadCount": 13859,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-12-13T12:57:34Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-13T12:57:34Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     }
   ]
 }
