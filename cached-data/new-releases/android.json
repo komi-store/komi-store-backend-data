@@ -1,42 +1,37 @@
 {
   "category": "new-releases",
   "platform": "android",
-  "lastUpdated": "2026-12-17T08:17:36.404546Z",
-  "totalCount": 37,
+  "lastUpdated": "2026-12-18T07:58:41.036914Z",
+  "totalCount": 49,
   "repositories": [
     {
-      "id": 1432967563,
-      "name": "dsh-Go",
-      "fullName": "ccch1mneyyy/dsh-Go",
+      "id": 941160149,
+      "name": "cherry-studio-app",
+      "fullName": "CherryHQ/cherry-studio-app",
       "owner": {
-        "login": "ccch1mneyyy",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4"
+        "login": "CherryHQ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
       },
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "description": "🍒 This is the mobile version of Cherry Studio.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stargazersCount": 60259,
-      "forksCount": 2340,
-      "language": "Dart",
+      "htmlUrl": "https://github.com/CherryHQ/cherry-studio-app",
+      "stargazersCount": 4135,
+      "forksCount": 337,
+      "language": "TypeScript",
       "topics": [
-        "ai-agent",
+        "agent",
         "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
+        "assistant",
+        "chat-bot",
+        "expo",
+        "ios"
       ],
-      "releasesUrl": "https://api.github.com/repos/ccch1mneyyy/dsh-Go/releases{/id}",
-      "updatedAt": "2026-12-17T08:32:42Z",
-      "createdAt": "2026-10-25T08:09:52Z",
-      "pushedAt": "2026-12-17T08:08:35Z",
-      "downloadCount": 1957483,
-      "openIssuesCount": 1686,
+      "releasesUrl": "https://api.github.com/repos/CherryHQ/cherry-studio-app/releases{/id}",
+      "updatedAt": "2026-12-18T08:04:34Z",
+      "createdAt": "2025-03-01T16:26:52Z",
+      "pushedAt": "2026-12-18T07:42:46Z",
+      "downloadCount": 97131,
+      "openIssuesCount": 121,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -44,43 +39,412 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v2.1.0",
-          "publishedAt": "2026-12-17T08:08:35Z"
+          "tag": "v0.7.2",
+          "publishedAt": "2026-12-18T08:18:58Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T08:08:35Z",
+      "latestReleaseDate": "2026-12-18T08:18:58Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
     {
-      "id": 1255817820,
-      "name": "Venera-Next",
-      "fullName": "CyrilPeng/Venera-Next",
+      "id": 1426780056,
+      "name": "aerial-tv",
+      "fullName": "pengchujin/aerial-tv",
       "owner": {
-        "login": "CyrilPeng",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/48341401?v=4"
+        "login": "pengchujin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16513318?v=4"
       },
-      "description": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、鸿蒙、Linux、macOS 平台。",
+      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/CyrilPeng/Venera-Next",
-      "stargazersCount": 2919,
-      "forksCount": 98,
-      "language": "Dart",
+      "htmlUrl": "https://github.com/pengchujin/aerial-tv",
+      "stargazersCount": 14997,
+      "forksCount": 1301,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/pengchujin/aerial-tv/releases{/id}",
+      "updatedAt": "2026-12-18T08:11:06Z",
+      "createdAt": "2026-10-20T09:13:06Z",
+      "pushedAt": "2026-12-18T08:11:46Z",
+      "downloadCount": 251161,
+      "openIssuesCount": 380,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.33",
+          "publishedAt": "2026-12-18T08:10:16Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T08:10:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1414092901,
+      "name": "dsh-mobile-plugin",
+      "fullName": "WNLUO/dsh-mobile-plugin",
+      "owner": {
+        "login": "WNLUO",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52885164?v=4"
+      },
+      "description": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/WNLUO/dsh-mobile-plugin",
+      "stargazersCount": 1003,
+      "forksCount": 50,
+      "language": "JavaScript",
       "topics": [
-        "cbz",
-        "comic-reader",
-        "dart",
-        "flutter",
-        "manga-reader",
-        "webdav",
-        "windows"
+        "ai-agent",
+        "android",
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "ios",
+        "mobile",
+        "relay",
+        "remote-control",
+        "self-hosted"
       ],
-      "releasesUrl": "https://api.github.com/repos/CyrilPeng/Venera-Next/releases{/id}",
-      "updatedAt": "2026-12-17T08:20:39Z",
-      "createdAt": "2026-06-01T07:42:59Z",
-      "pushedAt": "2026-12-17T07:57:01Z",
-      "downloadCount": 121824,
-      "openIssuesCount": 16,
+      "releasesUrl": "https://api.github.com/repos/WNLUO/dsh-mobile-plugin/releases{/id}",
+      "updatedAt": "2026-12-18T08:05:53Z",
+      "createdAt": "2026-10-11T07:59:47Z",
+      "pushedAt": "2026-12-18T08:03:55Z",
+      "downloadCount": 620212,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "app-v0.5.184",
+          "publishedAt": "2026-12-18T08:03:55Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T08:03:55Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1434313169,
+      "name": "HGTV",
+      "fullName": "pan8664716/HGTV",
+      "owner": {
+        "login": "pan8664716",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10355764?v=4"
+      },
+      "description": "壳 + 内容插件 + 播放内核完全分离的 Android 短剧客户端（MIT）",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pan8664716/HGTV",
+      "stargazersCount": 1671,
+      "forksCount": 132,
+      "language": null,
+      "topics": [
+        "android",
+        "dexclassloader",
+        "kotlin",
+        "plugin",
+        "short-drama",
+        "tv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pan8664716/HGTV/releases{/id}",
+      "updatedAt": "2026-12-18T08:15:59Z",
+      "createdAt": "2026-10-26T11:52:54Z",
+      "pushedAt": "2026-12-18T07:54:21Z",
+      "downloadCount": 468266,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "1.4.2.4",
+          "publishedAt": "2026-12-18T07:54:22Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T07:54:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1432645729,
+      "name": "valenced-manager",
+      "fullName": "Valenced/valenced-manager",
+      "owner": {
+        "login": "Valenced",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/272312876?v=4"
+      },
+      "description": "Install and update Valenced on Android. A client modification for Discord mobile.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Valenced/valenced-manager",
+      "stargazersCount": 189,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Valenced/valenced-manager/releases{/id}",
+      "updatedAt": "2026-12-18T08:06:18Z",
+      "createdAt": "2026-10-24T22:28:10Z",
+      "pushedAt": "2026-12-18T07:27:40Z",
+      "downloadCount": 22906,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-18T07:27:38Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T07:27:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1470652960,
+      "name": "mibo",
+      "fullName": "asoluya/mibo",
+      "owner": {
+        "login": "asoluya",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/90167155?v=4"
+      },
+      "description": "米博 Mibo：液态玻璃微博客户端",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/asoluya/mibo",
+      "stargazersCount": 52,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/asoluya/mibo/releases{/id}",
+      "updatedAt": "2026-12-18T08:12:02Z",
+      "createdAt": "2026-11-24T18:54:35Z",
+      "pushedAt": "2026-12-18T08:12:23Z",
+      "downloadCount": 12906,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.48",
+          "publishedAt": "2026-12-18T06:26:09Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T06:26:09Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1430539873,
+      "name": "hypercar",
+      "fullName": "fw867/hypercar",
+      "owner": {
+        "login": "fw867",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2239543?v=4"
+      },
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fw867/hypercar",
+      "stargazersCount": 387,
+      "forksCount": 54,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/fw867/hypercar/releases{/id}",
+      "updatedAt": "2026-12-18T08:05:09Z",
+      "createdAt": "2026-10-23T03:39:12Z",
+      "pushedAt": "2026-12-18T06:12:28Z",
+      "downloadCount": 18597,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.0.703",
+          "publishedAt": "2026-12-18T06:12:28Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T06:12:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1474192288,
+      "name": "Sesame-F",
+      "fullName": "Daqinshihuang/Sesame-F",
+      "owner": {
+        "login": "Daqinshihuang",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9929947?v=4"
+      },
+      "description": "芝麻粒-F：独立包名的支付宝自动任务 Xposed 模块（LSPosed / libxposed API 102），融合 Sesame-M、Xu 与 Sesame-GR 能力，支持多账号、森林庄园等自动任务与好友管理。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Daqinshihuang/Sesame-F",
+      "stargazersCount": 89,
+      "forksCount": 6,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Daqinshihuang/Sesame-F/releases{/id}",
+      "updatedAt": "2026-12-18T08:16:49Z",
+      "createdAt": "2026-11-27T08:50:41Z",
+      "pushedAt": "2026-12-18T08:17:25Z",
+      "downloadCount": 17960,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.5.2",
+          "publishedAt": "2026-12-18T06:01:39Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T06:01:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1490733056,
+      "name": "droidpod",
+      "fullName": "HyunSeob/droidpod",
+      "owner": {
+        "login": "HyunSeob",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6940487?v=4"
+      },
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HyunSeob/droidpod",
+      "stargazersCount": 547,
+      "forksCount": 89,
+      "language": "Java",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "android-automation",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "oauth2",
+        "remote-mcp",
+        "self-hosted",
+        "streamable-http",
+        "tailscale",
+        "tsnet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HyunSeob/droidpod/releases{/id}",
+      "updatedAt": "2026-12-18T08:15:22Z",
+      "createdAt": "2026-12-10T03:10:12Z",
+      "pushedAt": "2026-12-18T08:08:57Z",
+      "downloadCount": 10656,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-18T05:45:37Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T05:45:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1440300557,
+      "name": "CatTV",
+      "fullName": "cx342662/CatTV",
+      "owner": {
+        "login": "cx342662",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/97395177?v=4"
+      },
+      "description": null,
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cx342662/CatTV",
+      "stargazersCount": 546,
+      "forksCount": 56,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/cx342662/CatTV/releases{/id}",
+      "updatedAt": "2026-12-18T08:16:15Z",
+      "createdAt": "2026-10-30T22:47:18Z",
+      "pushedAt": "2026-12-18T06:33:26Z",
+      "downloadCount": 54848,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.1",
+          "publishedAt": "2026-12-18T05:17:14Z"
+        },
+        "windows": {
+          "tag": "windows-v1.4.0",
+          "publishedAt": "2026-12-16T11:54:40Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T05:17:14Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1387088139,
+      "name": "antumi",
+      "fullName": "flyhero/antumi",
+      "owner": {
+        "login": "flyhero",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/18030804?v=4"
+      },
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/flyhero/antumi",
+      "stargazersCount": 1323,
+      "forksCount": 198,
+      "language": "TypeScript",
+      "topics": [
+        "acp",
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-assistant",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "git-worktree",
+        "mcp",
+        "multi-agent"
+      ],
+      "releasesUrl": "https://api.github.com/repos/flyhero/antumi/releases{/id}",
+      "updatedAt": "2026-12-18T08:14:06Z",
+      "createdAt": "2026-09-25T08:18:28Z",
+      "pushedAt": "2026-12-18T07:43:37Z",
+      "downloadCount": 29722,
+      "openIssuesCount": 49,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -88,118 +452,81 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.20.1",
-          "publishedAt": "2026-12-17T07:20:16Z"
+          "tag": "mobile-v0.2.4",
+          "publishedAt": "2026-12-18T05:13:45Z"
         },
         "windows": {
-          "tag": "v1.20.1",
-          "publishedAt": "2026-12-17T07:20:16Z"
+          "tag": "v0.23.2",
+          "publishedAt": "2026-12-13T14:07:41Z"
         },
         "macos": {
-          "tag": "v1.20.1",
-          "publishedAt": "2026-12-17T07:20:16Z"
+          "tag": "v0.23.2",
+          "publishedAt": "2026-12-13T14:07:41Z"
         },
         "linux": {
-          "tag": "v1.20.1",
-          "publishedAt": "2026-12-17T07:20:16Z"
+          "tag": "v0.23.2",
+          "publishedAt": "2026-12-13T14:07:41Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T07:20:16Z",
+      "latestReleaseDate": "2026-12-18T05:13:45Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
     {
-      "id": 815904141,
-      "name": "NexAlloy",
-      "fullName": "NexAlloy/NexAlloy",
+      "id": 1343438200,
+      "name": "rome",
+      "fullName": "rome-os/rome",
       "owner": {
-        "login": "NexAlloy",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/273740137?v=4"
+        "login": "rome-os",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/279501698?v=4"
       },
-      "description": "ChsBuffer's LSPosed module, powered by Morphe, ReVanced, and beyond. (formerly ReVanced Xposed)",
+      "description": "A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/NexAlloy/NexAlloy",
-      "stargazersCount": 3262,
-      "forksCount": 150,
-      "language": "Kotlin",
+      "htmlUrl": "https://github.com/rome-os/rome",
+      "stargazersCount": 1146,
+      "forksCount": 76,
+      "language": "TypeScript",
       "topics": [
-        "android",
-        "morphe",
-        "revanced",
-        "xposed",
-        "xposed-module",
-        "youtube",
-        "youtube-music"
+        "agent",
+        "agent-os",
+        "ai-agent",
+        "ai-assistant",
+        "claude-code",
+        "codex",
+        "grok-bot-alternative",
+        "llm",
+        "muse-alternative",
+        "open-source",
+        "personal-ai",
+        "self-hosted",
+        "workflow-automation"
       ],
-      "releasesUrl": "https://api.github.com/repos/NexAlloy/NexAlloy/releases{/id}",
-      "updatedAt": "2026-12-17T08:26:53Z",
-      "createdAt": "2024-06-16T13:36:30Z",
-      "pushedAt": "2026-12-17T05:22:02Z",
-      "downloadCount": 306746,
-      "openIssuesCount": 4,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "2.0.116",
-          "publishedAt": "2026-12-17T05:21:47Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-17T05:21:47Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1381061871,
-      "name": "CyIME",
-      "fullName": "Cyletix/CyIME",
-      "owner": {
-        "login": "Cyletix",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/45289906?v=4"
-      },
-      "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Cyletix/CyIME",
-      "stargazersCount": 3271,
-      "forksCount": 178,
-      "language": "Kotlin",
-      "topics": [
-        "android-keyboard",
-        "chinese-input-method",
-        "cyime",
-        "ime",
-        "input-method",
-        "jetpack-compose",
-        "kotlin",
-        "pinyin",
-        "rime",
-        "t9"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Cyletix/CyIME/releases{/id}",
-      "updatedAt": "2026-12-17T08:32:07Z",
-      "createdAt": "2026-09-22T07:39:33Z",
-      "pushedAt": "2026-12-17T04:33:43Z",
-      "downloadCount": 106322,
-      "openIssuesCount": 404,
+      "releasesUrl": "https://api.github.com/repos/rome-os/rome/releases{/id}",
+      "updatedAt": "2026-12-18T08:14:46Z",
+      "createdAt": "2026-08-23T06:15:15Z",
+      "pushedAt": "2026-12-18T08:16:25Z",
+      "downloadCount": 575,
+      "openIssuesCount": 408,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
+      "hasInstallersMacos": true,
       "hasInstallersLinux": false,
       "platformReleases": {
-        "android": {
-          "tag": "1.16.12",
-          "publishedAt": "2026-12-17T04:33:44Z"
-        },
         "windows": {
-          "tag": "windows-2026.11.21",
-          "publishedAt": "2026-11-21T13:37:52Z"
+          "tag": "desktop-v1.2.8",
+          "publishedAt": "2026-12-17T08:52:05Z"
+        },
+        "macos": {
+          "tag": "desktop-v1.2.8",
+          "publishedAt": "2026-12-17T08:52:05Z"
+        },
+        "android": {
+          "tag": "android-v1.0.0",
+          "publishedAt": "2026-12-16T17:20:17Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T04:33:44Z",
+      "latestReleaseDate": "2026-12-18T04:52:23Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -214,8 +541,8 @@
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/margbug01/MyDouyin",
-      "stargazersCount": 4987,
-      "forksCount": 489,
+      "stargazersCount": 5144,
+      "forksCount": 501,
       "language": "Go",
       "topics": [
         "apple-silicon",
@@ -240,11 +567,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/margbug01/MyDouyin/releases{/id}",
-      "updatedAt": "2026-12-17T08:20:06Z",
+      "updatedAt": "2026-12-18T08:12:07Z",
       "createdAt": "2026-11-15T15:51:05Z",
-      "pushedAt": "2026-12-17T08:31:33Z",
-      "downloadCount": 294646,
-      "openIssuesCount": 24,
+      "pushedAt": "2026-12-18T08:06:09Z",
+      "downloadCount": 310241,
+      "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -252,53 +579,159 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.3.21",
-          "publishedAt": "2026-12-17T04:17:13Z"
+          "tag": "v0.3.23",
+          "publishedAt": "2026-12-18T04:32:43Z"
         },
         "macos": {
-          "tag": "v0.3.21",
-          "publishedAt": "2026-12-17T04:17:13Z"
+          "tag": "v0.3.23",
+          "publishedAt": "2026-12-18T04:32:43Z"
         },
         "linux": {
-          "tag": "v0.3.21",
-          "publishedAt": "2026-12-17T04:17:13Z"
+          "tag": "v0.3.23",
+          "publishedAt": "2026-12-18T04:32:43Z"
         },
         "android": {
-          "tag": "mobile-v0.4.1",
-          "publishedAt": "2026-12-17T04:22:15Z"
+          "tag": "mobile-v0.4.3",
+          "publishedAt": "2026-12-18T04:38:14Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T04:17:13Z",
+      "latestReleaseDate": "2026-12-18T04:32:43Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
     {
-      "id": 1277667808,
-      "name": "MP-Manager",
-      "fullName": "AbdurazaaqMohammed/MP-Manager",
+      "id": 396764087,
+      "name": "CodeAssist",
+      "fullName": "tyron12233/CodeAssist",
       "owner": {
-        "login": "AbdurazaaqMohammed",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/56937889?v=4"
+        "login": "tyron12233",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74818961?v=4"
       },
-      "description": "Dual pane Android file manager with focus on APKs",
+      "description": "An IDE for building Android applicatons on Android.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/AbdurazaaqMohammed/MP-Manager",
-      "stargazersCount": 985,
-      "forksCount": 132,
-      "language": "Java",
+      "htmlUrl": "https://github.com/tyron12233/CodeAssist",
+      "stargazersCount": 2338,
+      "forksCount": 464,
+      "language": "Kotlin",
       "topics": [
-        "android-filemanager",
-        "apk",
-        "apk-security",
-        "filemanager",
-        "mt-manager"
+        "android",
+        "android-ide",
+        "java",
+        "kotlin",
+        "mobile-development",
+        "mobile-ide"
       ],
-      "releasesUrl": "https://api.github.com/repos/AbdurazaaqMohammed/MP-Manager/releases{/id}",
-      "updatedAt": "2026-12-17T08:30:57Z",
-      "createdAt": "2026-06-23T05:02:07Z",
-      "pushedAt": "2026-12-17T03:12:00Z",
-      "downloadCount": 39868,
-      "openIssuesCount": 15,
+      "releasesUrl": "https://api.github.com/repos/tyron12233/CodeAssist/releases{/id}",
+      "updatedAt": "2026-12-18T08:11:40Z",
+      "createdAt": "2021-08-16T11:30:27Z",
+      "pushedAt": "2026-12-18T04:36:47Z",
+      "downloadCount": 49697,
+      "openIssuesCount": 146,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.57.0",
+          "publishedAt": "2026-12-18T04:30:40Z"
+        },
+        "windows": {
+          "tag": "v3.57.0",
+          "publishedAt": "2026-12-18T04:30:40Z"
+        },
+        "linux": {
+          "tag": "v3.57.0",
+          "publishedAt": "2026-12-18T04:30:40Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T04:30:40Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 677376114,
+      "name": "Metrolist",
+      "fullName": "MetrolistGroup/Metrolist",
+      "owner": {
+        "login": "MetrolistGroup",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260068764?v=4"
+      },
+      "description": "Material Design YouTube Music client for Android, iOS and desktop",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MetrolistGroup/Metrolist",
+      "stargazersCount": 16342,
+      "forksCount": 1671,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "ios-app",
+        "kotlin",
+        "kotlin-multiplatform",
+        "linux-app",
+        "macos-app",
+        "material-design",
+        "material-ui",
+        "music",
+        "music-player",
+        "windows-app",
+        "youtube-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MetrolistGroup/Metrolist/releases{/id}",
+      "updatedAt": "2026-12-18T08:09:18Z",
+      "createdAt": "2023-08-11T12:19:23Z",
+      "pushedAt": "2026-12-18T03:09:13Z",
+      "downloadCount": 10637600,
+      "openIssuesCount": 191,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v14.2.0",
+          "publishedAt": "2026-12-18T02:03:20Z"
+        },
+        "windows": {
+          "tag": "v14.2.0",
+          "publishedAt": "2026-12-18T02:03:20Z"
+        },
+        "macos": {
+          "tag": "v14.2.0",
+          "publishedAt": "2026-12-18T02:03:20Z"
+        },
+        "linux": {
+          "tag": "v14.2.0",
+          "publishedAt": "2026-12-18T02:03:20Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T02:03:20Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1455066549,
+      "name": "freebie-radar",
+      "fullName": "ZiChuanLan/freebie-radar",
+      "owner": {
+        "login": "ZiChuanLan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139305401?v=4"
+      },
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ZiChuanLan/freebie-radar",
+      "stargazersCount": 5780,
+      "forksCount": 697,
+      "language": "TypeScript",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ZiChuanLan/freebie-radar/releases{/id}",
+      "updatedAt": "2026-12-18T08:16:45Z",
+      "createdAt": "2026-11-12T09:08:11Z",
+      "pushedAt": "2026-12-18T08:16:25Z",
+      "downloadCount": 1263,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -306,65 +739,104 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "1.1.4",
-          "publishedAt": "2026-12-17T03:12:01Z"
+          "tag": "v1.12.0",
+          "publishedAt": "2026-12-18T02:00:41Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T03:12:01Z",
+      "latestReleaseDate": "2026-12-18T02:00:41Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
     {
-      "id": 1286263096,
-      "name": "remoteai",
-      "fullName": "piperhex/remoteai",
+      "id": 1411376071,
+      "name": "LibreWrist",
+      "fullName": "LibreStatic/LibreWrist",
       "owner": {
-        "login": "piperhex",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/66284917?v=4"
+        "login": "LibreStatic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/305348392?v=4"
       },
-      "description": "remoteai & codex-switch & codex-gui & opencode & opencodex & agent hub & t3code & paseo & lody",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/piperhex/remoteai",
-      "stargazersCount": 1462,
-      "forksCount": 61,
-      "language": "TypeScript",
+      "description": "Use Samsung Health Monitor (ECG, blood pressure, IHRN), Samsung Health and the Galaxy Watch Alarm app on a Galaxy Watch paired with a non-Samsung Android phone, plus a bridge for alarms, notifications and calls. Works on One UI 8 Watch. On-device patcher app: no PC, no root, no factory reset.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LibreStatic/LibreWrist",
+      "stargazersCount": 136,
+      "forksCount": 18,
+      "language": "Kotlin",
       "topics": [
-        "codex-gui",
-        "codex-switch",
-        "opencodex",
-        "remoteai",
-        "t3code"
+        "alarm",
+        "android",
+        "apk-patcher",
+        "blood-pressure",
+        "ecg",
+        "galaxy-watch",
+        "interoperability",
+        "irregular-heart-rhythm",
+        "non-samsung",
+        "notifications",
+        "one-ui-8",
+        "one-ui-watch",
+        "samsung",
+        "samsung-alarm",
+        "samsung-health",
+        "samsung-health-monitor",
+        "samsung-health-plus",
+        "smartwatch",
+        "wear-os",
+        "wireless-debugging"
       ],
-      "releasesUrl": "https://api.github.com/repos/piperhex/remoteai/releases{/id}",
-      "updatedAt": "2026-12-17T08:20:44Z",
-      "createdAt": "2026-07-01T15:46:22Z",
-      "pushedAt": "2026-12-17T08:15:06Z",
-      "downloadCount": 671591,
+      "releasesUrl": "https://api.github.com/repos/LibreStatic/LibreWrist/releases{/id}",
+      "updatedAt": "2026-12-18T08:04:11Z",
+      "createdAt": "2026-10-09T06:10:09Z",
+      "pushedAt": "2026-12-18T00:51:43Z",
+      "downloadCount": 54201,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "patcher-v0.14.1-r92",
+          "publishedAt": "2026-12-18T00:51:45Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T00:51:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1498552509,
+      "name": "joyride",
+      "fullName": "fundotinc/joyride",
+      "owner": {
+        "login": "fundotinc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/320802434?v=4"
+      },
+      "description": "Skydive foreground prototype for stock Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fundotinc/joyride",
+      "stargazersCount": 247,
+      "forksCount": 33,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/fundotinc/joyride/releases{/id}",
+      "updatedAt": "2026-12-18T07:59:05Z",
+      "createdAt": "2026-12-16T01:03:43Z",
+      "pushedAt": "2026-12-17T23:45:28Z",
+      "downloadCount": 5947,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v2.5.4",
-          "publishedAt": "2026-12-17T02:26:34Z"
-        },
-        "windows": {
-          "tag": "v2.5.4",
-          "publishedAt": "2026-12-17T02:26:34Z"
-        },
-        "macos": {
-          "tag": "v2.5.4",
-          "publishedAt": "2026-12-17T02:26:34Z"
-        },
-        "linux": {
-          "tag": "v2.5.4",
-          "publishedAt": "2026-12-17T02:26:34Z"
+          "tag": "v0.1.22",
+          "publishedAt": "2026-12-17T23:45:35Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T02:26:34Z",
+      "latestReleaseDate": "2026-12-17T23:45:35Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -379,8 +851,8 @@
       "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/cwuom/NeriPlayer",
-      "stargazersCount": 4984,
-      "forksCount": 198,
+      "stargazersCount": 5002,
+      "forksCount": 199,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -402,11 +874,11 @@
         "websocket"
       ],
       "releasesUrl": "https://api.github.com/repos/cwuom/NeriPlayer/releases{/id}",
-      "updatedAt": "2026-12-17T08:21:39Z",
+      "updatedAt": "2026-12-18T08:10:52Z",
       "createdAt": "2025-08-08T15:57:42Z",
-      "pushedAt": "2026-12-17T06:38:15Z",
-      "downloadCount": 111100,
-      "openIssuesCount": 163,
+      "pushedAt": "2026-12-18T07:51:46Z",
+      "downloadCount": 114268,
+      "openIssuesCount": 161,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -418,246 +890,7 @@
           "publishedAt": "2026-12-15T09:27:09Z"
         }
       },
-      "latestReleaseDate": "2026-12-17T01:28:33Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1434364021,
-      "name": "MarcoMovie",
-      "fullName": "Pilipala9919/MarcoMovie",
-      "owner": {
-        "login": "Pilipala9919",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/326339322?v=4"
-      },
-      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Pilipala9919/MarcoMovie",
-      "stargazersCount": 2171,
-      "forksCount": 216,
-      "language": "Java",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/Pilipala9919/MarcoMovie/releases{/id}",
-      "updatedAt": "2026-12-17T08:25:34Z",
-      "createdAt": "2026-10-26T12:40:21Z",
-      "pushedAt": "2026-12-17T02:16:31Z",
-      "downloadCount": 118955,
-      "openIssuesCount": 246,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "android-mobile-v0.7.29",
-          "publishedAt": "2026-12-17T01:20:41Z"
-        },
-        "windows": {
-          "tag": "windows-v0.7.7",
-          "publishedAt": "2026-12-15T08:52:30Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-17T01:20:41Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1301190105,
-      "name": "kiosk-satellite",
-      "fullName": "jxlarrea/kiosk-satellite",
-      "owner": {
-        "login": "jxlarrea",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/309902?v=4"
-      },
-      "description": "Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jxlarrea/kiosk-satellite",
-      "stargazersCount": 3447,
-      "forksCount": 113,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "apk",
-        "bluetooth-low-energy",
-        "bluetooth-proxy",
-        "camera",
-        "dlna",
-        "esphome",
-        "home-assistant",
-        "home-automation",
-        "homeassistant",
-        "iot",
-        "kiosk",
-        "mqtt",
-        "music-assistant",
-        "sendspin",
-        "voice",
-        "voice-assistant",
-        "voice-control",
-        "voice-satellite",
-        "webrtc"
-      ],
-      "releasesUrl": "https://api.github.com/repos/jxlarrea/kiosk-satellite/releases{/id}",
-      "updatedAt": "2026-12-17T08:21:19Z",
-      "createdAt": "2026-07-15T04:19:12Z",
-      "pushedAt": "2026-12-17T08:02:37Z",
-      "downloadCount": 444242,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "2026.12.24",
-          "publishedAt": "2026-12-16T22:51:03Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T22:51:03Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1438540053,
-      "name": "Mika",
-      "fullName": "wangzan101/Mika",
-      "owner": {
-        "login": "wangzan101",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/102038245?v=4"
-      },
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/wangzan101/Mika",
-      "stargazersCount": 11584,
-      "forksCount": 2595,
-      "language": "Kotlin",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "mobile-agent"
-      ],
-      "releasesUrl": "https://api.github.com/repos/wangzan101/Mika/releases{/id}",
-      "updatedAt": "2026-12-17T08:25:01Z",
-      "createdAt": "2026-10-29T14:34:07Z",
-      "pushedAt": "2026-12-17T06:09:39Z",
-      "downloadCount": 172212,
-      "openIssuesCount": 31,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.1.67",
-          "publishedAt": "2026-12-16T21:28:29Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T21:28:29Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1338190475,
-      "name": "mesh_expressive",
-      "fullName": "ametistik1337/mesh_expressive",
-      "owner": {
-        "login": "ametistik1337",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/187632356?v=4"
-      },
-      "description": "Быстрый, чистый и свободный от трекеров клиент Дневника МЭШ в стиле Material 3 Expressive с авто-сдачей заданий и боевым API",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ametistik1337/mesh_expressive",
-      "stargazersCount": 91,
-      "forksCount": 16,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/ametistik1337/mesh_expressive/releases{/id}",
-      "updatedAt": "2026-12-17T08:23:50Z",
-      "createdAt": "2026-08-18T08:57:30Z",
-      "pushedAt": "2026-12-17T05:10:00Z",
-      "downloadCount": 3599,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.0.1",
-          "publishedAt": "2026-12-16T18:02:53Z"
-        },
-        "linux": {
-          "tag": "v2.9.4",
-          "publishedAt": "2026-12-01T21:10:07Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T18:02:53Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1310791404,
-      "name": "codex-host",
-      "fullName": "BytePioneer-AI/codex-host",
-      "owner": {
-        "login": "BytePioneer-AI",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/61337845?v=4"
-      },
-      "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/BytePioneer-AI/codex-host",
-      "stargazersCount": 4209,
-      "forksCount": 435,
-      "language": "TypeScript",
-      "topics": [
-        "agent-orchestration",
-        "ai-coding",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "codex-desktop",
-        "codex-host",
-        "codexhost",
-        "coding-agent",
-        "group-chat",
-        "multi-agent",
-        "pi-agent"
-      ],
-      "releasesUrl": "https://api.github.com/repos/BytePioneer-AI/codex-host/releases{/id}",
-      "updatedAt": "2026-12-17T08:26:07Z",
-      "createdAt": "2026-07-24T08:06:43Z",
-      "pushedAt": "2026-12-17T08:11:55Z",
-      "downloadCount": 104779,
-      "openIssuesCount": 115,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.48.1",
-          "publishedAt": "2026-12-16T17:37:00Z"
-        },
-        "windows": {
-          "tag": "v0.48.1",
-          "publishedAt": "2026-12-16T17:37:00Z"
-        },
-        "macos": {
-          "tag": "v0.48.1",
-          "publishedAt": "2026-12-16T17:37:00Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T17:37:00Z",
+      "latestReleaseDate": "2026-12-17T23:35:50Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -672,8 +905,8 @@
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OpenTodoApp/OpenTodo",
-      "stargazersCount": 1607,
-      "forksCount": 160,
+      "stargazersCount": 1627,
+      "forksCount": 164,
       "language": "TypeScript",
       "topics": [
         "caldav",
@@ -697,11 +930,11 @@
         "todoist-alternative"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTodoApp/OpenTodo/releases{/id}",
-      "updatedAt": "2026-12-17T08:24:30Z",
+      "updatedAt": "2026-12-18T08:01:56Z",
       "createdAt": "2026-10-10T01:19:28Z",
-      "pushedAt": "2026-12-17T08:18:07Z",
-      "downloadCount": 20004,
-      "openIssuesCount": 198,
+      "pushedAt": "2026-12-18T08:14:55Z",
+      "downloadCount": 20743,
+      "openIssuesCount": 171,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -709,157 +942,91 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.22.2",
-          "publishedAt": "2026-12-16T15:27:03Z"
+          "tag": "v1.23.1",
+          "publishedAt": "2026-12-17T20:21:16Z"
         },
         "windows": {
-          "tag": "v1.22.2",
-          "publishedAt": "2026-12-16T15:27:03Z"
+          "tag": "v1.23.1",
+          "publishedAt": "2026-12-17T20:21:16Z"
         },
         "linux": {
-          "tag": "v1.22.2",
-          "publishedAt": "2026-12-16T15:27:03Z"
+          "tag": "v1.23.1",
+          "publishedAt": "2026-12-17T20:21:16Z"
         }
       },
-      "latestReleaseDate": "2026-12-16T15:27:03Z",
+      "latestReleaseDate": "2026-12-17T20:21:16Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
     {
-      "id": 1330968562,
-      "name": "BitChord",
-      "fullName": "kushagrasinghx/BitChord",
+      "id": 1441897000,
+      "name": "quiet-md",
+      "fullName": "s1dashu/quiet-md",
       "owner": {
-        "login": "kushagrasinghx",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/105504280?v=4"
+        "login": "s1dashu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129982137?v=4"
       },
-      "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/kushagrasinghx/BitChord",
-      "stargazersCount": 8788,
-      "forksCount": 1143,
-      "language": "Kotlin",
+      "htmlUrl": "https://github.com/s1dashu/quiet-md",
+      "stargazersCount": 4264,
+      "forksCount": 357,
+      "language": "Rust",
       "topics": [],
-      "releasesUrl": "https://api.github.com/repos/kushagrasinghx/BitChord/releases{/id}",
-      "updatedAt": "2026-12-17T08:32:14Z",
-      "createdAt": "2026-08-11T13:39:46Z",
-      "pushedAt": "2026-12-17T06:50:10Z",
-      "downloadCount": 2285733,
-      "openIssuesCount": 641,
+      "releasesUrl": "https://api.github.com/repos/s1dashu/quiet-md/releases{/id}",
+      "updatedAt": "2026-12-18T07:53:59Z",
+      "createdAt": "2026-11-01T14:22:53Z",
+      "pushedAt": "2026-12-18T08:12:54Z",
+      "downloadCount": 17290,
+      "openIssuesCount": 107,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
       "hasInstallersLinux": true,
       "platformReleases": {
-        "android": {
-          "tag": "v1.11",
-          "publishedAt": "2026-12-16T12:01:17Z"
-        },
         "windows": {
-          "tag": "v1.8",
-          "publishedAt": "2026-10-05T14:28:35Z"
+          "tag": "v0.2.13",
+          "publishedAt": "2026-12-17T18:30:01Z"
         },
         "macos": {
-          "tag": "v1.8",
-          "publishedAt": "2026-10-05T14:28:35Z"
+          "tag": "v0.2.13",
+          "publishedAt": "2026-12-17T18:30:01Z"
         },
         "linux": {
-          "tag": "v1.8",
-          "publishedAt": "2026-10-05T14:28:35Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T12:01:17Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1437243372,
-      "name": "GenTV",
-      "fullName": "Elaine-Lynn/GenTV",
-      "owner": {
-        "login": "Elaine-Lynn",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/348848140?v=4"
-      },
-      "description": "给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Elaine-Lynn/GenTV",
-      "stargazersCount": 994,
-      "forksCount": 75,
-      "language": "Java",
-      "topics": [
-        "ad-free",
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "bloatware-removal",
-        "debloat",
-        "google-tv",
-        "launcher",
-        "no-root",
-        "phone-remote",
-        "privacy",
-        "private-dns",
-        "remote-control",
-        "smart-tv",
-        "sony-bravia",
-        "tcl",
-        "tv-box",
-        "tv-launcher",
-        "xiaomi"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Elaine-Lynn/GenTV/releases{/id}",
-      "updatedAt": "2026-12-17T08:28:19Z",
-      "createdAt": "2026-10-28T15:04:39Z",
-      "pushedAt": "2026-12-17T07:53:18Z",
-      "downloadCount": 14024,
-      "openIssuesCount": 12,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
+          "tag": "v0.2.13",
+          "publishedAt": "2026-12-17T18:30:01Z"
+        },
         "android": {
-          "tag": "v3.7.33",
-          "publishedAt": "2026-12-16T11:34:31Z"
+          "tag": "v0.2.11",
+          "publishedAt": "2026-12-12T20:43:09Z"
         }
       },
-      "latestReleaseDate": "2026-12-16T11:34:31Z",
+      "latestReleaseDate": "2026-12-17T18:30:01Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
     {
-      "id": 946608095,
-      "name": "ChaoxingSignFaker",
-      "fullName": "aquamarine5/ChaoxingSignFaker",
+      "id": 958136139,
+      "name": "gallery",
+      "fullName": "google-ai-edge/gallery",
       "owner": {
-        "login": "aquamarine5",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50990424?v=4"
+        "login": "google-ai-edge",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/150697620?v=4"
       },
-      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/aquamarine5/ChaoxingSignFaker",
-      "stargazersCount": 1939,
-      "forksCount": 133,
+      "htmlUrl": "https://github.com/google-ai-edge/gallery",
+      "stargazersCount": 25780,
+      "forksCount": 2925,
       "language": "Kotlin",
-      "topics": [
-        "android",
-        "chaoxing",
-        "chaoxingmooc",
-        "compose",
-        "faker",
-        "kotlin",
-        "signer",
-        "xuexitong"
-      ],
-      "releasesUrl": "https://api.github.com/repos/aquamarine5/ChaoxingSignFaker/releases{/id}",
-      "updatedAt": "2026-12-17T08:32:39Z",
-      "createdAt": "2025-03-11T12:03:37Z",
-      "pushedAt": "2026-12-17T05:38:39Z",
-      "downloadCount": 10479,
-      "openIssuesCount": 34,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/google-ai-edge/gallery/releases{/id}",
+      "updatedAt": "2026-12-18T08:08:54Z",
+      "createdAt": "2025-03-31T17:47:28Z",
+      "pushedAt": "2026-12-18T01:42:27Z",
+      "downloadCount": 804594,
+      "openIssuesCount": 499,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -867,116 +1034,13 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "1.20.2-stable",
-          "publishedAt": "2026-12-16T09:31:06Z"
+          "tag": "1.0.25",
+          "publishedAt": "2026-12-17T18:11:29Z"
         }
       },
-      "latestReleaseDate": "2026-12-16T09:31:06Z",
+      "latestReleaseDate": "2026-12-17T18:11:29Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 1436894722,
-      "name": "Luna-Translator",
-      "fullName": "VUILabsAI/Luna-Translator",
-      "owner": {
-        "login": "VUILabsAI",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/274213344?v=4"
-      },
-      "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/VUILabsAI/Luna-Translator",
-      "stargazersCount": 8755,
-      "forksCount": 127,
-      "language": "TypeScript",
-      "topics": [
-        "ai-translator",
-        "audio-translation",
-        "bilingual-subtitles",
-        "live-captions",
-        "live-translate",
-        "live-translation",
-        "meeting-translator",
-        "openai-realtime",
-        "real-time-translation",
-        "realtime-translator",
-        "simultaneous-interpretation",
-        "simultaneous-interpreting",
-        "simultaneous-translation",
-        "speech-to-speech",
-        "speech-to-speech-translation",
-        "speech-translation",
-        "translation-api",
-        "voice-cloning",
-        "voice-translation",
-        "voice-translator"
-      ],
-      "releasesUrl": "https://api.github.com/repos/VUILabsAI/Luna-Translator/releases{/id}",
-      "updatedAt": "2026-12-17T08:31:27Z",
-      "createdAt": "2026-10-28T09:55:27Z",
-      "pushedAt": "2026-12-17T08:04:08Z",
-      "downloadCount": 1162,
-      "openIssuesCount": 35,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.3.4",
-          "publishedAt": "2026-12-16T05:53:05Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T05:53:05Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
-    },
-    {
-      "id": 1192845474,
-      "name": "Eta",
-      "fullName": "Mangi-11/Eta",
-      "owner": {
-        "login": "Mangi-11",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/247280748?v=4"
-      },
-      "description": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Mangi-11/Eta",
-      "stargazersCount": 3708,
-      "forksCount": 450,
-      "language": "Kotlin",
-      "topics": [
-        "agent",
-        "android-ai-assistant",
-        "circle-to-search",
-        "coloros",
-        "gemini",
-        "hyperos",
-        "lsposed-module",
-        "oneplus",
-        "xiaomi"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Mangi-11/Eta/releases{/id}",
-      "updatedAt": "2026-12-17T08:25:18Z",
-      "createdAt": "2026-03-26T16:07:24Z",
-      "pushedAt": "2026-12-17T08:10:33Z",
-      "downloadCount": 45416,
-      "openIssuesCount": 105,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v4.0.2",
-          "publishedAt": "2026-12-16T05:50:42Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-16T05:50:42Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 1075381375,
@@ -989,8 +1053,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/getpaseo/paseo",
-      "stargazersCount": 28279,
-      "forksCount": 3521,
+      "stargazersCount": 28367,
+      "forksCount": 3534,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -1010,11 +1074,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/getpaseo/paseo/releases{/id}",
-      "updatedAt": "2026-12-17T08:29:11Z",
+      "updatedAt": "2026-12-18T08:13:38Z",
       "createdAt": "2025-10-13T12:27:02Z",
-      "pushedAt": "2026-12-17T08:24:25Z",
-      "downloadCount": 27069313,
-      "openIssuesCount": 2211,
+      "pushedAt": "2026-12-18T08:16:37Z",
+      "downloadCount": 27215278,
+      "openIssuesCount": 2160,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1022,53 +1086,117 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.21.5",
-          "publishedAt": "2026-12-15T18:21:33Z"
+          "tag": "v0.21.6",
+          "publishedAt": "2026-12-17T17:24:34Z"
         },
         "windows": {
-          "tag": "v0.21.5",
-          "publishedAt": "2026-12-15T18:21:33Z"
+          "tag": "v0.21.6",
+          "publishedAt": "2026-12-17T17:24:34Z"
         },
         "macos": {
-          "tag": "v0.21.5",
-          "publishedAt": "2026-12-15T18:21:33Z"
+          "tag": "v0.21.6",
+          "publishedAt": "2026-12-17T17:24:34Z"
         },
         "linux": {
-          "tag": "v0.21.5",
-          "publishedAt": "2026-12-15T18:21:33Z"
+          "tag": "v0.21.6",
+          "publishedAt": "2026-12-17T17:24:34Z"
         }
       },
-      "latestReleaseDate": "2026-12-15T18:21:33Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-17T17:24:34Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
-      "id": 1443914008,
-      "name": "bdFun",
-      "fullName": "QxTeak/bdFun",
+      "id": 1446476334,
+      "name": "LinDo",
+      "fullName": "lucaslus/LinDo",
       "owner": {
-        "login": "QxTeak",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/351827445?v=4"
+        "login": "lucaslus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/282139159?v=4"
       },
-      "description": "致力于轻快、流畅、简洁、美观的使用体验的第三方哔哩哔哩 Android 客户端。",
+      "description": "LinDo — High-performance Kotlin Multiplatform & Compose Multiplatform client for LINUX DO (Android / macOS / Windows)",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/QxTeak/bdFun",
-      "stargazersCount": 363,
-      "forksCount": 16,
+      "htmlUrl": "https://github.com/lucaslus/LinDo",
+      "stargazersCount": 387,
+      "forksCount": 21,
       "language": "Kotlin",
       "topics": [
         "android",
-        "bilibili",
-        "jetpack-compose",
-        "kotlin",
-        "third-party-client"
+        "compose-multiplatform",
+        "discourse",
+        "kotlin-multiplatform",
+        "linuxdo",
+        "macos",
+        "windows"
       ],
-      "releasesUrl": "https://api.github.com/repos/QxTeak/bdFun/releases{/id}",
-      "updatedAt": "2026-12-17T08:27:33Z",
-      "createdAt": "2026-11-03T06:45:00Z",
-      "pushedAt": "2026-12-17T07:45:50Z",
-      "downloadCount": 17313,
-      "openIssuesCount": 23,
+      "releasesUrl": "https://api.github.com/repos/lucaslus/LinDo/releases{/id}",
+      "updatedAt": "2026-12-18T08:12:28Z",
+      "createdAt": "2026-11-05T03:17:20Z",
+      "pushedAt": "2026-12-18T06:02:08Z",
+      "downloadCount": 52692,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.67",
+          "publishedAt": "2026-12-17T15:55:04Z"
+        },
+        "windows": {
+          "tag": "v1.1.67",
+          "publishedAt": "2026-12-17T15:55:04Z"
+        },
+        "macos": {
+          "tag": "v1.1.67",
+          "publishedAt": "2026-12-17T15:55:04Z"
+        },
+        "linux": {
+          "tag": "v1.1.67",
+          "publishedAt": "2026-12-17T15:55:04Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T15:55:04Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 598940882,
+      "name": "nextplayer",
+      "fullName": "anilbeesetti/nextplayer",
+      "owner": {
+        "login": "anilbeesetti",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66936649?v=4"
+      },
+      "description": "An Android native video player",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/anilbeesetti/nextplayer",
+      "stargazersCount": 4933,
+      "forksCount": 441,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "exoplayer",
+        "ffmpeg",
+        "ffmpeg-android",
+        "jetpack-compose",
+        "jni-android",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-coroutines",
+        "media3",
+        "player",
+        "room-database",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/anilbeesetti/nextplayer/releases{/id}",
+      "updatedAt": "2026-12-18T08:06:21Z",
+      "createdAt": "2023-02-08T05:34:22Z",
+      "pushedAt": "2026-12-18T05:29:09Z",
+      "downloadCount": 245447,
+      "openIssuesCount": 536,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1076,13 +1204,61 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v1.2.6",
-          "publishedAt": "2026-12-15T14:30:03Z"
+          "tag": "v0.22.0",
+          "publishedAt": "2026-12-17T14:59:21Z"
         }
       },
-      "latestReleaseDate": "2026-12-15T14:30:03Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-17T14:59:21Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1330968562,
+      "name": "BitChord",
+      "fullName": "kushagrasinghx/BitChord",
+      "owner": {
+        "login": "kushagrasinghx",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/105504280?v=4"
+      },
+      "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kushagrasinghx/BitChord",
+      "stargazersCount": 8829,
+      "forksCount": 1155,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/kushagrasinghx/BitChord/releases{/id}",
+      "updatedAt": "2026-12-18T07:57:13Z",
+      "createdAt": "2026-08-11T13:39:46Z",
+      "pushedAt": "2026-12-18T03:07:28Z",
+      "downloadCount": 2354575,
+      "openIssuesCount": 666,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11.1",
+          "publishedAt": "2026-12-17T11:02:50Z"
+        },
+        "windows": {
+          "tag": "v1.8",
+          "publishedAt": "2026-10-05T14:28:35Z"
+        },
+        "macos": {
+          "tag": "v1.8",
+          "publishedAt": "2026-10-05T14:28:35Z"
+        },
+        "linux": {
+          "tag": "v1.8",
+          "publishedAt": "2026-10-05T14:28:35Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T11:02:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 1489890511,
@@ -1095,20 +1271,20 @@
       "description": "Open an app. You're in iOS.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tiann/iDroid",
-      "stargazersCount": 14961,
-      "forksCount": 1681,
+      "stargazersCount": 15813,
+      "forksCount": 1793,
       "language": "C++",
       "topics": [
         "android",
         "ios",
-        "virtual-machine"
+        "ios-on-android"
       ],
       "releasesUrl": "https://api.github.com/repos/tiann/iDroid/releases{/id}",
-      "updatedAt": "2026-12-17T08:32:13Z",
+      "updatedAt": "2026-12-18T08:15:29Z",
       "createdAt": "2026-12-09T12:52:57Z",
-      "pushedAt": "2026-12-17T08:32:36Z",
-      "downloadCount": 748824,
-      "openIssuesCount": 343,
+      "pushedAt": "2026-12-18T08:17:46Z",
+      "downloadCount": 851456,
+      "openIssuesCount": 421,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1116,50 +1292,98 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v0.9",
-          "publishedAt": "2026-12-15T12:48:22Z"
+          "tag": "v0.10",
+          "publishedAt": "2026-12-17T10:34:25Z"
         }
       },
-      "latestReleaseDate": "2026-12-15T12:48:22Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-17T10:34:25Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
-      "id": 720999514,
-      "name": "crossdesk",
-      "fullName": "kunkundi/crossdesk",
+      "id": 1270126592,
+      "name": "Mochy-Music",
+      "fullName": "realidkroo/Mochy-Music",
       "owner": {
-        "login": "kunkundi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/29698109?v=4"
+        "login": "realidkroo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123474119?v=4"
       },
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/kunkundi/crossdesk",
-      "stargazersCount": 14201,
-      "forksCount": 1543,
-      "language": "C++",
+      "description": "A modern, cool, sleek music player. made with <3",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/realidkroo/Mochy-Music",
+      "stargazersCount": 8695,
+      "forksCount": 305,
+      "language": "Kotlin",
       "topics": [
-        "cli",
-        "cplusplus",
-        "dsh-plugin",
-        "libdatachannel",
-        "mcp",
-        "remote-control",
-        "remote-desktop",
-        "rtc",
-        "rtp",
-        "slint",
-        "video-streaming",
-        "web-client",
-        "webrtc",
-        "xmake"
+        "music",
+        "music-player",
+        "player",
+        "player-video",
+        "players"
       ],
-      "releasesUrl": "https://api.github.com/repos/kunkundi/crossdesk/releases{/id}",
-      "updatedAt": "2026-12-17T08:27:09Z",
-      "createdAt": "2023-11-20T06:31:52Z",
-      "pushedAt": "2026-12-17T08:16:54Z",
-      "downloadCount": 200385,
-      "openIssuesCount": 255,
+      "releasesUrl": "https://api.github.com/repos/realidkroo/Mochy-Music/releases{/id}",
+      "updatedAt": "2026-12-18T08:01:38Z",
+      "createdAt": "2026-06-15T12:13:15Z",
+      "pushedAt": "2026-12-18T07:15:38Z",
+      "downloadCount": 654400,
+      "openIssuesCount": 236,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "mochy-10.3.2",
+          "publishedAt": "2026-12-17T09:57:06Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T09:57:06Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1117388084,
+      "name": "happier",
+      "fullName": "happier-dev/happier",
+      "owner": {
+        "login": "happier-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/258441704?v=4"
+      },
+      "description": "Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/happier-dev/happier",
+      "stargazersCount": 2821,
+      "forksCount": 308,
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "agent-orchestration",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "developer-tools",
+        "development",
+        "devtools",
+        "gemini",
+        "ide",
+        "mobile-ade",
+        "mobile-app",
+        "opencode",
+        "orchestration",
+        "pi",
+        "vibecoding",
+        "worktrees"
+      ],
+      "releasesUrl": "https://api.github.com/repos/happier-dev/happier/releases{/id}",
+      "updatedAt": "2026-12-18T08:04:15Z",
+      "createdAt": "2025-12-16T08:44:25Z",
+      "pushedAt": "2026-12-18T08:17:29Z",
+      "downloadCount": 95749,
+      "openIssuesCount": 137,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1167,51 +1391,54 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.7.12-20261215",
-          "publishedAt": "2026-12-15T11:00:19Z"
+          "tag": "ui-mobile-v0.2.29",
+          "publishedAt": "2026-12-17T10:29:31Z"
         },
         "windows": {
-          "tag": "v1.7.12-20261215",
-          "publishedAt": "2026-12-15T11:00:19Z"
+          "tag": "ui-desktop-v0.2.29",
+          "publishedAt": "2026-12-17T10:10:02Z"
         },
         "macos": {
-          "tag": "v1.7.12-20261215",
-          "publishedAt": "2026-12-15T11:00:19Z"
+          "tag": "ui-desktop-v0.2.29",
+          "publishedAt": "2026-12-17T10:10:02Z"
         },
         "linux": {
-          "tag": "v1.7.12-20261215",
-          "publishedAt": "2026-12-15T11:00:19Z"
+          "tag": "ui-desktop-v0.2.29",
+          "publishedAt": "2026-12-17T10:10:02Z"
         }
       },
-      "latestReleaseDate": "2026-12-15T11:00:19Z",
+      "latestReleaseDate": "2026-12-17T05:15:07Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday"
     },
     {
-      "id": 725874642,
-      "name": "MicroG-RE",
-      "fullName": "MorpheApp/MicroG-RE",
+      "id": 1402853886,
+      "name": "youmo-ime",
+      "fullName": "Sraw/youmo-ime",
       "owner": {
-        "login": "MorpheApp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/246280111?v=4"
+        "login": "Sraw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15711730?v=4"
       },
-      "description": "GmsCore fork for Morphe patched apps",
+      "description": "幽默输入法 · Youmo IME: an offline Chinese input method for Android with its own pinyin engine and neural sentence reranking",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/MorpheApp/MicroG-RE",
-      "stargazersCount": 7208,
-      "forksCount": 229,
-      "language": "Java",
+      "htmlUrl": "https://github.com/Sraw/youmo-ime",
+      "stargazersCount": 110,
+      "forksCount": 11,
+      "language": "Kotlin",
       "topics": [
         "android",
-        "microg",
-        "morphe"
+        "chinese",
+        "fcitx5",
+        "ime",
+        "input-method",
+        "pinyin"
       ],
-      "releasesUrl": "https://api.github.com/repos/MorpheApp/MicroG-RE/releases{/id}",
-      "updatedAt": "2026-12-17T08:20:48Z",
-      "createdAt": "2023-12-01T03:41:02Z",
-      "pushedAt": "2026-12-17T03:39:54Z",
-      "downloadCount": 11109503,
-      "openIssuesCount": 33,
+      "releasesUrl": "https://api.github.com/repos/Sraw/youmo-ime/releases{/id}",
+      "updatedAt": "2026-12-18T08:11:17Z",
+      "createdAt": "2026-10-03T07:58:50Z",
+      "pushedAt": "2026-12-18T05:50:59Z",
+      "downloadCount": 8908,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1219,13 +1446,244 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "7.6.2",
-          "publishedAt": "2026-12-14T19:38:49Z"
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-16T16:04:51Z"
         }
       },
-      "latestReleaseDate": "2026-12-14T19:38:49Z",
+      "latestReleaseDate": "2026-12-16T16:04:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 946608095,
+      "name": "ChaoxingSignFaker",
+      "fullName": "aquamarine5/ChaoxingSignFaker",
+      "owner": {
+        "login": "aquamarine5",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50990424?v=4"
+      },
+      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aquamarine5/ChaoxingSignFaker",
+      "stargazersCount": 1967,
+      "forksCount": 134,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chaoxing",
+        "chaoxingmooc",
+        "compose",
+        "faker",
+        "kotlin",
+        "signer",
+        "xuexitong"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aquamarine5/ChaoxingSignFaker/releases{/id}",
+      "updatedAt": "2026-12-18T08:11:14Z",
+      "createdAt": "2025-03-11T12:03:37Z",
+      "pushedAt": "2026-12-18T05:02:40Z",
+      "downloadCount": 10629,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "1.20.2-stable",
+          "publishedAt": "2026-12-16T09:31:06Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-16T09:31:06Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 1105931398,
+      "name": "Orion-Store",
+      "fullName": "RookieEnough/Orion-Store",
+      "owner": {
+        "login": "RookieEnough",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/128968367?v=4"
+      },
+      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/RookieEnough/Orion-Store",
+      "stargazersCount": 4880,
+      "forksCount": 180,
+      "language": "Kotlin",
+      "topics": [
+        "foss",
+        "magisk",
+        "magisk-modules",
+        "material-design",
+        "material-ui",
+        "material3",
+        "obtanium",
+        "open-source",
+        "orion-store",
+        "shizuku",
+        "shizuku-android",
+        "store"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RookieEnough/Orion-Store/releases{/id}",
+      "updatedAt": "2026-12-18T08:10:13Z",
+      "createdAt": "2025-11-28T11:15:56Z",
+      "pushedAt": "2026-12-18T00:52:47Z",
+      "downloadCount": 2254205,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "3.5.8",
+          "publishedAt": "2026-12-16T00:03:58Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-16T00:03:58Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1455347876,
+      "name": "peanuts-native",
+      "fullName": "igawa6/peanuts-native",
+      "owner": {
+        "login": "igawa6",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/99118851?v=4"
+      },
+      "description": null,
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/igawa6/peanuts-native",
+      "stargazersCount": 3627,
+      "forksCount": 438,
+      "language": "C",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/igawa6/peanuts-native/releases{/id}",
+      "updatedAt": "2026-12-18T08:15:09Z",
+      "createdAt": "2026-11-12T13:35:31Z",
+      "pushedAt": "2026-12-18T07:53:41Z",
+      "downloadCount": 33423136,
+      "openIssuesCount": 1202,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.2.1-1",
+          "publishedAt": "2026-12-15T22:30:24Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-15T22:30:24Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1440971520,
+      "name": "Claude-Cage",
+      "fullName": "Lee-xeo/Claude-Cage",
+      "owner": {
+        "login": "Lee-xeo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/120454108?v=4"
+      },
+      "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Lee-xeo/Claude-Cage",
+      "stargazersCount": 11966,
+      "forksCount": 1382,
+      "language": "Go",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Lee-xeo/Claude-Cage/releases{/id}",
+      "updatedAt": "2026-12-18T08:15:33Z",
+      "createdAt": "2026-10-31T15:07:08Z",
+      "pushedAt": "2026-12-18T08:13:26Z",
+      "downloadCount": 187107,
+      "openIssuesCount": 229,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.6",
+          "publishedAt": "2026-12-15T03:58:01Z"
+        },
+        "windows": {
+          "tag": "v0.2.6",
+          "publishedAt": "2026-12-15T03:58:01Z"
+        },
+        "macos": {
+          "tag": "v0.2.6",
+          "publishedAt": "2026-12-15T03:58:01Z"
+        },
+        "linux": {
+          "tag": "v0.2.6",
+          "publishedAt": "2026-12-15T03:58:01Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-15T03:58:01Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
+    },
+    {
+      "id": 1431122530,
+      "name": "kite-maps",
+      "fullName": "MatteoFX1/kite-maps",
+      "owner": {
+        "login": "MatteoFX1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58531976?v=4"
+      },
+      "description": "Kite Maps: a free, open-source sat nav for iPhone and Android. Live traffic, speed cameras and offline maps, with no account and no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MatteoFX1/kite-maps",
+      "stargazersCount": 54,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "altstore",
+        "android",
+        "android-auto",
+        "compose-multiplatform",
+        "degoogled",
+        "fdroid",
+        "ios",
+        "kotlin-multiplatform",
+        "maplibre",
+        "maps",
+        "navigation",
+        "offline-maps",
+        "openstreetmap",
+        "privacy",
+        "sat-nav",
+        "speed-cameras"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MatteoFX1/kite-maps/releases{/id}",
+      "updatedAt": "2026-12-18T08:16:17Z",
+      "createdAt": "2026-10-23T14:02:30Z",
+      "pushedAt": "2026-12-18T08:11:20Z",
+      "downloadCount": 1466,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.14",
+          "publishedAt": "2026-12-15T03:27:15Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-15T03:27:15Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1269979515,
@@ -1238,8 +1696,8 @@
       "description": "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/PimpinPumpkin/Vela",
-      "stargazersCount": 3040,
-      "forksCount": 172,
+      "stargazersCount": 3065,
+      "forksCount": 181,
       "language": "Kotlin",
       "topics": [
         "alpr",
@@ -1264,11 +1722,11 @@
         "privacy"
       ],
       "releasesUrl": "https://api.github.com/repos/PimpinPumpkin/Vela/releases{/id}",
-      "updatedAt": "2026-12-17T08:30:33Z",
+      "updatedAt": "2026-12-18T08:10:58Z",
       "createdAt": "2026-06-15T09:15:35Z",
-      "pushedAt": "2026-12-17T06:40:46Z",
-      "downloadCount": 3847986,
-      "openIssuesCount": 169,
+      "pushedAt": "2026-12-18T07:00:04Z",
+      "downloadCount": 3951741,
+      "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1281,8 +1739,8 @@
         }
       },
       "latestReleaseDate": "2026-12-14T10:46:14Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1404840859,
@@ -1295,8 +1753,8 @@
       "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thtbee/nectarlink",
-      "stargazersCount": 10047,
-      "forksCount": 792,
+      "stargazersCount": 10145,
+      "forksCount": 799,
       "language": "Rust",
       "topics": [
         "android",
@@ -1312,11 +1770,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/thtbee/nectarlink/releases{/id}",
-      "updatedAt": "2026-12-17T08:28:46Z",
+      "updatedAt": "2026-12-18T08:09:36Z",
       "createdAt": "2026-10-04T21:12:31Z",
-      "pushedAt": "2026-12-17T08:28:36Z",
-      "downloadCount": 304886,
-      "openIssuesCount": 111,
+      "pushedAt": "2026-12-18T08:07:03Z",
+      "downloadCount": 310502,
+      "openIssuesCount": 122,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1341,164 +1799,8 @@
         }
       },
       "latestReleaseDate": "2026-12-14T07:40:56Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
-    },
-    {
-      "id": 632255125,
-      "name": "moonlight-vplus",
-      "fullName": "qiin2333/moonlight-vplus",
-      "owner": {
-        "login": "qiin2333",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2795904?v=4"
-      },
-      "description": "Turn your Android device into a powerful game streaming terminal! Gawr! ✨",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/qiin2333/moonlight-vplus",
-      "stargazersCount": 5201,
-      "forksCount": 158,
-      "language": "Kotlin",
-      "topics": [
-        "cloudgaming",
-        "gamestream",
-        "moonlight",
-        "sunshine"
-      ],
-      "releasesUrl": "https://api.github.com/repos/qiin2333/moonlight-vplus/releases{/id}",
-      "updatedAt": "2026-12-17T08:18:33Z",
-      "createdAt": "2023-04-25T03:14:39Z",
-      "pushedAt": "2026-12-17T04:14:44Z",
-      "downloadCount": 445444,
-      "openIssuesCount": 127,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v12.18.11",
-          "publishedAt": "2026-12-14T06:41:32Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-14T06:41:32Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
-    },
-    {
-      "id": 1387088139,
-      "name": "antumi",
-      "fullName": "flyhero/antumi",
-      "owner": {
-        "login": "flyhero",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/18030804?v=4"
-      },
-      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/flyhero/antumi",
-      "stargazersCount": 1307,
-      "forksCount": 193,
-      "language": "TypeScript",
-      "topics": [
-        "acp",
-        "agent-orchestration",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-assistant",
-        "cursor",
-        "desktop-app",
-        "developer-tools",
-        "electron",
-        "git-worktree",
-        "mcp",
-        "multi-agent"
-      ],
-      "releasesUrl": "https://api.github.com/repos/flyhero/antumi/releases{/id}",
-      "updatedAt": "2026-12-17T08:27:01Z",
-      "createdAt": "2026-09-25T08:18:28Z",
-      "pushedAt": "2026-12-17T07:54:55Z",
-      "downloadCount": 28865,
-      "openIssuesCount": 43,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v0.23.2",
-          "publishedAt": "2026-12-13T14:07:41Z"
-        },
-        "macos": {
-          "tag": "v0.23.2",
-          "publishedAt": "2026-12-13T14:07:41Z"
-        },
-        "linux": {
-          "tag": "v0.23.2",
-          "publishedAt": "2026-12-13T14:07:41Z"
-        },
-        "android": {
-          "tag": "mobile-v0.2.3",
-          "publishedAt": "2026-12-13T14:35:38Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-13T14:07:41Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
-    },
-    {
-      "id": 1337347330,
-      "name": "dsh-mobile",
-      "fullName": "Clarklevis1995/dsh-mobile",
-      "owner": {
-        "login": "Clarklevis1995",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/68770750?v=4"
-      },
-      "description": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Clarklevis1995/dsh-mobile",
-      "stargazersCount": 895,
-      "forksCount": 101,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-application",
-        "android-development",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "ios",
-        "ios-app",
-        "ios-swift",
-        "kmp",
-        "kotlin-multiplatform",
-        "kotlin-multiplatform-mobile",
-        "ui-design"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Clarklevis1995/dsh-mobile/releases{/id}",
-      "updatedAt": "2026-12-17T08:28:58Z",
-      "createdAt": "2026-08-17T15:52:40Z",
-      "pushedAt": "2026-12-17T01:40:39Z",
-      "downloadCount": 12609,
-      "openIssuesCount": 15,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.9.0",
-          "publishedAt": "2026-12-13T12:51:16Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-13T12:51:16Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 25021196,
@@ -1511,8 +1813,8 @@
       "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/MewX/light-novel-library_Wenku8_Android",
-      "stargazersCount": 4067,
-      "forksCount": 541,
+      "stargazersCount": 4082,
+      "forksCount": 542,
       "language": "Kotlin",
       "topics": [
         "2014-now",
@@ -1532,10 +1834,10 @@
         "wenku8"
       ],
       "releasesUrl": "https://api.github.com/repos/MewX/light-novel-library_Wenku8_Android/releases{/id}",
-      "updatedAt": "2026-12-17T08:27:12Z",
+      "updatedAt": "2026-12-18T07:56:18Z",
       "createdAt": "2014-10-10T05:07:14Z",
-      "pushedAt": "2026-12-17T05:28:13Z",
-      "downloadCount": 337858,
+      "pushedAt": "2026-12-18T05:48:30Z",
+      "downloadCount": 338145,
       "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1549,47 +1851,8 @@
         }
       },
       "latestReleaseDate": "2026-12-13T11:59:50Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
-    },
-    {
-      "id": 1334325657,
-      "name": "ds-harness-remote",
-      "fullName": "liguobao/ds-harness-remote",
-      "owner": {
-        "login": "liguobao",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/10910802?v=4"
-      },
-      "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/liguobao/ds-harness-remote",
-      "stargazersCount": 4780,
-      "forksCount": 350,
-      "language": "TypeScript",
-      "topics": [
-        "deepseek",
-        "dsh-plugin"
-      ],
-      "releasesUrl": "https://api.github.com/repos/liguobao/ds-harness-remote/releases{/id}",
-      "updatedAt": "2026-12-17T08:17:27Z",
-      "createdAt": "2026-08-14T15:33:53Z",
-      "pushedAt": "2026-12-17T08:12:11Z",
-      "downloadCount": 49094,
-      "openIssuesCount": 65,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": false,
-      "hasInstallersMacos": false,
-      "hasInstallersLinux": false,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.6.11",
-          "publishedAt": "2026-12-13T10:25:24Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-13T10:25:24Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 1385776214,
@@ -1602,16 +1865,16 @@
       "description": "DroidDeck brings the SteamOS experience to Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Droid-Deck/DroidDeck",
-      "stargazersCount": 25038,
-      "forksCount": 1289,
+      "stargazersCount": 25133,
+      "forksCount": 1291,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Droid-Deck/DroidDeck/releases{/id}",
-      "updatedAt": "2026-12-17T08:27:07Z",
+      "updatedAt": "2026-12-18T08:17:08Z",
       "createdAt": "2026-09-24T15:14:13Z",
-      "pushedAt": "2026-12-17T08:21:53Z",
-      "downloadCount": 2646907,
-      "openIssuesCount": 982,
+      "pushedAt": "2026-12-18T07:46:18Z",
+      "downloadCount": 2672511,
+      "openIssuesCount": 989,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1624,30 +1887,36 @@
         }
       },
       "latestReleaseDate": "2026-12-11T21:10:13Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
-      "id": 37151000,
-      "name": "stardroid",
-      "fullName": "sky-map-team/stardroid",
+      "id": 57452143,
+      "name": "android",
+      "fullName": "bitwarden/android",
       "owner": {
-        "login": "sky-map-team",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/11620697?v=4"
+        "login": "bitwarden",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15990069?v=4"
       },
-      "description": "Sky Map (formerly Google Sky Map, open sourced in 2012)",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/sky-map-team/stardroid",
-      "stargazersCount": 1948,
-      "forksCount": 289,
+      "description": "Bitwarden mobile apps (Password Manager and Authenticator) for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bitwarden/android",
+      "stargazersCount": 9809,
+      "forksCount": 1173,
       "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/sky-map-team/stardroid/releases{/id}",
-      "updatedAt": "2026-12-17T08:23:53Z",
-      "createdAt": "2015-06-09T18:40:09Z",
-      "pushedAt": "2026-12-17T01:06:02Z",
-      "downloadCount": 49422,
-      "openIssuesCount": 133,
+      "topics": [
+        "android",
+        "bitwarden",
+        "compose",
+        "jetpack",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bitwarden/android/releases{/id}",
+      "updatedAt": "2026-12-18T07:59:10Z",
+      "createdAt": "2016-04-30T16:43:17Z",
+      "pushedAt": "2026-12-18T01:34:01Z",
+      "downloadCount": 2044175,
+      "openIssuesCount": 206,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1655,11 +1924,63 @@
       "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v2.5.0",
-          "publishedAt": "2026-12-10T23:46:07Z"
+          "tag": "v2026.12.0-bwpm",
+          "publishedAt": "2026-12-11T13:41:33Z"
         }
       },
-      "latestReleaseDate": "2026-12-10T23:46:07Z",
+      "latestReleaseDate": "2026-12-11T13:41:33Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
+    },
+    {
+      "id": 3390243,
+      "name": "servo",
+      "fullName": "servo/servo",
+      "owner": {
+        "login": "servo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2566135?v=4"
+      },
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/servo/servo",
+      "stargazersCount": 38977,
+      "forksCount": 3989,
+      "language": "Rust",
+      "topics": [
+        "browser",
+        "rust",
+        "servo",
+        "web",
+        "webbrowser",
+        "webengine",
+        "webplatform"
+      ],
+      "releasesUrl": "https://api.github.com/repos/servo/servo/releases{/id}",
+      "updatedAt": "2026-12-18T08:14:29Z",
+      "createdAt": "2012-02-08T19:07:25Z",
+      "pushedAt": "2026-12-18T08:12:48Z",
+      "downloadCount": 84955,
+      "openIssuesCount": 3182,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-11T09:38:23Z"
+        },
+        "windows": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-11T09:38:23Z"
+        },
+        "macos": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-11T09:38:23Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-11T09:38:23Z",
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago"
     },
@@ -1674,8 +1995,8 @@
       "description": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Clash-Projects/LastWave-Native",
-      "stargazersCount": 6260,
-      "forksCount": 280,
+      "stargazersCount": 6454,
+      "forksCount": 284,
       "language": "Kotlin",
       "topics": [
         "autoeq",
@@ -1696,11 +2017,11 @@
         "ytmusic"
       ],
       "releasesUrl": "https://api.github.com/repos/Clash-Projects/LastWave-Native/releases{/id}",
-      "updatedAt": "2026-12-17T08:32:20Z",
+      "updatedAt": "2026-12-18T08:17:35Z",
       "createdAt": "2026-07-30T11:07:14Z",
-      "pushedAt": "2026-12-17T06:48:47Z",
-      "downloadCount": 897194,
-      "openIssuesCount": 98,
+      "pushedAt": "2026-12-18T07:44:04Z",
+      "downloadCount": 903340,
+      "openIssuesCount": 89,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": false,
@@ -1713,51 +2034,51 @@
         }
       },
       "latestReleaseDate": "2026-12-10T17:50:57Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
-      "id": 78243781,
-      "name": "super-productivity",
-      "fullName": "super-productivity/super-productivity",
+      "id": 1316755412,
+      "name": "usque-app",
+      "fullName": "GeorgeXie2333/usque-app",
       "owner": {
-        "login": "super-productivity",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/215719836?v=4"
+        "login": "GeorgeXie2333",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65408965?v=4"
       },
-      "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/super-productivity/super-productivity",
-      "stargazersCount": 24710,
-      "forksCount": 2484,
-      "language": "TypeScript",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GeorgeXie2333/usque-app",
+      "stargazersCount": 1843,
+      "forksCount": 302,
+      "language": "Rust",
       "topics": [
-        "android",
-        "flowmodoro",
-        "flowtime",
-        "habit-tracker",
-        "ios",
-        "issue-tracker",
+        "android-application",
+        "android-tv",
+        "cloudflare",
+        "connect-ip",
+        "flutter",
+        "gui",
+        "http-proxy",
         "linux",
-        "local-first",
-        "macos",
-        "open-source",
-        "pomodoro",
-        "pomodoro-timer",
-        "privacy",
-        "productivity",
-        "task-manager",
-        "time-tracker",
-        "time-tracking",
-        "to-do-list",
-        "todo",
-        "windows"
+        "macos-application",
+        "masque",
+        "quic",
+        "rust",
+        "socks5",
+        "tunnel",
+        "usque",
+        "vpn",
+        "warp",
+        "windows-application",
+        "wireguard",
+        "zero-trust"
       ],
-      "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
-      "updatedAt": "2026-12-17T08:26:59Z",
-      "createdAt": "2017-01-06T22:30:58Z",
-      "pushedAt": "2026-12-17T07:55:49Z",
-      "downloadCount": 1884969,
-      "openIssuesCount": 1309,
+      "releasesUrl": "https://api.github.com/repos/GeorgeXie2333/usque-app/releases{/id}",
+      "updatedAt": "2026-12-18T07:57:20Z",
+      "createdAt": "2026-07-30T02:47:06Z",
+      "pushedAt": "2026-12-18T07:42:01Z",
+      "downloadCount": 259815,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -1765,146 +2086,282 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v20.3.2",
-          "publishedAt": "2026-12-06T13:04:37Z"
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-10T16:46:43Z"
         },
         "windows": {
-          "tag": "v20.3.2",
-          "publishedAt": "2026-12-06T13:04:37Z"
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-10T16:46:43Z"
         },
         "macos": {
-          "tag": "v20.3.2",
-          "publishedAt": "2026-12-06T13:04:37Z"
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-10T16:46:43Z"
         },
         "linux": {
-          "tag": "v20.3.2",
-          "publishedAt": "2026-12-06T13:04:37Z"
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-10T16:46:43Z"
         }
       },
-      "latestReleaseDate": "2026-12-06T13:04:37Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "latestReleaseDate": "2026-12-10T16:46:43Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
-      "id": 266231149,
-      "name": "logseq",
-      "fullName": "logseq/logseq",
+      "id": 1024661423,
+      "name": "sure",
+      "fullName": "we-promise/sure",
       "owner": {
-        "login": "logseq",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/63385289?v=4"
+        "login": "we-promise",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/222344567?v=4"
       },
-      "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/logseq/logseq",
-      "stargazersCount": 45920,
-      "forksCount": 2910,
-      "language": "Clojure",
-      "topics": [
-        "clojure",
-        "git",
-        "graph",
-        "knowledge-base",
-        "knowledge-graph",
-        "local-first",
-        "markdown",
-        "note-taking",
-        "ocaml",
-        "org-mode",
-        "pkm"
-      ],
-      "releasesUrl": "https://api.github.com/repos/logseq/logseq/releases{/id}",
-      "updatedAt": "2026-12-17T08:20:53Z",
-      "createdAt": "2020-05-23T00:06:06Z",
-      "pushedAt": "2026-12-17T08:21:42Z",
-      "downloadCount": 100853572,
-      "openIssuesCount": 911,
+      "description": "The personal finance app for everyone (by everyone)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/we-promise/sure",
+      "stargazersCount": 19576,
+      "forksCount": 1763,
+      "language": "Ruby",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/we-promise/sure/releases{/id}",
+      "updatedAt": "2026-12-18T08:00:26Z",
+      "createdAt": "2025-07-23T04:13:55Z",
+      "pushedAt": "2026-12-18T07:47:29Z",
+      "downloadCount": 31053,
+      "openIssuesCount": 1121,
       "archived": false,
       "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
+      "hasInstallersWindows": false,
       "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "2.0.4",
-          "publishedAt": "2026-12-04T15:04:03Z"
-        },
-        "windows": {
-          "tag": "2.0.4",
-          "publishedAt": "2026-12-04T15:04:03Z"
+          "tag": "v2026.12.9",
+          "publishedAt": "2026-12-10T03:25:05Z"
         },
         "macos": {
-          "tag": "2.0.4",
-          "publishedAt": "2026-12-04T15:04:03Z"
-        },
-        "linux": {
-          "tag": "2.0.4",
-          "publishedAt": "2026-12-04T15:04:03Z"
+          "tag": "v2026.12.9",
+          "publishedAt": "2026-12-10T03:25:05Z"
         }
       },
-      "latestReleaseDate": "2026-12-04T15:04:03Z",
+      "latestReleaseDate": "2026-12-10T03:25:05Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
+    },
+    {
+      "id": 1451332055,
+      "name": "XPAN-MODE.",
+      "fullName": "minhdat5122010-dev/XPAN-MODE.",
+      "owner": {
+        "login": "minhdat5122010-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/291006171?v=4"
+      },
+      "description": null,
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/minhdat5122010-dev/XPAN-MODE.",
+      "stargazersCount": 92,
+      "forksCount": 35,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/minhdat5122010-dev/XPAN-MODE./releases{/id}",
+      "updatedAt": "2026-12-18T08:16:53Z",
+      "createdAt": "2026-11-09T12:20:52Z",
+      "pushedAt": "2026-12-18T08:17:23Z",
+      "downloadCount": 4423,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v7.5-71",
+          "publishedAt": "2026-12-06T07:55:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-06T07:55:25Z",
       "releaseRecency": 12,
       "releaseRecencyText": "Released 12 days ago"
     },
     {
-      "id": 677376114,
-      "name": "Metrolist",
-      "fullName": "MetrolistGroup/Metrolist",
+      "id": 1311197094,
+      "name": "YumaPlayer",
+      "fullName": "MuwMx/YumaPlayer",
       "owner": {
-        "login": "MetrolistGroup",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/260068764?v=4"
+        "login": "MuwMx",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/138480557?v=4"
       },
-      "description": "Material Design YouTube Music client for Android, iOS and desktop",
+      "description": "🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/MetrolistGroup/Metrolist",
-      "stargazersCount": 16306,
-      "forksCount": 1665,
+      "htmlUrl": "https://github.com/MuwMx/YumaPlayer",
+      "stargazersCount": 1594,
+      "forksCount": 77,
       "language": "Kotlin",
       "topics": [
         "android",
-        "ios-app",
+        "android-ui",
+        "audiophile",
+        "flac",
+        "glassmorphism",
+        "jetpack-compose",
         "kotlin",
-        "kotlin-multiplatform",
-        "linux-app",
-        "macos-app",
-        "material-design",
-        "material-ui",
-        "music",
+        "lossless-audio",
+        "lyrics",
+        "material3",
         "music-player",
-        "windows-app",
-        "youtube-player"
+        "spotify",
+        "youtube-music"
       ],
-      "releasesUrl": "https://api.github.com/repos/MetrolistGroup/Metrolist/releases{/id}",
-      "updatedAt": "2026-12-17T08:24:47Z",
-      "createdAt": "2023-08-11T12:19:23Z",
-      "pushedAt": "2026-12-17T04:27:46Z",
-      "downloadCount": 10596440,
-      "openIssuesCount": 179,
+      "releasesUrl": "https://api.github.com/repos/MuwMx/YumaPlayer/releases{/id}",
+      "updatedAt": "2026-12-18T07:59:06Z",
+      "createdAt": "2026-07-24T15:53:08Z",
+      "pushedAt": "2026-12-17T20:58:39Z",
+      "downloadCount": 111808,
+      "openIssuesCount": 37,
       "archived": false,
       "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "v14.1.0",
-          "publishedAt": "2026-12-03T23:46:21Z"
-        },
-        "windows": {
-          "tag": "v14.1.0",
-          "publishedAt": "2026-12-03T23:46:21Z"
-        },
-        "macos": {
-          "tag": "v14.1.0",
-          "publishedAt": "2026-12-03T23:46:21Z"
-        },
-        "linux": {
-          "tag": "v14.1.0",
-          "publishedAt": "2026-12-03T23:46:21Z"
+          "tag": "v1.2.0-RC.4",
+          "publishedAt": "2026-12-05T22:22:53Z"
         }
       },
-      "latestReleaseDate": "2026-12-03T23:46:21Z",
+      "latestReleaseDate": "2026-12-05T22:22:53Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
+    },
+    {
+      "id": 1022165857,
+      "name": "pennywiseai-tracker",
+      "fullName": "sarim2000/pennywiseai-tracker",
+      "owner": {
+        "login": "sarim2000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50093514?v=4"
+      },
+      "description": "PennyWise automatically reads transaction SMS messages and transforms them    into organized financial data with on-device AI assistance. No manual   entry, no cloud processing, complete privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sarim2000/pennywiseai-tracker",
+      "stargazersCount": 649,
+      "forksCount": 192,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "budget-manager",
+        "budget-tracker",
+        "expense-tracker",
+        "finance-management",
+        "finance-tracker",
+        "kotlin",
+        "mediapipe",
+        "on-device-ai",
+        "sms-parser",
+        "sms-parsing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sarim2000/pennywiseai-tracker/releases{/id}",
+      "updatedAt": "2026-12-18T08:05:06Z",
+      "createdAt": "2025-07-18T15:07:31Z",
+      "pushedAt": "2026-12-18T06:34:10Z",
+      "downloadCount": 11386,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.28.0",
+          "publishedAt": "2026-12-05T06:13:22Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-05T06:13:22Z",
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago"
+    },
+    {
+      "id": 1483297645,
+      "name": "vesper-home",
+      "fullName": "KC900/vesper-home",
+      "owner": {
+        "login": "KC900",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130821111?v=4"
+      },
+      "description": "An Android TV and Google TV launcher that fills your screen with film art. Open films in Nuvio, Stremio or VesperTV. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/KC900/vesper-home",
+      "stargazersCount": 102,
+      "forksCount": 10,
+      "language": "Java",
+      "topics": [
+        "android-tv",
+        "android-tv-launcher",
+        "google-tv",
+        "home-screen",
+        "jellyfin",
+        "launcher",
+        "nuvio",
+        "nvidia-shield",
+        "stremio",
+        "tmdb"
+      ],
+      "releasesUrl": "https://api.github.com/repos/KC900/vesper-home/releases{/id}",
+      "updatedAt": "2026-12-18T07:53:56Z",
+      "createdAt": "2026-12-04T09:35:43Z",
+      "pushedAt": "2026-12-18T07:30:49Z",
+      "downloadCount": 21,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "latest",
+          "publishedAt": "2026-12-04T09:54:08Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-04T09:54:08Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
+    },
+    {
+      "id": 63582643,
+      "name": "ScreenStream",
+      "fullName": "dkrivoruchko/ScreenStream",
+      "owner": {
+        "login": "dkrivoruchko",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10741551?v=4"
+      },
+      "description": "ScreenStream Android App",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dkrivoruchko/ScreenStream",
+      "stargazersCount": 2623,
+      "forksCount": 523,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/dkrivoruchko/ScreenStream/releases{/id}",
+      "updatedAt": "2026-12-18T08:03:58Z",
+      "createdAt": "2016-07-18T08:07:33Z",
+      "pushedAt": "2026-12-18T06:23:06Z",
+      "downloadCount": 35925,
+      "openIssuesCount": 29,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "4.5.4",
+          "publishedAt": "2026-12-03T17:36:47Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-03T17:36:47Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     }
   ]
 }
