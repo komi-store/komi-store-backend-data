@@ -1,7 +1,7 @@
 {
   "category": "feed",
   "platform": "macos",
-  "lastUpdated": "2026-12-26T17:40:00.206686+00:00",
+  "lastUpdated": "2026-12-26T21:48:33.707518+00:00",
   "rotation": "2026-12-26",
   "totalCount": 150,
   "repositories": [
@@ -83,9 +83,9 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/localsend/localsend",
-      "stargazersCount": 106459,
-      "forksCount": 6265,
-      "openIssuesCount": 1209,
+      "stargazersCount": 106507,
+      "forksCount": 6268,
+      "openIssuesCount": 1210,
       "licenseSpdxId": "Apache-2.0",
       "licenseName": "Apache License 2.0",
       "license": {
@@ -108,7 +108,7 @@
       "latestReleaseTag": "v1.19.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 18683891,
+      "downloadCount": 18700508,
       "dailyStars": 167,
       "trendingScore": 1454.4100341796875,
       "popularityScore": 118830.0,
@@ -149,9 +149,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ollama/ollama",
-      "stargazersCount": 191474,
-      "forksCount": 19902,
-      "openIssuesCount": 5370,
+      "stargazersCount": 191514,
+      "forksCount": 19913,
+      "openIssuesCount": 5377,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -181,12 +181,12 @@
       "releasesUrl": "https://github.com/ollama/ollama/releases",
       "updatedAt": "2026-12-26 02:39:10+00",
       "createdAt": "2023-06-26 19:39:32+00",
-      "pushedAt": "2026-12-26 07:36:48+00",
+      "pushedAt": "2026-12-26 21:18:33+00",
       "latestReleaseDate": "2026-12-24 04:43:37+00",
       "latestReleaseTag": "v0.40.26",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 267361194,
+      "downloadCount": 267548973,
       "dailyStars": 117,
       "trendingScore": 2995.47998046875,
       "popularityScore": 231201.0,
@@ -209,52 +209,56 @@
       "rating": null
     },
     {
-      "id": 965415649,
-      "name": "codex",
-      "fullName": "openai/codex",
+      "id": 975734319,
+      "name": "opencode",
+      "fullName": "anomalyco/opencode",
       "owner": {
-        "login": "openai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4"
+        "login": "anomalyco",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4"
       },
-      "description": "Coding agent that runs in your terminal",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/openai/codex",
-      "stargazersCount": 140095,
-      "forksCount": 22181,
-      "openIssuesCount": 31019,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
+      "description": "The open source coding agent.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/anomalyco/opencode",
+      "stargazersCount": 236588,
+      "forksCount": 32751,
+      "openIssuesCount": 4061,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
       "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
+        "spdxId": "MIT",
+        "name": "MIT License"
       },
       "language": "Rust",
       "topics": [],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/openai/codex/releases",
-      "updatedAt": "2026-12-26 03:03:20+00",
-      "createdAt": "2025-04-13 05:37:54+00",
-      "pushedAt": "2026-12-25 04:44:10+00",
-      "latestReleaseDate": "2026-12-23 01:47:07+00",
-      "latestReleaseTag": "rust-v0.180.0",
+      "releasesUrl": "https://github.com/anomalyco/opencode/releases",
+      "updatedAt": "2026-12-26 19:58:59+00",
+      "createdAt": "2025-04-30 20:08:00+00",
+      "pushedAt": "2026-12-26 19:46:01+00",
+      "latestReleaseDate": "2026-12-22 10:06:34+00",
+      "latestReleaseTag": "v2.6.7",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 17271012,
-      "dailyStars": 117,
-      "trendingScore": 4516.85009765625,
-      "popularityScore": 184425.0,
+      "downloadCount": 153442265,
+      "dailyStars": 327,
+      "trendingScore": 7842.419921875,
+      "popularityScore": 301774.0,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
-      "hasInstallersLinux": false,
+      "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "rust-v0.180.0",
-          "publishedAt": "2026-12-23T01:47:07Z"
+          "tag": "v2.6.7",
+          "publishedAt": "2026-12-22T10:06:34Z"
         },
         "macos": {
-          "tag": "rust-v0.180.0",
-          "publishedAt": "2026-12-23T01:47:07Z"
+          "tag": "v2.6.7",
+          "publishedAt": "2026-12-22T10:06:34Z"
+        },
+        "linux": {
+          "tag": "v2.6.7",
+          "publishedAt": "2026-12-22T10:06:34Z"
         }
       },
       "source_host": null,
@@ -272,9 +276,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rustdesk/rustdesk",
-      "stargazersCount": 137705,
-      "forksCount": 22775,
-      "openIssuesCount": 287,
+      "stargazersCount": 137739,
+      "forksCount": 22793,
+      "openIssuesCount": 299,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -309,12 +313,12 @@
       "releasesUrl": "https://github.com/rustdesk/rustdesk/releases",
       "updatedAt": "2026-12-26 02:50:10+00",
       "createdAt": "2020-09-28 15:36:08+00",
-      "pushedAt": "2026-12-26 15:07:07+00",
+      "pushedAt": "2026-12-26 17:56:34+00",
       "latestReleaseDate": "2026-12-08 11:40:02+00",
       "latestReleaseTag": "1.5.5",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 94018908,
+      "downloadCount": 94068262,
       "dailyStars": 166,
       "trendingScore": 1243.5,
       "popularityScore": 183115.0,
@@ -345,56 +349,77 @@
       "rating": null
     },
     {
-      "id": 975734319,
-      "name": "opencode",
-      "fullName": "anomalyco/opencode",
+      "id": 1183888342,
+      "name": "orca",
+      "fullName": "stablyai/orca",
       "owner": {
-        "login": "anomalyco",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4"
+        "login": "stablyai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4"
       },
-      "description": "The open source coding agent.",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/anomalyco/opencode",
-      "stargazersCount": 236407,
-      "forksCount": 32706,
-      "openIssuesCount": 4025,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/stablyai/orca",
+      "stargazersCount": 215105,
+      "forksCount": 14015,
+      "openIssuesCount": 14076,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
         "spdxId": "MIT",
         "name": "MIT License"
       },
-      "language": "Rust",
-      "topics": [],
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
       "topicCodes": [],
-      "releasesUrl": "https://github.com/anomalyco/opencode/releases",
-      "updatedAt": "2026-12-26 02:54:07+00",
-      "createdAt": "2025-04-30 20:08:00+00",
-      "pushedAt": "2026-12-26 05:30:38+00",
-      "latestReleaseDate": "2026-12-22 10:06:34+00",
-      "latestReleaseTag": "v2.6.7",
+      "releasesUrl": "https://github.com/stablyai/orca/releases",
+      "updatedAt": "2026-12-26 19:58:18+00",
+      "createdAt": "2026-03-17 03:28:57+00",
+      "pushedAt": "2026-12-26 19:57:57+00",
+      "latestReleaseDate": "2026-12-25 17:04:15+00",
+      "latestReleaseTag": "v1.4.323",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 151726878,
-      "dailyStars": 327,
-      "trendingScore": 7842.419921875,
-      "popularityScore": 301774.0,
+      "downloadCount": 326620558,
+      "dailyStars": 2409,
+      "trendingScore": 15089.26953125,
+      "popularityScore": 241366.0,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v2.6.7",
-          "publishedAt": "2026-12-22T10:06:34Z"
+          "tag": "v1.4.323",
+          "publishedAt": "2026-12-25T17:04:15Z"
         },
         "macos": {
-          "tag": "v2.6.7",
-          "publishedAt": "2026-12-22T10:06:34Z"
+          "tag": "v1.4.323",
+          "publishedAt": "2026-12-25T17:04:15Z"
         },
         "linux": {
-          "tag": "v2.6.7",
-          "publishedAt": "2026-12-22T10:06:34Z"
+          "tag": "v1.4.323",
+          "publishedAt": "2026-12-25T17:04:15Z"
         }
       },
       "source_host": null,
@@ -412,9 +437,9 @@
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/farion1231/cc-switch",
-      "stargazersCount": 164198,
-      "forksCount": 10637,
-      "openIssuesCount": 797,
+      "stargazersCount": 164251,
+      "forksCount": 10643,
+      "openIssuesCount": 808,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -449,12 +474,12 @@
       "releasesUrl": "https://github.com/farion1231/cc-switch/releases",
       "updatedAt": "2026-12-26 02:51:36+00",
       "createdAt": "2025-08-04 14:16:16+00",
-      "pushedAt": "2026-12-26 13:45:11+00",
-      "latestReleaseDate": "2026-12-25 16:14:56+00",
-      "latestReleaseTag": "v4.0.62",
+      "pushedAt": "2026-12-26 14:30:26+00",
+      "latestReleaseDate": "2026-12-26 14:51:40+00",
+      "latestReleaseTag": "v4.0.63",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 26232659,
+      "downloadCount": 26251776,
       "dailyStars": 223,
       "trendingScore": 6489.1298828125,
       "popularityScore": 185319.0,
@@ -464,94 +489,16 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v4.0.62",
-          "publishedAt": "2026-12-25T16:14:56Z"
+          "tag": "v4.0.63",
+          "publishedAt": "2026-12-26T14:51:40Z"
         },
         "macos": {
-          "tag": "v4.0.62",
-          "publishedAt": "2026-12-25T16:14:56Z"
+          "tag": "v4.0.63",
+          "publishedAt": "2026-12-26T14:51:40Z"
         },
         "linux": {
-          "tag": "v4.0.62",
-          "publishedAt": "2026-12-25T16:14:56Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 1183888342,
-      "name": "orca",
-      "fullName": "stablyai/orca",
-      "owner": {
-        "login": "stablyai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4"
-      },
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/stablyai/orca",
-      "stargazersCount": 214344,
-      "forksCount": 13963,
-      "openIssuesCount": 14053,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/stablyai/orca/releases",
-      "updatedAt": "2026-12-26 02:58:05+00",
-      "createdAt": "2026-03-17 03:28:57+00",
-      "pushedAt": "2026-12-26 11:22:00+00",
-      "latestReleaseDate": "2026-12-25 17:04:15+00",
-      "latestReleaseTag": "v1.4.323",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 320995998,
-      "dailyStars": 2409,
-      "trendingScore": 15089.26953125,
-      "popularityScore": 241366.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v1.4.323",
-          "publishedAt": "2026-12-25T17:04:15Z"
-        },
-        "macos": {
-          "tag": "v1.4.323",
-          "publishedAt": "2026-12-25T17:04:15Z"
-        },
-        "linux": {
-          "tag": "v1.4.323",
-          "publishedAt": "2026-12-25T17:04:15Z"
+          "tag": "v4.0.63",
+          "publishedAt": "2026-12-26T14:51:40Z"
         }
       },
       "source_host": null,
@@ -680,6 +627,59 @@
       "rating": null
     },
     {
+      "id": 965415649,
+      "name": "codex",
+      "fullName": "openai/codex",
+      "owner": {
+        "login": "openai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4"
+      },
+      "description": "Coding agent that runs in your terminal",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/openai/codex",
+      "stargazersCount": 140133,
+      "forksCount": 22188,
+      "openIssuesCount": 31088,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "language": "Rust",
+      "topics": [],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/openai/codex/releases",
+      "updatedAt": "2026-12-26 03:03:20+00",
+      "createdAt": "2025-04-13 05:37:54+00",
+      "pushedAt": "2026-12-26 11:38:02+00",
+      "latestReleaseDate": "2026-12-23 01:47:07+00",
+      "latestReleaseTag": "rust-v0.180.0",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 8161753,
+      "dailyStars": 117,
+      "trendingScore": 4516.85009765625,
+      "popularityScore": 184425.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "rust-v0.180.0",
+          "publishedAt": "2026-12-23T01:47:07Z"
+        },
+        "macos": {
+          "tag": "rust-v0.180.0",
+          "publishedAt": "2026-12-23T01:47:07Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 1153130349,
       "name": "t3code",
       "fullName": "pingdotgg/t3code",
@@ -690,9 +690,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pingdotgg/t3code",
-      "stargazersCount": 112798,
-      "forksCount": 18557,
-      "openIssuesCount": 2862,
+      "stargazersCount": 113188,
+      "forksCount": 18605,
+      "openIssuesCount": 2960,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -714,14 +714,14 @@
         "ai"
       ],
       "releasesUrl": "https://github.com/pingdotgg/t3code/releases",
-      "updatedAt": "2026-12-26 02:57:26+00",
+      "updatedAt": "2026-12-26 19:59:58+00",
       "createdAt": "2026-02-08 23:46:22+00",
-      "pushedAt": "2026-12-26 11:33:40+00",
+      "pushedAt": "2026-12-26 19:49:11+00",
       "latestReleaseDate": "2026-12-26 00:39:33+00",
       "latestReleaseTag": "v0.1.18",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 53997371,
+      "downloadCount": 114052697,
       "dailyStars": 912,
       "trendingScore": 7021.1201171875,
       "popularityScore": 149391.0,
@@ -758,7 +758,7 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/obsproject/obs-studio",
-      "stargazersCount": 81736,
+      "stargazersCount": 81766,
       "forksCount": 11733,
       "openIssuesCount": 1222,
       "licenseSpdxId": "GPL-2.0",
@@ -790,7 +790,7 @@
       "latestReleaseTag": "33.0.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 105064747,
+      "downloadCount": 105072618,
       "dailyStars": 60,
       "trendingScore": 350.04998779296875,
       "popularityScore": 105142.0,
@@ -810,84 +810,6 @@
         "linux": {
           "tag": "33.0.3",
           "publishedAt": "2026-11-22T02:06:35Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 519859998,
-      "name": "AFFiNE",
-      "fullName": "toeverything/AFFiNE",
-      "owner": {
-        "login": "toeverything",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/78728988?v=4"
-      },
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-      "defaultBranch": "canary",
-      "htmlUrl": "https://github.com/toeverything/AFFiNE",
-      "stargazersCount": 83317,
-      "forksCount": 6026,
-      "openIssuesCount": 676,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "app",
-        "crdt",
-        "editor",
-        "electron",
-        "knowledge-base",
-        "markdown",
-        "miro",
-        "notes",
-        "notion",
-        "notion-alternative",
-        "rust",
-        "rust-lang",
-        "rust-language",
-        "table",
-        "tableview",
-        "whiteboard",
-        "wiki",
-        "workspace"
-      ],
-      "topicCodes": [
-        "notes"
-      ],
-      "releasesUrl": "https://github.com/toeverything/AFFiNE/releases",
-      "updatedAt": "2026-12-26 02:34:52+00",
-      "createdAt": "2022-07-31 18:45:21+00",
-      "pushedAt": "2026-12-25 22:57:50+00",
-      "latestReleaseDate": "2026-08-18 16:51:39+00",
-      "latestReleaseTag": "v0.27.4",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 8980037,
-      "dailyStars": 29,
-      "trendingScore": 1037.260009765625,
-      "popularityScore": 95369.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v0.27.4",
-          "publishedAt": "2026-08-18T16:51:39Z"
-        },
-        "macos": {
-          "tag": "v0.27.4",
-          "publishedAt": "2026-08-18T16:51:39Z"
-        },
-        "linux": {
-          "tag": "v0.27.4",
-          "publishedAt": "2026-08-18T16:51:39Z"
         }
       },
       "source_host": null,
@@ -958,6 +880,84 @@
       "rating": null
     },
     {
+      "id": 519859998,
+      "name": "AFFiNE",
+      "fullName": "toeverything/AFFiNE",
+      "owner": {
+        "login": "toeverything",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78728988?v=4"
+      },
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "defaultBranch": "canary",
+      "htmlUrl": "https://github.com/toeverything/AFFiNE",
+      "stargazersCount": 83338,
+      "forksCount": 6028,
+      "openIssuesCount": 677,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "app",
+        "crdt",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "rust",
+        "rust-lang",
+        "rust-language",
+        "table",
+        "tableview",
+        "whiteboard",
+        "wiki",
+        "workspace"
+      ],
+      "topicCodes": [
+        "notes"
+      ],
+      "releasesUrl": "https://github.com/toeverything/AFFiNE/releases",
+      "updatedAt": "2026-12-26 19:49:03+00",
+      "createdAt": "2022-07-31 18:45:21+00",
+      "pushedAt": "2026-12-26 20:44:41+00",
+      "latestReleaseDate": "2026-12-26 16:27:54+00",
+      "latestReleaseTag": "v0.27.5",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 8386829,
+      "dailyStars": 29,
+      "trendingScore": 1037.260009765625,
+      "popularityScore": 95369.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.27.5",
+          "publishedAt": "2026-12-26T16:27:54Z"
+        },
+        "macos": {
+          "tag": "v0.27.5",
+          "publishedAt": "2026-12-26T16:27:54Z"
+        },
+        "linux": {
+          "tag": "v0.27.5",
+          "publishedAt": "2026-12-26T16:27:54Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 725205304,
       "name": "unsloth",
       "fullName": "unslothai/unsloth",
@@ -968,9 +968,9 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/unslothai/unsloth",
-      "stargazersCount": 85274,
-      "forksCount": 8002,
-      "openIssuesCount": 1203,
+      "stargazersCount": 85323,
+      "forksCount": 8010,
+      "openIssuesCount": 1171,
       "licenseSpdxId": "Apache-2.0",
       "licenseName": "Apache License 2.0",
       "license": {
@@ -1005,14 +1005,14 @@
         "self-hosted"
       ],
       "releasesUrl": "https://github.com/unslothai/unsloth/releases",
-      "updatedAt": "2026-12-26 02:52:57+00",
+      "updatedAt": "2026-12-26 19:54:04+00",
       "createdAt": null,
-      "pushedAt": "2026-12-26 11:34:18+00",
+      "pushedAt": "2026-12-26 19:58:28+00",
       "latestReleaseDate": "2026-12-24 11:42:49+00",
       "latestReleaseTag": "v0.1.942-beta",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 10682749,
+      "downloadCount": 10729223,
       "dailyStars": 127,
       "trendingScore": 1525.27001953125,
       "popularityScore": 101233.0,
@@ -1049,9 +1049,9 @@
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/concord-net/FlClash",
-      "stargazersCount": 73382,
-      "forksCount": 4893,
-      "openIssuesCount": 210,
+      "stargazersCount": 73425,
+      "forksCount": 4896,
+      "openIssuesCount": 212,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -1081,7 +1081,7 @@
       "latestReleaseTag": "v0.9.7",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 22652502,
+      "downloadCount": 22667133,
       "dailyStars": 444,
       "trendingScore": 1201.3299560546875,
       "popularityScore": 82984.0,
@@ -1105,82 +1105,6 @@
         "linux": {
           "tag": "v0.9.7",
           "publishedAt": "2026-12-20T19:27:15Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 377496562,
-      "name": "AppFlowy",
-      "fullName": "AppFlowy-IO/AppFlowy",
-      "owner": {
-        "login": "AppFlowy-IO",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/86002201?v=4"
-      },
-      "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/AppFlowy-IO/AppFlowy",
-      "stargazersCount": 80933,
-      "forksCount": 6539,
-      "openIssuesCount": 817,
-      "licenseSpdxId": "AGPL-3.0",
-      "licenseName": "GNU Affero General Public License v3.0",
-      "license": {
-        "spdxId": "AGPL-3.0",
-        "name": "GNU Affero General Public License v3.0"
-      },
-      "language": "Dart",
-      "topics": [
-        "blog",
-        "confluence-alternative",
-        "content-management",
-        "content-services",
-        "documentation",
-        "flutter",
-        "note-taking",
-        "notion-alternative",
-        "project-management",
-        "task-management",
-        "team-collaboration",
-        "wiki"
-      ],
-      "topicCodes": [
-        "notes"
-      ],
-      "releasesUrl": "https://github.com/AppFlowy-IO/AppFlowy/releases",
-      "updatedAt": "2026-12-26 02:30:31+00",
-      "createdAt": "2021-06-16 12:56:48+00",
-      "pushedAt": "2026-12-23 00:41:54+00",
-      "latestReleaseDate": "2026-12-23 00:41:54+00",
-      "latestReleaseTag": "0.16.0",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 7742513,
-      "dailyStars": 27,
-      "trendingScore": 801.9199829101562,
-      "popularityScore": 93981.0,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "0.16.0",
-          "publishedAt": "2026-12-23T00:41:54Z"
-        },
-        "windows": {
-          "tag": "0.16.0",
-          "publishedAt": "2026-12-23T00:41:54Z"
-        },
-        "macos": {
-          "tag": "0.16.0",
-          "publishedAt": "2026-12-23T00:41:54Z"
-        },
-        "linux": {
-          "tag": "0.16.0",
-          "publishedAt": "2026-12-23T00:41:54Z"
         }
       },
       "source_host": null,
@@ -1243,6 +1167,82 @@
         "linux": {
           "tag": "v33.0.9",
           "publishedAt": "2026-12-24T08:37:45Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 377496562,
+      "name": "AppFlowy",
+      "fullName": "AppFlowy-IO/AppFlowy",
+      "owner": {
+        "login": "AppFlowy-IO",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86002201?v=4"
+      },
+      "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AppFlowy-IO/AppFlowy",
+      "stargazersCount": 80944,
+      "forksCount": 6540,
+      "openIssuesCount": 817,
+      "licenseSpdxId": "AGPL-3.0",
+      "licenseName": "GNU Affero General Public License v3.0",
+      "license": {
+        "spdxId": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
+      "language": "Dart",
+      "topics": [
+        "blog",
+        "confluence-alternative",
+        "content-management",
+        "content-services",
+        "documentation",
+        "flutter",
+        "note-taking",
+        "notion-alternative",
+        "project-management",
+        "task-management",
+        "team-collaboration",
+        "wiki"
+      ],
+      "topicCodes": [
+        "notes"
+      ],
+      "releasesUrl": "https://github.com/AppFlowy-IO/AppFlowy/releases",
+      "updatedAt": "2026-12-26 02:30:31+00",
+      "createdAt": "2021-06-16 12:56:48+00",
+      "pushedAt": "2026-12-23 00:41:54+00",
+      "latestReleaseDate": "2026-12-23 00:41:54+00",
+      "latestReleaseTag": "0.16.0",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 7744584,
+      "dailyStars": 27,
+      "trendingScore": 801.9199829101562,
+      "popularityScore": 93981.0,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.16.0",
+          "publishedAt": "2026-12-23T00:41:54Z"
+        },
+        "windows": {
+          "tag": "0.16.0",
+          "publishedAt": "2026-12-23T00:41:54Z"
+        },
+        "macos": {
+          "tag": "0.16.0",
+          "publishedAt": "2026-12-23T00:41:54Z"
+        },
+        "linux": {
+          "tag": "0.16.0",
+          "publishedAt": "2026-12-23T00:41:54Z"
         }
       },
       "source_host": null,
@@ -1378,6 +1378,70 @@
       "rating": null
     },
     {
+      "id": 202367615,
+      "name": "lx-music-desktop",
+      "fullName": "lyswhut/lx-music-desktop",
+      "owner": {
+        "login": "lyswhut",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20365169?v=4"
+      },
+      "description": "一个基于 Electron 的音乐软件",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/lyswhut/lx-music-desktop",
+      "stargazersCount": 56816,
+      "forksCount": 7236,
+      "openIssuesCount": 1344,
+      "licenseSpdxId": "Apache-2.0",
+      "licenseName": "Apache License 2.0",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "electron",
+        "javascript",
+        "music-player",
+        "vue"
+      ],
+      "topicCodes": [
+        "audio"
+      ],
+      "releasesUrl": "https://github.com/lyswhut/lx-music-desktop/releases",
+      "updatedAt": "2026-12-26 02:48:50+00",
+      "createdAt": "2019-08-14 14:31:08+00",
+      "pushedAt": "2026-12-12 06:35:41+00",
+      "latestReleaseDate": "2026-11-28 04:41:06+00",
+      "latestReleaseTag": "v2.12.7",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 46591688,
+      "dailyStars": 26,
+      "trendingScore": 422.1199951171875,
+      "popularityScore": 71244.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.12.7",
+          "publishedAt": "2026-11-28T04:41:06Z"
+        },
+        "macos": {
+          "tag": "v2.12.7",
+          "publishedAt": "2026-11-28T04:41:06Z"
+        },
+        "linux": {
+          "tag": "v2.12.7",
+          "publishedAt": "2026-11-28T04:41:06Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 79162682,
       "name": "joplin",
       "fullName": "laurent22/joplin",
@@ -1450,70 +1514,6 @@
         "linux": {
           "tag": "v3.7.27",
           "publishedAt": "2026-12-20T20:51:45Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 202367615,
-      "name": "lx-music-desktop",
-      "fullName": "lyswhut/lx-music-desktop",
-      "owner": {
-        "login": "lyswhut",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/20365169?v=4"
-      },
-      "description": "一个基于 Electron 的音乐软件",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/lyswhut/lx-music-desktop",
-      "stargazersCount": 56813,
-      "forksCount": 7236,
-      "openIssuesCount": 1344,
-      "licenseSpdxId": "Apache-2.0",
-      "licenseName": "Apache License 2.0",
-      "license": {
-        "spdxId": "Apache-2.0",
-        "name": "Apache License 2.0"
-      },
-      "language": "TypeScript",
-      "topics": [
-        "electron",
-        "javascript",
-        "music-player",
-        "vue"
-      ],
-      "topicCodes": [
-        "audio"
-      ],
-      "releasesUrl": "https://github.com/lyswhut/lx-music-desktop/releases",
-      "updatedAt": "2026-12-26 02:48:50+00",
-      "createdAt": "2019-08-14 14:31:08+00",
-      "pushedAt": "2026-12-12 06:35:41+00",
-      "latestReleaseDate": "2026-11-28 04:41:06+00",
-      "latestReleaseTag": "v2.12.7",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 46589235,
-      "dailyStars": 26,
-      "trendingScore": 422.1199951171875,
-      "popularityScore": 71244.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v2.12.7",
-          "publishedAt": "2026-11-28T04:41:06Z"
-        },
-        "macos": {
-          "tag": "v2.12.7",
-          "publishedAt": "2026-11-28T04:41:06Z"
-        },
-        "linux": {
-          "tag": "v2.12.7",
-          "publishedAt": "2026-11-28T04:41:06Z"
         }
       },
       "source_host": null,
@@ -1597,9 +1597,9 @@
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CherryHQ/cherry-studio",
-      "stargazersCount": 54821,
-      "forksCount": 5454,
-      "openIssuesCount": 4217,
+      "stargazersCount": 54831,
+      "forksCount": 5458,
+      "openIssuesCount": 4113,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -1626,14 +1626,14 @@
         "ai"
       ],
       "releasesUrl": "https://github.com/CherryHQ/cherry-studio/releases",
-      "updatedAt": "2026-12-26 01:14:52+00",
+      "updatedAt": "2026-12-26 19:16:57+00",
       "createdAt": "2024-05-24 01:56:26+00",
-      "pushedAt": "2026-12-26 02:57:03+00",
+      "pushedAt": "2026-12-26 19:59:59+00",
       "latestReleaseDate": "2026-12-25 12:48:44+00",
-      "latestReleaseTag": "v2.2.11",
+      "latestReleaseTag": "v2.2.12",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 40967609,
+      "downloadCount": 41026473,
       "dailyStars": 29,
       "trendingScore": 1159.010009765625,
       "popularityScore": 65729.0,
@@ -2076,9 +2076,9 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/logseq/logseq",
-      "stargazersCount": 46072,
-      "forksCount": 2934,
-      "openIssuesCount": 921,
+      "stargazersCount": 46080,
+      "forksCount": 2935,
+      "openIssuesCount": 925,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -2105,12 +2105,12 @@
       "releasesUrl": "https://github.com/logseq/logseq/releases",
       "updatedAt": "2026-12-26 00:18:12+00",
       "createdAt": "2020-05-23 00:06:06+00",
-      "pushedAt": "2026-12-26 12:52:02+00",
+      "pushedAt": "2026-12-26 17:54:51+00",
       "latestReleaseDate": "2026-12-04 15:04:03+00",
       "latestReleaseTag": "2.0.4",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 102043611,
+      "downloadCount": 102068394,
       "dailyStars": 6,
       "trendingScore": 392.20001220703125,
       "popularityScore": 47679.0,
@@ -2134,6 +2134,77 @@
         "linux": {
           "tag": "2.0.4",
           "publishedAt": "2026-12-04T15:04:03Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 1103012935,
+      "name": "openclaw",
+      "fullName": "openclaw/openclaw",
+      "owner": {
+        "login": "openclaw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4"
+      },
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/openclaw/openclaw",
+      "stargazersCount": 396867,
+      "forksCount": 83310,
+      "openIssuesCount": 10310,
+      "licenseSpdxId": "MIT",
+      "licenseName": "MIT License",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "topicCodes": [
+        "ai"
+      ],
+      "releasesUrl": "https://github.com/openclaw/openclaw/releases",
+      "updatedAt": "2026-12-26 19:51:08+00",
+      "createdAt": "2025-11-24 10:16:47+00",
+      "pushedAt": "2026-12-26 19:59:28+00",
+      "latestReleaseDate": "2026-12-25 23:17:27+00",
+      "latestReleaseTag": "v2026.12.21",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 3240961,
+      "dailyStars": 39,
+      "trendingScore": 20040.9609375,
+      "popularityScore": 563405.0,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v2026.12.21",
+          "publishedAt": "2026-12-25T23:17:27Z"
+        },
+        "macos": {
+          "tag": "v2026.12.20",
+          "publishedAt": "2026-12-24T13:03:28Z"
+        },
+        "windows": {
+          "tag": "v2026.9.9",
+          "publishedAt": "2026-10-08T10:23:23Z"
+        },
+        "android": {
+          "tag": "v2026.8.2",
+          "publishedAt": "2026-09-01T16:00:56Z"
         }
       },
       "source_host": null,
@@ -2217,9 +2288,9 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/SunshineStream/Sunshine",
-      "stargazersCount": 45486,
-      "forksCount": 2633,
-      "openIssuesCount": 204,
+      "stargazersCount": 45500,
+      "forksCount": 2635,
+      "openIssuesCount": 199,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -2239,12 +2310,12 @@
       "releasesUrl": "https://github.com/SunshineStream/Sunshine/releases",
       "updatedAt": "2026-12-26 02:25:20+00",
       "createdAt": "2021-12-15 23:38:57+00",
-      "pushedAt": "2026-12-26 14:16:43+00",
+      "pushedAt": "2026-12-26 21:21:31+00",
       "latestReleaseDate": "2026-09-15 01:17:17+00",
       "latestReleaseTag": "v2026.914.233613",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 9099806,
+      "downloadCount": 9107393,
       "dailyStars": 62,
       "trendingScore": 511.1099853515625,
       "popularityScore": 50714.0,
@@ -2358,7 +2429,7 @@
       "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Predidit/Kazumi",
-      "stargazersCount": 47046,
+      "stargazersCount": 47058,
       "forksCount": 1636,
       "openIssuesCount": 723,
       "licenseSpdxId": "GPL-3.0",
@@ -2389,7 +2460,7 @@
       "latestReleaseTag": "2.5.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 8391387,
+      "downloadCount": 8395903,
       "dailyStars": 80,
       "trendingScore": null,
       "popularityScore": 25294.0,
@@ -2426,8 +2497,8 @@
       "description": "The universal proxy platform",
       "defaultBranch": "testing",
       "htmlUrl": "https://github.com/SagerNet/sing-box",
-      "stargazersCount": 41319,
-      "forksCount": 5149,
+      "stargazersCount": 41336,
+      "forksCount": 5150,
       "openIssuesCount": 400,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
@@ -2446,7 +2517,7 @@
       "latestReleaseTag": "v1.14.11",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 28400225,
+      "downloadCount": 28441849,
       "dailyStars": 27,
       "trendingScore": null,
       "popularityScore": null,
@@ -2487,8 +2558,8 @@
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/janhq/jan",
-      "stargazersCount": 46892,
-      "forksCount": 3377,
+      "stargazersCount": 46909,
+      "forksCount": 3380,
       "openIssuesCount": 657,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
@@ -2519,7 +2590,7 @@
       "latestReleaseTag": "v0.8.8",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 8300681,
+      "downloadCount": 8320563,
       "dailyStars": 27,
       "trendingScore": 780.9299926757812,
       "popularityScore": 53646.0,
@@ -2618,9 +2689,9 @@
       "description": "The swiss army knife of lossless video/audio editing",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mifi/lossless-cut",
-      "stargazersCount": 47611,
+      "stargazersCount": 47621,
       "forksCount": 2489,
-      "openIssuesCount": 213,
+      "openIssuesCount": 215,
       "licenseSpdxId": "GPL-2.0",
       "licenseName": "GNU General Public License v2.0",
       "license": {
@@ -2651,7 +2722,7 @@
       "latestReleaseTag": "v3.70.2",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 7655804,
+      "downloadCount": 7659460,
       "dailyStars": 51,
       "trendingScore": null,
       "popularityScore": null,
@@ -2749,7 +2820,7 @@
       "htmlUrl": "https://github.com/RSSNext/Folo",
       "stargazersCount": 39572,
       "forksCount": 2172,
-      "openIssuesCount": 118,
+      "openIssuesCount": 116,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -2771,12 +2842,12 @@
       "releasesUrl": "https://github.com/RSSNext/Folo/releases",
       "updatedAt": "2026-11-09 02:09:50+00",
       "createdAt": null,
-      "pushedAt": "2026-12-25 14:36:08+00",
+      "pushedAt": "2026-12-26 13:24:14+00",
       "latestReleaseDate": "2026-12-11 06:36:28+00",
       "latestReleaseTag": "mobile/v0.6.4",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 31403427,
+      "downloadCount": 31406071,
       "dailyStars": 8,
       "trendingScore": null,
       "popularityScore": null,
@@ -2891,9 +2962,9 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hiddify/hiddify-app",
-      "stargazersCount": 35447,
-      "forksCount": 3380,
-      "openIssuesCount": 70,
+      "stargazersCount": 35455,
+      "forksCount": 3382,
+      "openIssuesCount": 66,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -2927,12 +2998,12 @@
       "releasesUrl": "https://github.com/hiddify/hiddify-app/releases",
       "updatedAt": "2026-12-26 02:48:59+00",
       "createdAt": "2023-05-21 11:30:14+00",
-      "pushedAt": "2026-12-25 22:34:39+00",
+      "pushedAt": "2026-12-26 18:43:59+00",
       "latestReleaseDate": "2026-11-19 07:44:59+00",
       "latestReleaseTag": "v5.9.15",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 25622534,
+      "downloadCount": 25632738,
       "dailyStars": 25,
       "trendingScore": null,
       "popularityScore": 33952.0,
@@ -3025,70 +3096,77 @@
       "rating": null
     },
     {
-      "id": 1103012935,
-      "name": "openclaw",
-      "fullName": "openclaw/openclaw",
+      "id": 925270205,
+      "name": "cua",
+      "fullName": "trycua/cua",
       "owner": {
-        "login": "openclaw",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4"
+        "login": "trycua",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191107687?v=4"
       },
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/openclaw/openclaw",
-      "stargazersCount": 396847,
-      "forksCount": 83307,
-      "openIssuesCount": 10336,
+      "htmlUrl": "https://github.com/trycua/cua",
+      "stargazersCount": 37153,
+      "forksCount": 2829,
+      "openIssuesCount": 1059,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
         "spdxId": "MIT",
         "name": "MIT License"
       },
-      "language": "TypeScript",
+      "language": "Rust",
       "topics": [
-        "ai",
-        "assistant",
-        "crustacean",
-        "molty",
-        "openclaw",
-        "own-your-data",
-        "personal"
+        "agent",
+        "ai-agent",
+        "apple",
+        "computer-use",
+        "computer-use-agent",
+        "containerization",
+        "cua",
+        "desktop-automation",
+        "hacktoberfest",
+        "lume",
+        "macos",
+        "manus",
+        "operator",
+        "swift",
+        "virtualization",
+        "virtualization-framework",
+        "windows",
+        "windows-sandbox"
       ],
       "topicCodes": [
         "ai"
       ],
-      "releasesUrl": "https://github.com/openclaw/openclaw/releases",
-      "updatedAt": "2026-12-26 02:55:25+00",
-      "createdAt": "2025-11-24 10:16:47+00",
-      "pushedAt": "2026-12-26 14:47:27+00",
-      "latestReleaseDate": "2026-12-25 23:17:27+00",
-      "latestReleaseTag": "v2026.12.21",
+      "releasesUrl": "https://github.com/trycua/cua/releases",
+      "updatedAt": "2026-12-26 19:42:14+00",
+      "createdAt": "2025-01-31 15:02:49+00",
+      "pushedAt": "2026-12-26 19:57:23+00",
+      "latestReleaseDate": "2026-12-26 05:34:36+00",
+      "latestReleaseTag": "cua-spacesd-v0.23.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 2671490,
-      "dailyStars": 39,
-      "trendingScore": 20040.9609375,
-      "popularityScore": 563405.0,
-      "hasInstallersAndroid": true,
+      "downloadCount": 13950466,
+      "dailyStars": 111,
+      "trendingScore": 1086.7900390625,
+      "popularityScore": 42750.0,
+      "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
       "hasInstallersLinux": true,
       "platformReleases": {
-        "android": {
-          "tag": "v2026.8.2",
-          "publishedAt": "2026-09-01T16:00:56Z"
-        },
         "windows": {
-          "tag": "v2026.9.9",
-          "publishedAt": "2026-10-08T10:23:23Z"
+          "tag": "cua-spacesd-v0.24.1",
+          "publishedAt": "2026-12-26T18:55:14Z"
         },
         "macos": {
-          "tag": "v2026.12.20",
-          "publishedAt": "2026-12-24T13:03:28Z"
+          "tag": "cua-spaces-v0.45.20",
+          "publishedAt": "2026-12-26T19:50:38Z"
         },
         "linux": {
-          "tag": "v2026.12.21",
-          "publishedAt": "2026-12-25T23:17:27Z"
+          "tag": "cua-spaces-v0.45.20",
+          "publishedAt": "2026-12-26T19:50:38Z"
         }
       },
       "source_host": null,
@@ -3106,9 +3184,9 @@
       "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/marktext/marktext",
-      "stargazersCount": 65301,
-      "forksCount": 4861,
-      "openIssuesCount": 452,
+      "stargazersCount": 65319,
+      "forksCount": 4864,
+      "openIssuesCount": 455,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -3141,7 +3219,7 @@
       "latestReleaseTag": "v0.24.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 4159020,
+      "downloadCount": 4163773,
       "dailyStars": 31,
       "trendingScore": 404.20001220703125,
       "popularityScore": 75023.0,
@@ -3233,9 +3311,9 @@
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/team-spotube/spotube",
-      "stargazersCount": 51571,
+      "stargazersCount": 51578,
       "forksCount": 2488,
-      "openIssuesCount": 470,
+      "openIssuesCount": 471,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -3272,7 +3350,7 @@
       "latestReleaseTag": "v6.3.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 5709811,
+      "downloadCount": 5712322,
       "dailyStars": 14,
       "trendingScore": 491.80999755859375,
       "popularityScore": 56530.0,
@@ -3303,77 +3381,67 @@
       "rating": null
     },
     {
-      "id": 925270205,
-      "name": "cua",
-      "fullName": "trycua/cua",
+      "id": 1141782198,
+      "name": "voicebox",
+      "fullName": "jamiepine/voicebox",
       "owner": {
-        "login": "trycua",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/191107687?v=4"
+        "login": "jamiepine",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32987599?v=4"
       },
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/trycua/cua",
-      "stargazersCount": 37104,
-      "forksCount": 2823,
-      "openIssuesCount": 1037,
+      "htmlUrl": "https://github.com/jamiepine/voicebox",
+      "stargazersCount": 63737,
+      "forksCount": 8103,
+      "openIssuesCount": 533,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
         "spdxId": "MIT",
         "name": "MIT License"
       },
-      "language": "Rust",
+      "language": "Python",
       "topics": [
-        "agent",
-        "ai-agent",
-        "apple",
-        "computer-use",
-        "computer-use-agent",
-        "containerization",
-        "cua",
-        "desktop-automation",
-        "hacktoberfest",
-        "lume",
-        "macos",
-        "manus",
-        "operator",
-        "swift",
-        "virtualization",
-        "virtualization-framework",
-        "windows",
-        "windows-sandbox"
+        "ai",
+        "cuda",
+        "mlx",
+        "qwen3-tts",
+        "qwen3-tts-ui",
+        "voice-ai",
+        "voice-clone",
+        "whisper"
       ],
       "topicCodes": [
         "ai"
       ],
-      "releasesUrl": "https://github.com/trycua/cua/releases",
-      "updatedAt": "2026-12-26 02:26:29+00",
-      "createdAt": "2025-01-31 15:02:49+00",
-      "pushedAt": "2026-12-26 02:53:00+00",
-      "latestReleaseDate": "2026-12-26 01:52:32+00",
-      "latestReleaseTag": "cua-spacesd-v0.23.0",
+      "releasesUrl": "https://github.com/jamiepine/voicebox/releases",
+      "updatedAt": "2026-12-26 02:53:01+00",
+      "createdAt": null,
+      "pushedAt": "2026-12-16 05:30:15+00",
+      "latestReleaseDate": "2026-12-11 02:02:08+00",
+      "latestReleaseTag": "v0.7.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 13837089,
-      "dailyStars": 111,
-      "trendingScore": 1086.7900390625,
-      "popularityScore": 42750.0,
+      "downloadCount": 4365501,
+      "dailyStars": 64,
+      "trendingScore": 3822.469970703125,
+      "popularityScore": 79943.0,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "cua-spacesd-v0.24.0",
-          "publishedAt": "2026-12-25T22:13:51Z"
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-11T02:02:08Z"
         },
         "macos": {
-          "tag": "cua-spaces-v0.45.9",
-          "publishedAt": "2026-12-25T16:04:30Z"
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-11T02:02:08Z"
         },
         "linux": {
-          "tag": "cua-spaces-v0.45.9",
-          "publishedAt": "2026-12-25T16:04:30Z"
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-11T02:02:08Z"
         }
       },
       "source_host": null,
@@ -3539,7 +3607,7 @@
       "latestReleaseTag": "v3.12.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 22317178,
+      "downloadCount": 22318533,
       "dailyStars": 6,
       "trendingScore": null,
       "popularityScore": null,
@@ -3566,74 +3634,6 @@
       "rating": null
     },
     {
-      "id": 1141782198,
-      "name": "voicebox",
-      "fullName": "jamiepine/voicebox",
-      "owner": {
-        "login": "jamiepine",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/32987599?v=4"
-      },
-      "description": "The open-source AI voice studio. Clone, dictate, create.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jamiepine/voicebox",
-      "stargazersCount": 63737,
-      "forksCount": 8103,
-      "openIssuesCount": 533,
-      "licenseSpdxId": "MIT",
-      "licenseName": "MIT License",
-      "license": {
-        "spdxId": "MIT",
-        "name": "MIT License"
-      },
-      "language": "Python",
-      "topics": [
-        "ai",
-        "cuda",
-        "mlx",
-        "qwen3-tts",
-        "qwen3-tts-ui",
-        "voice-ai",
-        "voice-clone",
-        "whisper"
-      ],
-      "topicCodes": [
-        "ai"
-      ],
-      "releasesUrl": "https://github.com/jamiepine/voicebox/releases",
-      "updatedAt": "2026-12-26 02:53:01+00",
-      "createdAt": null,
-      "pushedAt": "2026-12-16 05:30:15+00",
-      "latestReleaseDate": "2026-12-11 02:02:08+00",
-      "latestReleaseTag": "v0.7.3",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 4365501,
-      "dailyStars": 64,
-      "trendingScore": 3822.469970703125,
-      "popularityScore": 79943.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v0.7.3",
-          "publishedAt": "2026-12-11T02:02:08Z"
-        },
-        "macos": {
-          "tag": "v0.7.3",
-          "publishedAt": "2026-12-11T02:02:08Z"
-        },
-        "linux": {
-          "tag": "v0.7.3",
-          "publishedAt": "2026-12-11T02:02:08Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 357897199,
       "name": "netbird",
       "fullName": "netbirdio/netbird",
@@ -3644,9 +3644,9 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/netbirdio/netbird",
-      "stargazersCount": 32120,
-      "forksCount": 1972,
-      "openIssuesCount": 813,
+      "stargazersCount": 32131,
+      "forksCount": 1975,
+      "openIssuesCount": 812,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
       "license": {
@@ -3672,12 +3672,12 @@
       "releasesUrl": "https://github.com/netbirdio/netbird/releases",
       "updatedAt": "2026-12-13 02:24:27+00",
       "createdAt": "2021-04-14 12:27:20+00",
-      "pushedAt": "2026-12-26 14:56:58+00",
+      "pushedAt": "2026-12-26 16:29:22+00",
       "latestReleaseDate": "2026-12-24 10:39:13+00",
       "latestReleaseTag": "v0.86.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 13347203,
+      "downloadCount": 13351854,
       "dailyStars": 40,
       "trendingScore": null,
       "popularityScore": null,
@@ -3983,9 +3983,9 @@
       "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Devolutions/UniGetUI",
-      "stargazersCount": 28015,
-      "forksCount": 1040,
-      "openIssuesCount": 310,
+      "stargazersCount": 28020,
+      "forksCount": 1041,
+      "openIssuesCount": 311,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -4016,7 +4016,7 @@
       "latestReleaseTag": "v2027.1.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 21014320,
+      "downloadCount": 21027515,
       "dailyStars": 26,
       "trendingScore": 305.3999938964844,
       "popularityScore": 30081.0,
@@ -4189,9 +4189,9 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/getpaseo/paseo",
-      "stargazersCount": 28952,
-      "forksCount": 3635,
-      "openIssuesCount": 2134,
+      "stargazersCount": 28968,
+      "forksCount": 3637,
+      "openIssuesCount": 2127,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
       "license": {
@@ -4220,14 +4220,14 @@
         "ai"
       ],
       "releasesUrl": "https://github.com/getpaseo/paseo/releases",
-      "updatedAt": "2026-12-26 02:37:32+00",
+      "updatedAt": "2026-12-26 19:23:55+00",
       "createdAt": "2025-10-13 12:27:02+00",
-      "pushedAt": "2026-12-26 13:35:20+00",
+      "pushedAt": "2026-12-26 19:55:05+00",
       "latestReleaseDate": "2026-12-23 01:45:09+00",
       "latestReleaseTag": "v0.22.4",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 28402486,
+      "downloadCount": 28432151,
       "dailyStars": 65,
       "trendingScore": null,
       "popularityScore": null,
@@ -4449,9 +4449,9 @@
       "description": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
       "defaultBranch": "dev-v2",
       "htmlUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
-      "stargazersCount": 25270,
-      "forksCount": 3040,
-      "openIssuesCount": 741,
+      "stargazersCount": 25287,
+      "forksCount": 3042,
+      "openIssuesCount": 742,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -4466,14 +4466,14 @@
       ],
       "topicCodes": [],
       "releasesUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases",
-      "updatedAt": "2026-12-26 02:12:42+00",
+      "updatedAt": "2026-12-26 18:00:58+00",
       "createdAt": "2021-07-09 18:26:38+00",
-      "pushedAt": "2026-12-26 02:28:37+00",
+      "pushedAt": "2026-12-26 19:24:37+00",
       "latestReleaseDate": "2026-12-18 13:59:16+00",
       "latestReleaseTag": "v6.23.5",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 10499141,
+      "downloadCount": 10503778,
       "dailyStars": 15,
       "trendingScore": 269.3299865722656,
       "popularityScore": 31350.0,
@@ -4506,7 +4506,7 @@
       "description": "基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用    -    Browser extension and cross-platform desktop application for translation based on ChatGPT API.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nextai-translator/nextai-translator",
-      "stargazersCount": 25142,
+      "stargazersCount": 25146,
       "forksCount": 1868,
       "openIssuesCount": 541,
       "licenseSpdxId": "AGPL-3.0",
@@ -4536,7 +4536,7 @@
       "latestReleaseTag": "v0.6.86",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 33497489,
+      "downloadCount": 33541484,
       "dailyStars": 4,
       "trendingScore": null,
       "popularityScore": null,
@@ -4640,7 +4640,7 @@
       "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Anjok07/ultimatevocalremovergui",
-      "stargazersCount": 28309,
+      "stargazersCount": 28312,
       "forksCount": 2188,
       "openIssuesCount": 1645,
       "licenseSpdxId": "NOASSERTION",
@@ -4675,7 +4675,7 @@
       "latestReleaseTag": "v6.0.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 7202341,
+      "downloadCount": 7203810,
       "dailyStars": 70,
       "trendingScore": null,
       "popularityScore": null,
@@ -4760,9 +4760,9 @@
       "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jlcodes99/cockpit-tools",
-      "stargazersCount": 22720,
-      "forksCount": 2091,
-      "openIssuesCount": 50,
+      "stargazersCount": 22780,
+      "forksCount": 2100,
+      "openIssuesCount": 71,
       "licenseSpdxId": null,
       "licenseName": null,
       "license": null,
@@ -4786,10 +4786,10 @@
       "createdAt": "2026-01-16 07:09:32+00",
       "pushedAt": "2026-12-25 15:15:17+00",
       "latestReleaseDate": "2026-12-25 14:56:07+00",
-      "latestReleaseTag": "v1.6.8",
+      "latestReleaseTag": "v1.6.9",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 28478222,
+      "downloadCount": 28611463,
       "dailyStars": 92,
       "trendingScore": 1340.550048828125,
       "popularityScore": 26902.0,
@@ -5020,9 +5020,9 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/qier222/YesPlayMusic",
-      "stargazersCount": 34213,
-      "forksCount": 4691,
-      "openIssuesCount": 49,
+      "stargazersCount": 34217,
+      "forksCount": 4692,
+      "openIssuesCount": 50,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -5066,7 +5066,7 @@
       "latestReleaseTag": "v3.2.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 4612318,
+      "downloadCount": 4612679,
       "dailyStars": 19,
       "trendingScore": null,
       "popularityScore": 43192.0,
@@ -5147,66 +5147,6 @@
       "rating": null
     },
     {
-      "id": 1104535633,
-      "name": "Antigravity-Manager",
-      "fullName": "lbjlaq/Antigravity-Manager",
-      "owner": {
-        "login": "lbjlaq",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/22748003?v=4"
-      },
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/lbjlaq/Antigravity-Manager",
-      "stargazersCount": 35888,
-      "forksCount": 3721,
-      "openIssuesCount": 1471,
-      "licenseSpdxId": "NOASSERTION",
-      "licenseName": "Other",
-      "license": {
-        "spdxId": "NOASSERTION",
-        "name": "Other"
-      },
-      "language": "Rust",
-      "topics": [
-        "account-manager",
-        "antigravity"
-      ],
-      "topicCodes": [],
-      "releasesUrl": "https://github.com/lbjlaq/Antigravity-Manager/releases",
-      "updatedAt": "2026-12-26 02:57:15+00",
-      "createdAt": "2025-11-26 10:47:13+00",
-      "pushedAt": "2026-12-25 17:29:33+00",
-      "latestReleaseDate": "2026-12-25 01:49:37+00",
-      "latestReleaseTag": "v5.0.8",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 3673130,
-      "dailyStars": 35,
-      "trendingScore": 1837.6800537109375,
-      "popularityScore": 43330.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "am-v0.0.24",
-          "publishedAt": "2026-12-25T01:49:37Z"
-        },
-        "macos": {
-          "tag": "am-v0.0.24",
-          "publishedAt": "2026-12-25T01:49:37Z"
-        },
-        "linux": {
-          "tag": "am-v0.0.24",
-          "publishedAt": "2026-12-25T01:49:37Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
       "id": 1380117,
       "name": "lantern",
       "fullName": "getlantern/lantern",
@@ -5217,7 +5157,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/getlantern/lantern",
-      "stargazersCount": 17348,
+      "stargazersCount": 17356,
       "forksCount": 11035,
       "openIssuesCount": 30,
       "licenseSpdxId": "GPL-3.0",
@@ -5247,7 +5187,7 @@
       "latestReleaseTag": "v11.0.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 124949453,
+      "downloadCount": 124951013,
       "dailyStars": 19,
       "trendingScore": null,
       "popularityScore": null,
@@ -5271,80 +5211,6 @@
         "linux": {
           "tag": "v11.0.1",
           "publishedAt": "2026-12-17T21:10:11Z"
-        }
-      },
-      "source_host": null,
-      "available_on": [],
-      "rating": null
-    },
-    {
-      "id": 1161163182,
-      "name": "openhuman",
-      "fullName": "tinyhumansai/openhuman",
-      "owner": {
-        "login": "tinyhumansai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/246003628?v=4"
-      },
-      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/tinyhumansai/openhuman",
-      "stargazersCount": 43334,
-      "forksCount": 4247,
-      "openIssuesCount": 327,
-      "licenseSpdxId": "GPL-3.0",
-      "licenseName": "GNU General Public License v3.0",
-      "license": {
-        "spdxId": "GPL-3.0",
-        "name": "GNU General Public License v3.0"
-      },
-      "language": "Rust",
-      "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "ai-assistant",
-        "desktop",
-        "llm",
-        "local-first",
-        "mcp",
-        "personal-ai",
-        "privacy",
-        "rust",
-        "second-brain",
-        "tauri"
-      ],
-      "topicCodes": [
-        "ai",
-        "privacy",
-        "notes"
-      ],
-      "releasesUrl": "https://github.com/tinyhumansai/openhuman/releases",
-      "updatedAt": "2026-12-26 00:53:36+00",
-      "createdAt": "2026-02-18 20:01:27+00",
-      "pushedAt": "2026-12-15 11:30:52+00",
-      "latestReleaseDate": "2026-10-09 05:08:30+00",
-      "latestReleaseTag": "v0.64.15",
-      "releaseRecency": null,
-      "releaseRecencyText": null,
-      "downloadCount": 2931856,
-      "dailyStars": 7,
-      "trendingScore": 2817.739990234375,
-      "popularityScore": 51828.0,
-      "hasInstallersAndroid": false,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "windows": {
-          "tag": "v0.64.15",
-          "publishedAt": "2026-10-09T05:08:30Z"
-        },
-        "macos": {
-          "tag": "v0.64.15",
-          "publishedAt": "2026-10-09T05:08:30Z"
-        },
-        "linux": {
-          "tag": "v0.64.15",
-          "publishedAt": "2026-10-09T05:08:30Z"
         }
       },
       "source_host": null,
@@ -5409,6 +5275,80 @@
         "linux": {
           "tag": "v2.5.4",
           "publishedAt": "2026-12-14T19:49:04Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
+      "id": 1161163182,
+      "name": "openhuman",
+      "fullName": "tinyhumansai/openhuman",
+      "owner": {
+        "login": "tinyhumansai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/246003628?v=4"
+      },
+      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tinyhumansai/openhuman",
+      "stargazersCount": 43343,
+      "forksCount": 4246,
+      "openIssuesCount": 327,
+      "licenseSpdxId": "GPL-3.0",
+      "licenseName": "GNU General Public License v3.0",
+      "license": {
+        "spdxId": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "language": "Rust",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "desktop",
+        "llm",
+        "local-first",
+        "mcp",
+        "personal-ai",
+        "privacy",
+        "rust",
+        "second-brain",
+        "tauri"
+      ],
+      "topicCodes": [
+        "ai",
+        "privacy",
+        "notes"
+      ],
+      "releasesUrl": "https://github.com/tinyhumansai/openhuman/releases",
+      "updatedAt": "2026-12-26 00:53:36+00",
+      "createdAt": "2026-02-18 20:01:27+00",
+      "pushedAt": "2026-12-15 11:30:52+00",
+      "latestReleaseDate": "2026-10-09 05:08:30+00",
+      "latestReleaseTag": "v0.64.15",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 2934380,
+      "dailyStars": 7,
+      "trendingScore": 2817.739990234375,
+      "popularityScore": 51828.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.64.15",
+          "publishedAt": "2026-10-09T05:08:30Z"
+        },
+        "macos": {
+          "tag": "v0.64.15",
+          "publishedAt": "2026-10-09T05:08:30Z"
+        },
+        "linux": {
+          "tag": "v0.64.15",
+          "publishedAt": "2026-10-09T05:08:30Z"
         }
       },
       "source_host": null,
@@ -5485,9 +5425,9 @@
       "description": "Material Design YouTube Music client for Android, iOS and desktop",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MetrolistGroup/Metrolist",
-      "stargazersCount": 16715,
-      "forksCount": 1763,
-      "openIssuesCount": 195,
+      "stargazersCount": 16729,
+      "forksCount": 1766,
+      "openIssuesCount": 205,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -5515,12 +5455,12 @@
       "releasesUrl": "https://github.com/MetrolistGroup/Metrolist/releases",
       "updatedAt": "2026-12-26 02:29:25+00",
       "createdAt": "2023-08-11 12:19:23+00",
-      "pushedAt": "2026-12-26 14:07:59+00",
+      "pushedAt": "2026-12-26 18:48:21+00",
       "latestReleaseDate": "2026-12-26 02:40:36+00",
       "latestReleaseTag": "v14.2.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 11010049,
+      "downloadCount": 11029294,
       "dailyStars": 41,
       "trendingScore": 293.010009765625,
       "popularityScore": 9724.0,
@@ -5563,7 +5503,7 @@
       "htmlUrl": "https://github.com/amnezia-vpn/amnezia-client",
       "stargazersCount": 16648,
       "forksCount": 1415,
-      "openIssuesCount": 1029,
+      "openIssuesCount": 1032,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -5593,7 +5533,7 @@
       "latestReleaseTag": "5.1.1.10",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 13001092,
+      "downloadCount": 13002970,
       "dailyStars": 37,
       "trendingScore": 167.64999389648438,
       "popularityScore": 19465.0,
@@ -5620,6 +5560,66 @@
       "rating": null
     },
     {
+      "id": 1104535633,
+      "name": "Antigravity-Manager",
+      "fullName": "lbjlaq/Antigravity-Manager",
+      "owner": {
+        "login": "lbjlaq",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22748003?v=4"
+      },
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lbjlaq/Antigravity-Manager",
+      "stargazersCount": 35904,
+      "forksCount": 3722,
+      "openIssuesCount": 1471,
+      "licenseSpdxId": "NOASSERTION",
+      "licenseName": "Other",
+      "license": {
+        "spdxId": "NOASSERTION",
+        "name": "Other"
+      },
+      "language": "Rust",
+      "topics": [
+        "account-manager",
+        "antigravity"
+      ],
+      "topicCodes": [],
+      "releasesUrl": "https://github.com/lbjlaq/Antigravity-Manager/releases",
+      "updatedAt": "2026-12-26 02:57:15+00",
+      "createdAt": "2025-11-26 10:47:13+00",
+      "pushedAt": "2026-12-26 17:42:35+00",
+      "latestReleaseDate": "2026-12-25 01:49:37+00",
+      "latestReleaseTag": "am-v0.0.24",
+      "releaseRecency": null,
+      "releaseRecencyText": null,
+      "downloadCount": 3385149,
+      "dailyStars": 35,
+      "trendingScore": 1837.6800537109375,
+      "popularityScore": 43330.0,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "am-v0.0.24",
+          "publishedAt": "2026-12-25T01:49:37Z"
+        },
+        "macos": {
+          "tag": "am-v0.0.24",
+          "publishedAt": "2026-12-25T01:49:37Z"
+        },
+        "linux": {
+          "tag": "am-v0.0.24",
+          "publishedAt": "2026-12-25T01:49:37Z"
+        }
+      },
+      "source_host": null,
+      "available_on": [],
+      "rating": null
+    },
+    {
       "id": 291438522,
       "name": "siyuan",
       "fullName": "siyuan-note/siyuan",
@@ -5630,8 +5630,8 @@
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/siyuan-note/siyuan",
-      "stargazersCount": 47843,
-      "forksCount": 3182,
+      "stargazersCount": 47850,
+      "forksCount": 3184,
       "openIssuesCount": 7,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
@@ -5660,12 +5660,12 @@
       "releasesUrl": "https://github.com/siyuan-note/siyuan/releases",
       "updatedAt": "2026-12-26 02:42:56+00",
       "createdAt": "2020-08-30 09:21:35+00",
-      "pushedAt": "2026-12-26 10:36:48+00",
+      "pushedAt": "2026-12-26 17:40:55+00",
       "latestReleaseDate": "2026-12-24 16:55:38+00",
       "latestReleaseTag": "v3.9.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 2246155,
+      "downloadCount": 2249338,
       "dailyStars": 9,
       "trendingScore": 421.44000244140625,
       "popularityScore": 51314.0,
@@ -5907,9 +5907,9 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "defaultBranch": "release/v3.8.57",
       "htmlUrl": "https://github.com/cheaper-inference/OmniRoute",
-      "stargazersCount": 96586,
-      "forksCount": 15463,
-      "openIssuesCount": 746,
+      "stargazersCount": 96691,
+      "forksCount": 15486,
+      "openIssuesCount": 748,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -5943,14 +5943,14 @@
         "ai"
       ],
       "releasesUrl": "https://github.com/cheaper-inference/OmniRoute/releases",
-      "updatedAt": "2026-12-26 02:54:42+00",
+      "updatedAt": "2026-12-26 19:58:41+00",
       "createdAt": "2026-02-13 12:38:31+00",
-      "pushedAt": "2026-12-26 12:59:11+00",
+      "pushedAt": "2026-12-26 19:51:52+00",
       "latestReleaseDate": "2026-12-24 11:56:13+00",
       "latestReleaseTag": "v3.8.56",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 796630,
+      "downloadCount": 799010,
       "dailyStars": 175,
       "trendingScore": 6124.31982421875,
       "popularityScore": 127355.0,
@@ -6070,7 +6070,7 @@
       "latestReleaseTag": "v1.2.29.3212",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 9027551,
+      "downloadCount": 9038294,
       "dailyStars": 11,
       "trendingScore": null,
       "popularityScore": 13027.0,
@@ -6665,7 +6665,7 @@
       "description": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GopeedLab/gopeed",
-      "stargazersCount": 30525,
+      "stargazersCount": 30531,
       "forksCount": 2002,
       "openIssuesCount": 374,
       "licenseSpdxId": "GPL-3.0",
@@ -6708,7 +6708,7 @@
       "latestReleaseTag": "v2.0.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 3311057,
+      "downloadCount": 3314282,
       "dailyStars": 48,
       "trendingScore": null,
       "popularityScore": null,
@@ -6806,9 +6806,9 @@
       "description": "Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/openchamber/openchamber",
-      "stargazersCount": 14032,
-      "forksCount": 1709,
-      "openIssuesCount": 524,
+      "stargazersCount": 14046,
+      "forksCount": 1714,
+      "openIssuesCount": 562,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -6827,14 +6827,14 @@
         "ai"
       ],
       "releasesUrl": "https://github.com/openchamber/openchamber/releases",
-      "updatedAt": "2026-12-26 01:58:29+00",
+      "updatedAt": "2026-12-26 19:52:36+00",
       "createdAt": "2025-09-11 10:34:59+00",
-      "pushedAt": "2026-12-26 02:37:23+00",
+      "pushedAt": "2026-12-26 19:59:42+00",
       "latestReleaseDate": "2026-12-24 12:31:23+00",
       "latestReleaseTag": "v2.12.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 11885347,
+      "downloadCount": 11906623,
       "dailyStars": 52,
       "trendingScore": null,
       "popularityScore": null,
@@ -7070,9 +7070,9 @@
       "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OrchestratorInc/agent-orchestrator",
-      "stargazersCount": 16201,
-      "forksCount": 2204,
-      "openIssuesCount": 2613,
+      "stargazersCount": 16215,
+      "forksCount": 2212,
+      "openIssuesCount": 2654,
       "licenseSpdxId": "Apache-2.0",
       "licenseName": "Apache License 2.0",
       "license": {
@@ -7104,14 +7104,14 @@
       ],
       "topicCodes": [],
       "releasesUrl": "https://github.com/OrchestratorInc/agent-orchestrator/releases",
-      "updatedAt": "2026-12-26 02:13:33+00",
+      "updatedAt": "2026-12-26 19:19:27+00",
       "createdAt": "2026-02-13 09:52:36+00",
-      "pushedAt": "2026-12-26 02:36:29+00",
+      "pushedAt": "2026-12-26 19:57:25+00",
       "latestReleaseDate": "2026-12-19 14:48:09+00",
       "latestReleaseTag": "v0.16.2",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 6578414,
+      "downloadCount": 6650818,
       "dailyStars": 69,
       "trendingScore": null,
       "popularityScore": null,
@@ -7421,8 +7421,8 @@
       "description": "A Download Manager that speeds up your downloads",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/amir1376/ab-download-manager",
-      "stargazersCount": 20075,
-      "forksCount": 1069,
+      "stargazersCount": 20086,
+      "forksCount": 1068,
       "openIssuesCount": 502,
       "licenseSpdxId": "Apache-2.0",
       "licenseName": "Apache License 2.0",
@@ -7459,7 +7459,7 @@
       "latestReleaseTag": "v1.12.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 4367742,
+      "downloadCount": 4373479,
       "dailyStars": 13,
       "trendingScore": 468.0899963378906,
       "popularityScore": 15962.0,
@@ -7496,9 +7496,9 @@
       "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/readest/readest",
-      "stargazersCount": 27779,
-      "forksCount": 2114,
-      "openIssuesCount": 147,
+      "stargazersCount": 27788,
+      "forksCount": 2118,
+      "openIssuesCount": 109,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -7535,12 +7535,12 @@
       "releasesUrl": "https://github.com/readest/readest/releases",
       "updatedAt": "2026-12-10 19:59:37+00",
       "createdAt": "2024-10-12 23:16:55+00",
-      "pushedAt": "2026-12-26 14:23:09+00",
+      "pushedAt": "2026-12-26 18:48:15+00",
       "latestReleaseDate": "2026-11-26 18:33:38+00",
       "latestReleaseTag": "v0.12.26",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 2296316,
+      "downloadCount": 2297205,
       "dailyStars": 16,
       "trendingScore": null,
       "popularityScore": null,
@@ -7788,9 +7788,9 @@
       "description": "PiliPlus",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus",
-      "stargazersCount": 22732,
-      "forksCount": 1991,
-      "openIssuesCount": 591,
+      "stargazersCount": 22745,
+      "forksCount": 1992,
+      "openIssuesCount": 595,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -7815,7 +7815,7 @@
       "latestReleaseTag": "2.2.2-pre",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 2951414,
+      "downloadCount": 2958476,
       "dailyStars": 45,
       "trendingScore": null,
       "popularityScore": 14631.0,
@@ -7856,8 +7856,8 @@
       "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tw93/Pake",
-      "stargazersCount": 64784,
-      "forksCount": 13194,
+      "stargazersCount": 64789,
+      "forksCount": 13193,
       "openIssuesCount": 2,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
@@ -7893,12 +7893,12 @@
       "releasesUrl": "https://github.com/tw93/Pake/releases",
       "updatedAt": "2026-12-26 02:57:49+00",
       "createdAt": "2022-10-14 09:32:57+00",
-      "pushedAt": "2026-12-26 12:14:31+00",
+      "pushedAt": "2026-12-26 15:44:16+00",
       "latestReleaseDate": "2026-12-20 00:05:58+00",
       "latestReleaseTag": "V3.23.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 697710,
+      "downloadCount": 697818,
       "dailyStars": 36,
       "trendingScore": 884.9099731445312,
       "popularityScore": 91139.0,
@@ -8062,9 +8062,9 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/maxrave-dev/SimpMusic",
-      "stargazersCount": 15193,
-      "forksCount": 930,
-      "openIssuesCount": 512,
+      "stargazersCount": 15213,
+      "forksCount": 932,
+      "openIssuesCount": 516,
       "licenseSpdxId": "GPL-3.0",
       "licenseName": "GNU General Public License v3.0",
       "license": {
@@ -8099,12 +8099,12 @@
       "releasesUrl": "https://github.com/maxrave-dev/SimpMusic/releases",
       "updatedAt": "2026-12-17 02:20:43+00",
       "createdAt": "2023-04-15 04:53:33+00",
-      "pushedAt": "2026-12-26 13:07:18+00",
+      "pushedAt": "2026-12-26 18:06:11+00",
       "latestReleaseDate": "2026-12-19 06:24:45+00",
       "latestReleaseTag": "v2.9.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 4984714,
+      "downloadCount": 4988490,
       "dailyStars": 37,
       "trendingScore": 222.19000244140625,
       "popularityScore": 9598.0,
@@ -8145,9 +8145,9 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mudler/LocalAI",
-      "stargazersCount": 51153,
+      "stargazersCount": 51155,
       "forksCount": 4745,
-      "openIssuesCount": 308,
+      "openIssuesCount": 312,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
       "license": {
@@ -8180,12 +8180,12 @@
       "releasesUrl": "https://github.com/mudler/LocalAI/releases",
       "updatedAt": "2026-12-25 22:15:41+00",
       "createdAt": "2023-03-18 22:58:02+00",
-      "pushedAt": "2026-12-26 10:52:47+00",
+      "pushedAt": "2026-12-26 16:41:50+00",
       "latestReleaseDate": "2026-12-23 17:11:33+00",
       "latestReleaseTag": "v5.3.1",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 895672,
+      "downloadCount": 903111,
       "dailyStars": 22,
       "trendingScore": 748.3400268554688,
       "popularityScore": 60633.0,
@@ -8302,9 +8302,9 @@
       "description": "Build your personal knowledge base with Trilium Notes",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TriliumNext/Trilium",
-      "stargazersCount": 39679,
+      "stargazersCount": 39686,
       "forksCount": 2709,
-      "openIssuesCount": 592,
+      "openIssuesCount": 594,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -8340,12 +8340,12 @@
       "releasesUrl": "https://github.com/TriliumNext/Trilium/releases",
       "updatedAt": "2026-12-26 02:15:43+00",
       "createdAt": "2017-05-23 00:30:20+00",
-      "pushedAt": "2026-12-26 08:41:11+00",
+      "pushedAt": "2026-12-26 16:27:10+00",
       "latestReleaseDate": "2026-12-25 19:27:08+00",
       "latestReleaseTag": "v0.109.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 1189074,
+      "downloadCount": 1189586,
       "dailyStars": 10,
       "trendingScore": null,
       "popularityScore": null,
@@ -8386,7 +8386,7 @@
       "description": "一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/algerkong/AlgerMusicPlayer",
-      "stargazersCount": 18526,
+      "stargazersCount": 18531,
       "forksCount": 1532,
       "openIssuesCount": 128,
       "licenseSpdxId": "MIT",
@@ -8412,7 +8412,7 @@
       "latestReleaseTag": "v5.1.0",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 3566163,
+      "downloadCount": 3567410,
       "dailyStars": 17,
       "trendingScore": null,
       "popularityScore": null,
@@ -8727,8 +8727,8 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/zhouxiaoka/autoclip",
-      "stargazersCount": 25163,
-      "forksCount": 3096,
+      "stargazersCount": 25182,
+      "forksCount": 3098,
       "openIssuesCount": 15,
       "licenseSpdxId": "MIT",
       "licenseName": "MIT License",
@@ -8767,12 +8767,12 @@
       "releasesUrl": "https://github.com/zhouxiaoka/autoclip/releases",
       "updatedAt": "2026-12-22 02:24:47+00",
       "createdAt": null,
-      "pushedAt": "2026-12-26 11:30:59+00",
+      "pushedAt": "2026-12-26 15:38:52+00",
       "latestReleaseDate": "2026-12-25 19:24:55+00",
       "latestReleaseTag": "v1.8.3",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 2190628,
+      "downloadCount": 2198863,
       "dailyStars": 65,
       "trendingScore": null,
       "popularityScore": null,
@@ -9309,9 +9309,9 @@
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "defaultBranch": "canary",
       "htmlUrl": "https://github.com/lobehub/lobehub",
-      "stargazersCount": 86924,
-      "forksCount": 16501,
-      "openIssuesCount": 1461,
+      "stargazersCount": 86948,
+      "forksCount": 16505,
+      "openIssuesCount": 1479,
       "licenseSpdxId": "NOASSERTION",
       "licenseName": "Other",
       "license": {
@@ -9335,14 +9335,14 @@
         "ai"
       ],
       "releasesUrl": "https://github.com/lobehub/lobehub/releases",
-      "updatedAt": "2026-12-26 02:36:53+00",
+      "updatedAt": "2026-12-26 19:26:47+00",
       "createdAt": "2023-05-21 07:19:12+00",
-      "pushedAt": "2026-12-26 02:57:01+00",
-      "latestReleaseDate": "2026-12-20 04:00:55+00",
+      "pushedAt": "2026-12-26 19:23:47+00",
+      "latestReleaseDate": "2026-12-26 04:31:02+00",
       "latestReleaseTag": "v2.3.11",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 341448,
+      "downloadCount": 342217,
       "dailyStars": 25,
       "trendingScore": 1323.030029296875,
       "popularityScore": 119926.0,
@@ -9352,16 +9352,16 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v2.3.11",
-          "publishedAt": "2026-12-20T04:00:55Z"
+          "tag": "v2.3.12",
+          "publishedAt": "2026-12-26T04:31:02Z"
         },
         "macos": {
-          "tag": "v2.3.11",
-          "publishedAt": "2026-12-20T04:00:55Z"
+          "tag": "v2.3.12",
+          "publishedAt": "2026-12-26T04:31:02Z"
         },
         "linux": {
-          "tag": "v2.3.11",
-          "publishedAt": "2026-12-20T04:00:55Z"
+          "tag": "v2.3.12",
+          "publishedAt": "2026-12-26T04:31:02Z"
         }
       },
       "source_host": null,
@@ -9840,9 +9840,9 @@
       "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chthollyphile/folia-major",
-      "stargazersCount": 14952,
-      "forksCount": 1575,
-      "openIssuesCount": 165,
+      "stargazersCount": 14981,
+      "forksCount": 1579,
+      "openIssuesCount": 161,
       "licenseSpdxId": "AGPL-3.0",
       "licenseName": "GNU Affero General Public License v3.0",
       "license": {
@@ -9868,12 +9868,12 @@
       "releasesUrl": "https://github.com/chthollyphile/folia-major/releases",
       "updatedAt": "2026-12-26 01:37:32+00",
       "createdAt": null,
-      "pushedAt": "2026-12-26 08:44:32+00",
-      "latestReleaseDate": "2026-12-14 02:33:55+00",
-      "latestReleaseTag": "v0.8.4",
+      "pushedAt": "2026-12-26 18:52:33+00",
+      "latestReleaseDate": "2026-12-26 18:52:34+00",
+      "latestReleaseTag": "v0.8.6",
       "releaseRecency": null,
       "releaseRecencyText": null,
-      "downloadCount": 3810270,
+      "downloadCount": 3829044,
       "dailyStars": 40,
       "trendingScore": null,
       "popularityScore": null,
@@ -9883,16 +9883,16 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "v0.8.4",
-          "publishedAt": "2026-12-14T02:33:55Z"
+          "tag": "v0.8.6",
+          "publishedAt": "2026-12-26T18:52:34Z"
         },
         "macos": {
-          "tag": "v0.8.4",
-          "publishedAt": "2026-12-14T02:33:55Z"
+          "tag": "v0.8.6",
+          "publishedAt": "2026-12-26T18:52:34Z"
         },
         "linux": {
-          "tag": "v0.8.4",
-          "publishedAt": "2026-12-14T02:33:55Z"
+          "tag": "v0.8.6",
+          "publishedAt": "2026-12-26T18:52:34Z"
         }
       },
       "source_host": null,
