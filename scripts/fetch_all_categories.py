@@ -256,35 +256,42 @@ class PackageChecks:
     """What the backend found inside ZIP and MSIX release files (table windows_package_checks).
 
     The fetcher never opens a file. It reads the stored verdicts and queues the
-    files it meets for the first time; the backend opens those, so they count
-    from the next run on.
+    files that have none; the backend opens those, so they count from the next
+    run on.
     """
 
-    def __init__(self, verdicts: dict[int, Optional[str]]):
-        self.verdicts = verdicts  # asset id -> "app" / "cli" / "none", None while queued
+    def __init__(self, verdicts: dict[int, str]):
+        # asset id -> "app" / "cli" / "none", None once queued in this run
+        self.verdicts = verdicts
         self.unqueued: list[dict] = []
 
     def find(self, stable_releases: list[dict]) -> tuple[Optional[dict], bool]:
         """The newest release that holds a Windows program (backend WindowsPackage shape), and
         whether that is settled: False while the newest files are still queued and nothing older passed."""
-        is_settled = True
-        is_newest = True
-        for release in stable_releases:
-            if is_stale(release, stable_releases[0]):
-                continue
-            files = self._files_to_open(release)
-            if not files:
-                continue
-            if is_newest:
-                self._queue_unknown(files)
-                is_settled = all(self.verdicts[f["id"]] is not None for f in files)
-                is_newest = False
-            verdicts = [self.verdicts.get(f["id"]) for f in files]
-            kind = "app" if "app" in verdicts else "cli" if "cli" in verdicts else None
+        candidates = [
+            (release, files)
+            for release in stable_releases
+            if not is_stale(release, stable_releases[0]) and (files := self._files_to_open(release))
+        ]
+        if not candidates:
+            return None, True
+
+        newest_files = candidates[0][1]
+        self._queue_unknown(newest_files)
+        for release, files in candidates:
+            kind = self._kind_of([self.verdicts.get(f["id"]) for f in files])
             if kind:
                 package = {"kind": kind, "tag": release.get("tag_name"), "publishedAt": release.get("published_at")}
                 return package, True
-        return None, is_settled
+        return None, all(self.verdicts[f["id"]] is not None for f in newest_files)
+
+    @staticmethod
+    def _kind_of(verdicts: list[Optional[str]]) -> Optional[str]:
+        """None in the list is a file nobody has opened. It may hold the window app, so a
+        command-line tool next to it does not decide yet."""
+        if "app" in verdicts:
+            return "app"
+        return "cli" if "cli" in verdicts and None not in verdicts else None
 
     @staticmethod
     def _files_to_open(release: dict) -> list[dict]:
@@ -747,7 +754,8 @@ async def verify_installers(
     async def check_one(candidate: RepoCandidate):
         info = await client.get_latest_stable_release(candidate.owner_login, candidate.name)
         platform_release = info.platform_releases.get(platform)
-        # Command-line tools stay out of the lists; search still finds them.
+        # Command-line tools stay out of the Windows lists. A repo that ships
+        # nothing else is left to the backend's live search.
         if platform == "windows" and info.windows_package and info.windows_package["kind"] == "app":
             platform_release = info.windows_package
         if not info.has_release or platform_release is None:
@@ -1284,7 +1292,8 @@ async def process_topics(client: GitHubClient, timestamp: str):
                 client, candidates, platform, topic_name, budget,
             )
 
-            if len(repos) == 0:
+            fetched = len(repos_with_installer(platform, repos))
+            if fetched == 0:
                 existing = _load_existing_count(f"topics/{topic_name}", platform)
                 results_summary[topic_name][platform] = existing
                 print(f"  ⚠ 0 repos fetched — skipping save (existing cache: {existing} repos)")
@@ -1292,11 +1301,11 @@ async def process_topics(client: GitHubClient, timestamp: str):
 
             # Lower threshold for topics — even 5 repos is useful
             min_threshold = 5
-            if len(repos) < min_threshold:
+            if fetched < min_threshold:
                 existing = _load_existing_count(f"topics/{topic_name}", platform)
                 if existing >= min_threshold:
                     results_summary[topic_name][platform] = existing
-                    print(f"  ⚠ Only {len(repos)} repos fetched but cache has {existing} — keeping cached data")
+                    print(f"  ⚠ Only {fetched} repos fetched but cache has {existing} — keeping cached data")
                     continue
 
             save_data(f"topics/{topic_name}", platform, repos, timestamp)
@@ -1380,14 +1389,18 @@ def _load_existing_count(category: str, platform: str) -> int:
         return 0
 
 
-def save_data(category: str, platform: str, repos: list[dict], timestamp: str):
-    # App versions that cannot save a ZIP read these files, so only repos with a
-    # real installer go in.
-    installable = [
+def repos_with_installer(platform: str, repos: list[dict]) -> list[dict]:
+    """What the JSON files list, and what their size limits count. App versions that cannot
+    save a ZIP read them, so repos with only a ZIP or MSIX go to Postgres alone."""
+    return [
         {k: v for k, v in repo.items() if k != "windowsPackage"}
         for repo in repos
         if platform != "windows" or repo["hasInstallersWindows"]
     ]
+
+
+def save_data(category: str, platform: str, repos: list[dict], timestamp: str):
+    installable = repos_with_installer(platform, repos)
     out = {
         "category": category,
         "platform": platform,
@@ -1426,17 +1439,18 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
         repos = await fetch_fn(client, platform, budget)
 
         # Never save 0 repos — preserve whatever exists in cache
-        if len(repos) == 0:
+        fetched = len(repos_with_installer(platform, repos))
+        if fetched == 0:
             existing = _load_existing_count(category, platform)
             print(f"  ⚠ 0 repos fetched — skipping save (existing cache: {existing} repos)")
             return True
 
         # Don't overwrite good cached data with poor results
         min_threshold = 10 if category == "new-releases" else 30
-        if len(repos) < min_threshold:
+        if fetched < min_threshold:
             existing = _load_existing_count(category, platform)
             if existing >= min_threshold:
-                print(f"  ⚠ Only {len(repos)} repos fetched but cache has {existing} — keeping cached data")
+                print(f"  ⚠ Only {fetched} repos fetched but cache has {existing} — keeping cached data")
                 return True
 
         save_data(category, platform, repos, timestamp)

@@ -89,7 +89,7 @@ ZIPPED_RELEASES = [
     _zip_release("v2", 5, _zip_asset(102, "zipped-win64.zip"), _zip_asset(112, "zipped.dmg")),
 ]
 # 103 is new, so v2 still stands for the repo.
-KNOWN_VERDICTS = [(102, "app"), (104, "cli"), (105, "none"), (106, None)]
+KNOWN_VERDICTS = [(102, "app"), (104, "cli"), (105, "none")]
 
 REPO_ROW = {
     "id": 1,
@@ -251,6 +251,9 @@ def check_windows_packages(fac):
     assert find(_zip_release("v1", 1, cli))[0]["kind"] == "cli"
     assert find(_zip_release("v1", 1, nothing)) == (None, True)
     assert find(_zip_release("v1", 1, queued)) == (None, False)
+    # The unread file may hold the window app.
+    assert find(_zip_release("v1", 1, cli, queued)) == (None, False)
+    assert find(_zip_release("v2", 1, cli, queued), _zip_release("v1", 2, app))[0]["tag"] == "v1"
     assert find(_zip_release("v2", 1), _zip_release("v1", 900, app)) == (None, True), "a year-old build counted"
 
 
@@ -298,6 +301,11 @@ def main():
         assert rows[1]["windows_package"] is None and rows[1]["windows_package_settled"], rows[1]
         listed = {params[0] for sql, params in sql_log if "INTO repo_categories" in sql and params[2] == "windows"}
         assert listed == {1, 2}, listed
+        with open(os.path.join(fac.CACHE_DIR, "trending", "windows.json"), encoding="utf-8") as f:
+            assert [r["id"] for r in json.load(f)["repositories"]] == [1], "a ZIP-only repo went into the JSON"
+        zipped = {"id": 2, "hasInstallersWindows": False, "windowsPackage": {"kind": "app"}}
+        assert fac.repos_with_installer("windows", [zipped]) == []
+        assert fac.repos_with_installer("macos", [zipped]) == [{"id": 2, "hasInstallersWindows": False}]
         for platform, ids in (("windows", [1]), ("macos", [1, 2])):
             with open(os.path.join(fac.CACHE_DIR, "trending", f"{platform}.json"), encoding="utf-8") as f:
                 repos = json.load(f)["repositories"]

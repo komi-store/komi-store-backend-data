@@ -61,18 +61,19 @@ def save_to_postgres(category: str, platform: str, repos: list[dict]):
         conn.close()
 
 
-def load_package_checks() -> Optional[dict[int, Optional[str]]]:
-    """Verdict per release file the backend was asked to open, None while it is queued.
+def load_package_checks() -> Optional[dict[int, str]]:
+    """Verdict per release file the backend has opened.
 
     Returns None without a database or when the read fails: the run then leaves
     every repo's windows_package as it is.
     """
-    conn = _get_connection()
-    if conn is None:
-        return None
+    conn = None
     try:
+        conn = _get_connection()
+        if conn is None:
+            return None
         with conn.cursor() as cur:
-            cur.execute("SELECT asset_id, verdict FROM windows_package_checks")
+            cur.execute("SELECT asset_id, verdict FROM windows_package_checks WHERE verdict IS NOT NULL")
             checks = dict(cur.fetchall())
         print(f"  ✓ Windows packages: {len(checks)} files known")
         return checks
@@ -80,28 +81,35 @@ def load_package_checks() -> Optional[dict[int, Optional[str]]]:
         print(f"  ✗ Windows packages could not be read: {e}", file=sys.stderr)
         return None
     finally:
-        conn.close()
+        if conn is not None:
+            conn.close()
 
 
 def queue_package_checks(assets: list[dict]):
-    """Ask the backend's WindowsPackageWorker to open these release files (GitHub asset objects)."""
-    conn = _get_connection()
-    if conn is None:
-        return
+    """Ask the backend's WindowsPackageWorker to open these release files (GitHub asset objects).
+
+    A file it gave up on, say because GitHub was unreachable, gets new attempts.
+    """
+    conn = None
     try:
+        conn = _get_connection()
+        if conn is None:
+            return
         with conn:
             with conn.cursor() as cur:
                 for asset in assets:
                     cur.execute(
                         "INSERT INTO windows_package_checks (asset_id, name, url, size) VALUES (%s, %s, %s, %s) "
-                        "ON CONFLICT DO NOTHING",
+                        "ON CONFLICT (asset_id) DO UPDATE SET name = EXCLUDED.name, url = EXCLUDED.url, attempts = 0 "
+                        "WHERE windows_package_checks.verdict IS NULL",
                         (asset["id"], asset["name"], asset["browser_download_url"], asset["size"])
                     )
-        print(f"  ✓ Windows packages: {len(assets)} new files queued")
+        print(f"  ✓ Windows packages: {len(assets)} files queued")
     except Exception as e:
         print(f"  ✗ Windows packages could not be queued: {e}", file=sys.stderr)
     finally:
-        conn.close()
+        if conn is not None:
+            conn.close()
 
 
 def _upsert_repo(cur, repo: dict, platform: str):
