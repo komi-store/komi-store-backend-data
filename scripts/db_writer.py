@@ -12,6 +12,7 @@ Usage from fetch_all_categories.py:
 import json
 import os
 import sys
+from typing import Optional
 
 try:
     import psycopg2
@@ -60,6 +61,49 @@ def save_to_postgres(category: str, platform: str, repos: list[dict]):
         conn.close()
 
 
+def load_package_checks() -> Optional[dict[int, Optional[str]]]:
+    """Verdict per release file the backend was asked to open, None while it is queued.
+
+    Returns None without a database or when the read fails: the run then leaves
+    every repo's windows_package as it is.
+    """
+    conn = _get_connection()
+    if conn is None:
+        return None
+    try:
+        with conn.cursor() as cur:
+            cur.execute("SELECT asset_id, verdict FROM windows_package_checks")
+            checks = dict(cur.fetchall())
+        print(f"  ✓ Windows packages: {len(checks)} files known")
+        return checks
+    except Exception as e:
+        print(f"  ✗ Windows packages could not be read: {e}", file=sys.stderr)
+        return None
+    finally:
+        conn.close()
+
+
+def queue_package_checks(assets: list[dict]):
+    """Ask the backend's WindowsPackageWorker to open these release files (GitHub asset objects)."""
+    conn = _get_connection()
+    if conn is None:
+        return
+    try:
+        with conn:
+            with conn.cursor() as cur:
+                for asset in assets:
+                    cur.execute(
+                        "INSERT INTO windows_package_checks (asset_id, name, url, size) VALUES (%s, %s, %s, %s) "
+                        "ON CONFLICT DO NOTHING",
+                        (asset["id"], asset["name"], asset["browser_download_url"], asset["size"])
+                    )
+        print(f"  ✓ Windows packages: {len(assets)} new files queued")
+    except Exception as e:
+        print(f"  ✗ Windows packages could not be queued: {e}", file=sys.stderr)
+    finally:
+        conn.close()
+
+
 def _upsert_repo(cur, repo: dict, platform: str):
     """UPSERT a single repo into the repos table."""
     owner = repo.get("owner", {})
@@ -82,14 +126,14 @@ def _upsert_repo(cur, repo: dict, platform: str):
             default_branch, html_url, stars, forks, open_issues, language,
             topics, latest_release_date, latest_release_tag,
             has_installers_android, has_installers_windows,
-            has_installers_macos, has_installers_linux, platform_releases,
+            has_installers_macos, has_installers_linux, platform_releases, windows_package,
             download_count, archived, trending_score, popularity_score,
             created_at_gh, updated_at_gh, pushed_at_gh, indexed_at
         ) VALUES (
             %(id)s, %(full_name)s, %(owner)s, %(name)s, %(avatar)s, %(description)s,
             %(default_branch)s, %(html_url)s, %(stars)s, %(forks)s, %(open_issues)s, %(language)s,
             %(topics)s, %(release_date)s, NULL,
-            %(android)s, %(windows)s, %(macos)s, %(linux)s, %(platform_releases)s,
+            %(android)s, %(windows)s, %(macos)s, %(linux)s, %(platform_releases)s, %(windows_package)s,
             %(download_count)s, %(archived)s, %(trending_score)s, %(popularity_score)s,
             %(created_at)s, %(updated_at)s, %(pushed_at)s, NOW()
         )
@@ -118,6 +162,8 @@ def _upsert_repo(cur, repo: dict, platform: str):
             has_installers_macos = EXCLUDED.has_installers_macos,
             has_installers_linux = EXCLUDED.has_installers_linux,
             platform_releases = COALESCE(EXCLUDED.platform_releases, repos.platform_releases),
+            windows_package = CASE WHEN %(windows_package_settled)s THEN EXCLUDED.windows_package
+                                   ELSE repos.windows_package END,
             download_count = GREATEST(EXCLUDED.download_count, repos.download_count)
     """, {
         "id": repo_id,
@@ -141,6 +187,8 @@ def _upsert_repo(cur, repo: dict, platform: str):
         "macos": platform_flags["has_installers_macos"],
         "linux": platform_flags["has_installers_linux"],
         "platform_releases": json.dumps(repo["platformReleases"]) if repo.get("platformReleases") else None,
+        "windows_package": json.dumps(repo["windowsPackage"]) if repo.get("windowsPackage") else None,
+        "windows_package_settled": "windowsPackage" in repo,
         "trending_score": repo.get("trendingScore"),
         "popularity_score": repo.get("popularityScore"),
         "created_at": repo.get("createdAt"),

@@ -70,6 +70,27 @@ RELEASES = [
     },
 ]
 
+# No .exe or .msi: Windows support depends on what the backend found in the ZIPs.
+ZIPPED_ITEM = {**SEARCH_ITEM, "id": 2, "name": "zipped", "full_name": "octo/zipped"}
+
+
+def _zip_asset(asset_id, name):
+    return {"id": asset_id, "name": name, "size": 1000, "download_count": 1,
+            "browser_download_url": f"https://github.com/octo/zipped/releases/download/v/{name}"}
+
+
+def _zip_release(tag, age_days, *assets):
+    return {"tag_name": tag, "draft": False, "prerelease": False,
+            "published_at": _iso(NOW - timedelta(days=age_days)), "assets": list(assets)}
+
+
+ZIPPED_RELEASES = [
+    _zip_release("v3", 1, _zip_asset(103, "zipped-win64.zip")),
+    _zip_release("v2", 5, _zip_asset(102, "zipped-win64.zip"), _zip_asset(112, "zipped.dmg")),
+]
+# 103 is new, so v2 still stands for the repo.
+KNOWN_VERDICTS = [(102, "app"), (104, "cli"), (105, "none"), (106, None)]
+
 REPO_ROW = {
     "id": 1,
     "full_name": "octo/app",
@@ -91,6 +112,7 @@ REPO_ROW = {
     "has_installers_macos": True,
     "has_installers_linux": True,
     "platform_releases": json.dumps({"android": {"tag": "v2", "publishedAt": _iso(NOW)}}),
+    "windows_package": json.dumps({"kind": "app", "tag": "v2", "publishedAt": _iso(NOW)}),
     "trending_score": 1.0,
     "popularity_score": 2,
     "search_score": 3.0,
@@ -99,9 +121,11 @@ REPO_ROW = {
 
 def canned_body(url):
     if "/search/" in url:
-        return {"total_count": 1, "items": [SEARCH_ITEM]}
+        return {"total_count": 2, "items": [SEARCH_ITEM, ZIPPED_ITEM]}
     if url.endswith("/rate_limit"):
         return {"resources": {"core": {"remaining": 5000, "limit": 5000}, "search": {"remaining": 30, "limit": 30}}}
+    if "/octo/zipped/releases" in url:
+        return ZIPPED_RELEASES
     if "/releases" in url:
         return RELEASES
     if "/v1/feed" in url:
@@ -162,9 +186,11 @@ class FakeCursor:
         self.log = log
 
     def execute(self, sql, params=None):
-        self.log.append(sql)
+        self.log.append((sql, params))
 
     def fetchall(self):
+        if "windows_package_checks" in self.log[-1][0]:
+            return KNOWN_VERDICTS
         return [dict(REPO_ROW)]
 
     def __enter__(self):
@@ -192,6 +218,40 @@ class FakeConnection:
 
     def __exit__(self, *exc):
         return False
+
+
+def check_windows_packages(fac):
+    # Same cases as the backend's AssetPlatformTest.
+    ranks = {
+        "App_1.0_x64.msix": 0,
+        "App.msixbundle": 0,
+        "ropy-windows-x86_64.zip": 1,
+        "App-win64.ZIP": 1,
+        "tool_1.2_win_arm64.zip": 1,
+        "snapshot_2026-09-01_12-00.zip": 2,
+        "Release.zip": 2,
+        "app-linux-x64.zip": None,
+        "app-darwin-arm64.zip": None,
+        "App-macOS.zip": None,
+        "app-android.zip": None,
+        "source.zip": None,
+        "app-windows-symbols.zip": None,
+        "App-win64.7z": None,
+        "setup.exe": None,
+        "app.appx": None,
+    }
+    for name, rank in ranks.items():
+        assert fac.windows_package_rank(name) == rank, name
+
+    def find(*releases):
+        return fac.PackageChecks(dict(KNOWN_VERDICTS)).find(list(releases))
+
+    app, cli, nothing, queued = (_zip_asset(i, f"tool-{i}-win64.zip") for i in (102, 104, 105, 106))
+    assert find(_zip_release("v1", 1, cli, app))[0]["kind"] == "app"
+    assert find(_zip_release("v1", 1, cli))[0]["kind"] == "cli"
+    assert find(_zip_release("v1", 1, nothing)) == (None, True)
+    assert find(_zip_release("v1", 1, queued)) == (None, False)
+    assert find(_zip_release("v2", 1), _zip_release("v1", 900, app)) == (None, True), "a year-old build counted"
 
 
 def main():
@@ -229,7 +289,21 @@ def main():
         with open(os.path.join(fac.CACHE_DIR, "new-releases", "linux.json"), encoding="utf-8") as f:
             repo = json.load(f)["repositories"][0]
         assert sorted(repo["platformReleases"]) == ["android", "linux", "macos", "windows"], repo
-        assert any("repo_daily_snapshot" in sql for sql in sql_log), "daily snapshot was not written"
+        assert any("repo_daily_snapshot" in sql for sql, _ in sql_log), "daily snapshot was not written"
+
+        queued = [params[0] for sql, params in sql_log if "INSERT INTO windows_package_checks" in sql]
+        assert queued == [103], queued
+        rows = {params["id"]: params for sql, params in sql_log if "INSERT INTO repos (" in sql}
+        assert json.loads(rows[2]["windows_package"])["tag"] == "v2", rows[2]
+        assert rows[1]["windows_package"] is None and rows[1]["windows_package_settled"], rows[1]
+        listed = {params[0] for sql, params in sql_log if "INTO repo_categories" in sql and params[2] == "windows"}
+        assert listed == {1, 2}, listed
+        for platform, ids in (("windows", [1]), ("macos", [1, 2])):
+            with open(os.path.join(fac.CACHE_DIR, "trending", f"{platform}.json"), encoding="utf-8") as f:
+                repos = json.load(f)["repositories"]
+            assert sorted(r["id"] for r in repos) == ids, "an app version that cannot save a ZIP would see it"
+            assert not any("windowsPackage" in r for r in repos)
+        check_windows_packages(fac)
         print(f"fetch_all_categories: {len(written)} cache files, {len(sql_log)} SQL statements")
 
         feed = importlib.import_module("fetch_feed_cache")
