@@ -1292,7 +1292,18 @@ def save_data(category: str, platform: str, repos: list[dict], timestamp: str):
 
     # Write to Postgres (if DATABASE_URL is set)
     if save_to_postgres is not None:
-        save_to_postgres(category, platform, repos)
+        if not save_to_postgres(category, platform, repos):
+            unsaved_lists.append(f"{category}/{platform}")
+
+
+# "category/platform" of every list Postgres kept in its old state during this run.
+unsaved_lists: list[str] = []
+
+
+def print_unsaved_lists(prefix: str = ""):
+    names = [name for name in unsaved_lists if name.startswith(prefix)]
+    if names:
+        print(f"  ✗ NOT SAVED to Postgres, old content kept ({len(names)}): {', '.join(names)}")
 
 
 # ─── Main orchestrator ─────────────────────────────────────────────────────────
@@ -1345,6 +1356,9 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
         budget = max((client._rate_remaining - RATE_LIMIT_FLOOR) // platforms_remaining, 100)
 
         await process_platform(p, budget)
+
+    # The 3-hourly run on the VPS calls this function directly and never reaches main's summary.
+    print_unsaved_lists(f"{category}/")
 
 
 async def main():
@@ -1487,6 +1501,7 @@ async def main():
     print(f"✓ DONE in {elapsed:.0f}s ({elapsed/60:.1f} min)")
     print(f"  Total API requests across all tokens: {total_requests}")
     print(f"  Total release cache entries: {total_cache_entries}")
+    print_unsaved_lists()
     print(f"{'='*70}")
 
 
