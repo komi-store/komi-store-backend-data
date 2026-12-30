@@ -12,14 +12,17 @@ Usage from fetch_all_categories.py:
 import json
 import os
 import sys
+import urllib.request
 
 try:
     import psycopg2
+    import psycopg2.errors
     import psycopg2.extras
 except ImportError:
     psycopg2 = None
 
 DATABASE_URL = os.environ.get("DATABASE_URL")
+BACKEND = "https://api.github-store.org"
 
 
 def _get_connection():
@@ -32,32 +35,45 @@ def _get_connection():
     return psycopg2.connect(DATABASE_URL)
 
 
-def save_to_postgres(category: str, platform: str, repos: list[dict]):
-    """UPSERT repos into Postgres and update category/topic rankings."""
+def save_to_postgres(category: str, platform: str, repos: list[dict]) -> bool:
+    """UPSERT repos into Postgres and update category/topic rankings.
+
+    Returns False when the save failed and the list keeps its old content.
+    """
     conn = _get_connection()
     if conn is None:
-        return
+        return True
 
+    names_taken = []
     try:
         with conn:
             with conn.cursor() as cur:
-                # Upsert each repo
+                saved = []
                 for repo in repos:
-                    _upsert_repo(cur, repo, platform)
+                    if _upsert_unless_name_taken(cur, repo, platform):
+                        saved.append(repo)
+                    else:
+                        names_taken.append(repo["fullName"])
+                if not saved:
+                    raise RuntimeError("no repo could be saved")
 
                 # Update category or topic rankings
                 if category in ("trending", "new-releases", "most-popular"):
-                    _update_categories(cur, category, platform, repos)
+                    _update_categories(cur, category, platform, saved)
                 else:
                     # Topic bucket (privacy, media, etc.) — strip "topics/" prefix
                     bucket = category.removeprefix("topics/")
-                    _update_topic_bucket(cur, bucket, platform, repos)
+                    _update_topic_bucket(cur, bucket, platform, saved)
 
-        print(f"  ✓ Postgres: upserted {len(repos)} repos for {category}/{platform}")
+        print(f"  ✓ Postgres: upserted {len(saved)} repos for {category}/{platform}")
+        return True
     except Exception as e:
-        print(f"  ✗ Postgres error: {e}", file=sys.stderr)
+        print(f"  ✗ Postgres error, {category}/{platform} not saved: {e}", file=sys.stderr)
+        return False
     finally:
         conn.close()
+        for full_name in names_taken:
+            _request_repair(full_name)
 
 
 def _upsert_repo(cur, repo: dict, platform: str):
@@ -147,6 +163,52 @@ def _upsert_repo(cur, repo: dict, platform: str):
         "updated_at": repo.get("updatedAt"),
         "pushed_at": repo.get("pushedAt") or None,
     })
+
+
+def _upsert_unless_name_taken(cur, repo: dict, platform: str) -> bool:
+    """Upsert, or return False when the repo's name is stored under another GitHub id.
+
+    That happens when a repo was deleted and recreated, or renamed and its old
+    name reused. The savepoint keeps the rest of the list. The rows stay as they
+    are: only the backend asks GitHub which of them is outdated.
+    """
+    cur.execute("SAVEPOINT repo")
+    try:
+        _upsert_repo(cur, repo, platform)
+    except psycopg2.errors.UniqueViolation as e:
+        if e.diag.constraint_name != "repos_full_name_key":
+            raise
+        cur.execute("ROLLBACK TO SAVEPOINT repo")
+        cur.execute("SELECT id FROM repos WHERE full_name = %s", (repo["fullName"],))
+        row = cur.fetchone()  # None if the backend repaired the name just now
+        print(f"  ⚠ Postgres: left out {repo['fullName']} (id {repo['id']}), "
+              f"its name is stored under id {row[0] if row else 'unknown'}")
+        return False
+    cur.execute("RELEASE SAVEPOINT repo")
+    return True
+
+
+_repairs_requested: set[str] = set()
+
+
+def _request_repair(full_name: str):
+    """Have the backend refresh the repo, which repairs a name stored under an outdated id.
+
+    Once per run and name; the repo is back in its lists the next time they are saved.
+    """
+    if full_name in _repairs_requested:
+        return
+    _repairs_requested.add(full_name)
+    req = urllib.request.Request(
+        f"{BACKEND}/v1/repo/{full_name}/refresh",
+        method="POST",
+        headers={"User-Agent": "komi-store-fetcher/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30):
+            print(f"  ✓ Asked the backend to repair {full_name}")
+    except Exception as e:
+        print(f"  ✗ Backend could not repair {full_name}: {e}", file=sys.stderr)
 
 
 def save_daily_snapshot():
