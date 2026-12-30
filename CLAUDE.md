@@ -95,6 +95,12 @@ Each platform has: topics, installer file extensions, scoring keywords (high/med
 - **Never overwrites good data with poor results** — if fetch returns fewer than threshold but cache has more, cache is kept
 - `FORCE_REFRESH` env var bypasses cache loading entirely
 
+### Saving to Postgres
+
+- `save_to_postgres` writes one list (its repos and their ranking) in one transaction, with a savepoint per repo
+- `repos.full_name` is unique but rows are keyed by GitHub id, so a recreated or renamed repo can meet its own name under another id. That repo is left out of the ranking and logged with both ids. `db_writer` never deletes or renames the stored row; it calls the backend's `POST /v1/repo/{owner}/{name}/refresh`, which asks GitHub and repairs it
+- Any other error rolls the whole list back, and so does a list without a single saved repo. Those lists are printed as `NOT SAVED to Postgres` after each category and at the end of the run
+
 ### Fork Inclusion
 
 All search queries include `fork:true` to discover forked repositories with platform installers.
