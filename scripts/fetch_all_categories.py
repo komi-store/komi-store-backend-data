@@ -309,6 +309,14 @@ class PackageChecks:
 package_checks: Optional[PackageChecks] = None
 
 
+def load_known_packages():
+    global package_checks
+    if package_checks is None and load_package_checks is not None:
+        verdicts = load_package_checks()
+        if verdicts is not None:
+            package_checks = PackageChecks(verdicts)
+
+
 # ─── Data classes ──────────────────────────────────────────────────────────────
 
 
@@ -1433,6 +1441,7 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
     print(f"# CATEGORY: {category.upper()}")
     print(f"{'#'*70}")
 
+    load_known_packages()
     num_platforms = len(PLATFORMS)
 
     async def process_platform(platform: str, budget: int):
@@ -1476,7 +1485,9 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
 
         await process_platform(p, budget)
 
-    # The 3-hourly run on the VPS calls this function directly and never reaches main's summary.
+    # The 3-hourly run on the VPS calls this function directly and never reaches main.
+    if package_checks is not None:
+        package_checks.flush()
     print_unsaved_lists(f"{category}/")
 
 
@@ -1485,11 +1496,6 @@ async def main():
     start = time.time()
     total_requests = 0
     total_cache_entries = 0
-
-    global package_checks
-    verdicts = load_package_checks() if load_package_checks is not None else None
-    if verdicts is not None:
-        package_checks = PackageChecks(verdicts)
 
     categories = [
         ("trending", fetch_trending),
@@ -1532,8 +1538,6 @@ async def main():
                     print(f"WARNING: Low rate limit for {cat_name}!", file=sys.stderr)
 
             await process_category(client, cat_name, cat_fn, timestamp)
-            if package_checks is not None:
-                package_checks.flush()
 
             total_requests += client._request_count
             total_cache_entries += len(client.release_cache)

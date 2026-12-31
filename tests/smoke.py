@@ -432,6 +432,23 @@ def check_windows_packages(fac):
     assert find(_zip_release("v2", 1), _zip_release("v1", 900, app)) == (None, True), "a year-old build counted"
 
 
+def check_three_hourly_run(fac, sql_log):
+    # /opt/fetcher/run_new_releases.sh calls process_category in a process of its own, without main.
+    async def run():
+        async with fac.GitHubClient("dummy") as client:
+            await fac.process_category(client, "new-releases", fac.fetch_new_releases, _iso(NOW))
+
+    fac.package_checks = None
+    start = len(sql_log)
+    with contextlib.redirect_stdout(io.StringIO()):
+        asyncio.run(run())
+    log = sql_log[start:]
+    listed = {params[0] for sql, params in log if "INTO repo_categories" in sql and params[2] == "windows"}
+    assert listed == {1, 2}, listed
+    queued = [params[0] for sql, params in log if "INSERT INTO windows_package_checks" in sql]
+    assert queued == [103], queued
+
+
 def main():
     sql_log = []
     urls = []
@@ -487,6 +504,7 @@ def main():
             assert sorted(r["id"] for r in repos) == ids, "an app version that cannot save a ZIP would see it"
             assert not any("windowsPackage" in r for r in repos)
         check_windows_packages(fac)
+        check_three_hourly_run(fac, sql_log)
         print(f"fetch_all_categories: {len(written)} cache files, {len(sql_log)} SQL statements")
 
         check_unsaved_repos(fac, urls)
