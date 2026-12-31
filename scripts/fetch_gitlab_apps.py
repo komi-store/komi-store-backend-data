@@ -3,12 +3,13 @@ Look up the apps named in gitlab-apps.txt on GitLab and publish them as
 cached-data/gitlab/<platform>.json, in the same shape as the other categories.
 
 GitLab's API terms rule out collecting projects in bulk, so this never searches:
-it asks only for the listed projects, 50 per request, without a token.
+it asks only for the listed projects, a few requests a run, without a token.
 
     python scripts/fetch_gitlab_apps.py           # write the files, warn about broken lines
     python scripts/fetch_gitlab_apps.py --check   # write nothing, fail on a broken line
 """
 
+import http.client
 import json
 import os
 import re
@@ -25,11 +26,11 @@ LIST_FILE = os.path.join(REPO_ROOT, "gitlab-apps.txt")
 OUT_DIR = os.path.join(REPO_ROOT, "cached-data", "gitlab")
 
 GITLAB = "https://gitlab.com"
-PATHS_PER_REQUEST = 50  # GitLab's limit for a lookup by path
+PATHS_PER_REQUEST = 15  # more would make the answers too big, with 50 releases each
 TIMEOUT_S = 60
 ATTEMPTS = 3
 RETRY_WAIT_S = 20
-MAX_MISSING_SHARE = 0.2
+MAX_BROKEN_SHARE = 0.2
 
 QUERY = """
 query($paths: [String!]) {
@@ -40,7 +41,7 @@ query($paths: [String!]) {
       languages { name }
       repository { rootRef }
       namespace { avatarUrl }
-      releases(first: 10, sort: RELEASED_AT_DESC) {
+      releases(first: 50, sort: RELEASED_AT_DESC) {
         nodes {
           tagName releasedAt upcomingRelease description
           assets { links(first: 100) { nodes { name url directAssetUrl } } }
@@ -53,16 +54,21 @@ query($paths: [String!]) {
 
 # Many projects only link their files in the release text: [App.apk](/uploads/<hash>/App.apk).
 # A file on another site may be anything, such as a runtime the app needs, so only GitLab's own count.
-TEXT_LINK_RE = re.compile(r"""(?:https://gitlab\.com|(?<=[("'<]))/[^\s<>"')]+""")
+TEXT_LINK_RE = re.compile(r"""(?:https://gitlab\.com|(?<=[("'<]))/(?!/)[^\s<>"')]+""")
 # These addresses end in a file name but open a web page about the file.
-WEB_PAGE_RE = re.compile(r"/-/(?:blob|jobs/\d+/artifacts/file)/")
+WEB_PAGE_RE = re.compile(r"/-/(?:blob|jobs/(?:\d+/artifacts|artifacts/[^/]+)/file)/")
 
 
 def read_list():
-    """The listed (path, note) pairs, a line being `owner/name  # note`."""
+    """The listed (path, platforms, note) entries. Platforms are only named when the others' files aren't the app."""
+    apps = []
     with open(LIST_FILE, encoding="utf-8") as f:
-        lines = [line.partition("#") for line in f]
-    return [(path.strip(), note.strip()) for path, _, note in lines if path.strip()]
+        for line in f:
+            entry, _, note = line.partition("#")
+            if entry.strip():
+                path, *platforms = entry.split()
+                apps.append((path, platforms, note.strip()))
+    return apps
 
 
 def fetch_projects(paths):
@@ -73,10 +79,11 @@ def fetch_projects(paths):
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
                 answer = json.loads(resp.read().decode("utf-8"))
-            if answer.get("errors"):
-                raise ValueError(answer["errors"])
-            return answer["data"]["projects"]["nodes"]
-        except (OSError, ValueError) as e:
+            projects = (answer.get("data") or {}).get("projects")
+            if answer.get("errors") or not projects:
+                raise ValueError(answer.get("errors") or "empty answer")
+            return projects["nodes"]
+        except (OSError, ValueError, http.client.HTTPException) as e:
             if attempt == ATTEMPTS:
                 raise
             print(f"GitLab did not answer ({e}), trying again in {RETRY_WAIT_S}s")
@@ -102,7 +109,7 @@ def file_names(release):
     return names + [urllib.parse.unquote(urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]) for url in urls]
 
 
-def to_summary(project, note=""):
+def to_summary(project, platforms=(), note=""):
     releases = [
         {
             "tag": release["tagName"],
@@ -112,7 +119,11 @@ def to_summary(project, note=""):
         for release in (project["releases"] or {"nodes": []})["nodes"]
         if release["releasedAt"] and not release["upcomingRelease"]
     ]
-    available = platform_availability(releases)
+    available = {
+        platform: release
+        for platform, release in platform_availability(releases).items()
+        if not platforms or platform in platforms
+    }
     if not available:
         return None
     gitlab_id = int(project["id"].rsplit("/", 1)[-1])
@@ -159,21 +170,27 @@ def save(platform, repos):
 
 def main(check_only=False):
     listed = read_list()
-    paths = [path for path, _ in listed]
-    notes = dict(listed)
-    problems = [f"{path} is listed twice" for path in sorted({p for p in paths if paths.count(p) > 1})]
     projects = {}
-    for start in range(0, len(paths), PATHS_PER_REQUEST):
-        for project in fetch_projects(paths[start:start + PATHS_PER_REQUEST]):
-            projects[project["fullPath"]] = project
+    for start in range(0, len(listed), PATHS_PER_REQUEST):
+        for project in fetch_projects([path for path, _, _ in listed[start:start + PATHS_PER_REQUEST]]):
+            projects[project["fullPath"].lower()] = project
 
-    missing = [path for path in paths if path not in projects]
-    problems += [f"{path} is not on GitLab under this exact name (moved, deleted or private)" for path in missing]
+    problems = []
     repos = []
-    for path, project in projects.items():
-        repo = to_summary(project, notes[path])
+    seen = set()
+    for path, platforms, note in listed:
+        key = path.lower()  # GitLab ignores case too
+        if key in seen:
+            problems.append(f"{path} is listed twice")
+            continue
+        seen.add(key)
+        if key not in projects:
+            problems.append(f"{path} is not on GitLab (moved, deleted or private)")
+            continue
+        repo = to_summary(projects[key], platforms, note)
         if not repo:
-            problems.append(f"{path} has no release with an app file for Android, Windows, macOS or Linux")
+            wanted = platforms or ["Android", "Windows", "macOS or Linux"]
+            problems.append(f"{path} has no release with an app file for {', '.join(wanted)}")
             continue
         repos.append(repo)
         if not repo["description"]:
@@ -181,11 +198,11 @@ def main(check_only=False):
 
     for problem in problems:
         print(f"::{'error' if check_only else 'warning'} file=gitlab-apps.txt::{problem}")
-    print(f"{len(paths)} listed, {len(repos)} usable")
+    print(f"{len(seen)} listed, {len(repos)} usable")
     if check_only:
         return 1 if problems else 0
-    if len(missing) > len(paths) * MAX_MISSING_SHARE:
-        print("Too many apps are missing at once, keeping the old files", file=sys.stderr)
+    if len(repos) < len(seen) * (1 - MAX_BROKEN_SHARE):
+        print("Too many apps are broken at once, keeping the old files", file=sys.stderr)
         return 1
 
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -198,6 +215,6 @@ def main(check_only=False):
 if __name__ == "__main__":
     try:
         sys.exit(main(check_only="--check" in sys.argv[1:]))
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, http.client.HTTPException) as error:
         print(f"GitLab lookup failed, keeping the old files: {error}", file=sys.stderr)
         sys.exit(1)

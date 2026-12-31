@@ -1,7 +1,9 @@
 # Apps on gitlab.com that Komi Store offers, one project path per line.
 # To suggest one, add its line in alphabetical order and open a pull request;
 # README.md says which apps fit. The text after a # says what the app is, and
-# stands in for the description when the project has none on GitLab.
+# stands in for the description when the project has none on GitLab. When a
+# project also ships files that aren't the app, name the app's platforms after
+# the path (android, windows, macos, linux).
 
 agosto182/p2play                                                 # PeerTube video client for Android
 ArkHost/HelixNotes                                               # Local Markdown notes app for desktop and Android
@@ -77,7 +79,7 @@ sotilrac/foggy-maps                                              # Map that reve
 squad-lab/qimchi                                                 # Plotting app for scientific measurement data
 srkovnar/mediadatefix                                            # Repairs photo dates so galleries sort correctly
 stormking/resticguigx                                            # Desktop backup app powered by restic
-storyteller-platform/storyteller                                 # Reader for ebooks with synced audiobook narration
+storyteller-platform/storyteller android                         # Reader for ebooks with synced audiobook narration
 sunilpaulmathew/ashell                                           # Run ADB commands on the phone through Shizuku
 symbolical/symbolical                                            # Calculation worksheet with units and 2D formulas
 tessera-foss/tessera                                             # Android launcher with live tiles

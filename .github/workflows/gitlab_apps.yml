@@ -59,6 +59,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
+          ref: main
           persist-credentials: false
 
       - name: Set up Python
@@ -80,4 +81,9 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add cached-data/gitlab/
           git commit -m "gitlab apps: refresh ($(date -u +%Y-%m-%dT%H:%MZ))"
-          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}"
+          # The other workflows commit to main too, so a push can lose the race.
+          for _ in 1 2 3; do
+            git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1

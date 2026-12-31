@@ -110,12 +110,14 @@ JOB = "https://gitlab.com/octo/app/-/jobs/1/artifacts"
 GITLAB_PROJECTS = [
     gitlab_project("octo/tools/app", [
         gitlab_release("v3", -9, [("app.dmg", "https://example.test/app.dmg")], is_upcoming=True),
-        gitlab_release("v2", 1, [("Windows setup", f"{JOB}/raw/setup%20v2.exe")], "[Get it](/uploads/0a/app.apk)"),
+        gitlab_release("v2", 1, [("Windows setup", f"{JOB}/raw/setup%20v2.exe")],
+                       "[Get it](/uploads/0a/app.apk) (//[abc)"),
     ]),
     # A page about a file, an Alpine package and a runtime on another site are not the app's files.
     gitlab_project("octo/pages", [
         gitlab_release("v1", 1, [("app.apk", f"{JOB}/file/app.apk"), ("app_linux_amd64.apk", f"{JOB}/raw/a")],
-                       "Needs https://example.test/runtime.exe"),
+                       "Needs https://example.test/runtime.exe "
+                       "https://gitlab.com/octo/pages/-/jobs/artifacts/v1/file/app.exe?job=b"),
     ]),
 ]
 
@@ -298,25 +300,31 @@ def check_gitlab_apps(gitlab, tmp):
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
             return gitlab.main(check_only=check_only), out.getvalue()
 
-    good = ["octo/tools/app  # A test app", "octo/pages"]
-    code, out = run(good, check_only=True)
-    assert code == 1 and "octo/pages has no release with an app file" in out, out
-    assert not os.path.exists(gitlab.OUT_DIR), "--check must not write"
-
-    code, out = run([*good, "octo/gone"])
-    assert code == 1 and "octo/gone is not on GitLab" in out, "a third of the list missing keeps the old files"
+    code, out = run(["octo/tools/app", "octo/pages  # x", "octo/gone  # x", "Octo/tools/app  # x"], check_only=True)
+    assert code == 1, out
+    for problem in (
+        "octo/tools/app has no description",
+        "octo/pages has no release with an app file",
+        "octo/gone is not on GitLab",
+        "Octo/tools/app is listed twice",
+    ):
+        assert problem in out, out
+    code, out = run(["octo/tools/app  # A test app", "octo/pages  # x"])
+    assert code == 1, "half of the list is broken, the old files stay"
     assert not os.path.exists(gitlab.OUT_DIR)
 
-    code, out = run(good)
-    assert code == 0 and "octo/tools/app has no description" not in out, out
-    published = {}
-    for platform in ("android", "windows", "macos", "linux"):
-        with open(os.path.join(gitlab.OUT_DIR, f"{platform}.json"), encoding="utf-8") as f:
-            published[platform] = json.load(f)["repositories"]
-    assert {p: [r["fullName"] for r in repos] for p, repos in published.items()} == {
-        "android": ["octo/tools/app"], "windows": ["octo/tools/app"], "macos": [], "linux": [],
-    }, published
-    app = published["android"][0]
+    def published():
+        result = {}
+        for platform in ("android", "windows", "macos", "linux"):
+            with open(os.path.join(gitlab.OUT_DIR, f"{platform}.json"), encoding="utf-8") as f:
+                result[platform] = json.load(f)["repositories"]
+        return result
+
+    code, out = run(["octo/tools/app android  # A test app"])
+    assert code == 0 and [p for p, repos in published().items() if repos] == ["android"], out
+    code, out = run(["Octo/Tools/app  # A test app"])
+    assert code == 0 and [p for p, repos in published().items() if repos] == ["android", "windows"], out
+    app = published()["android"][0]
     assert app["owner"] == {"login": "octo/tools", "avatarUrl": ""} and app["name"] == "app", app
     assert app["description"] == "A test app", app
     # What RepoIdCodec.encode("gitlab.com", 6922885) gives in the app.

@@ -177,11 +177,11 @@ Each `{platform}.json`:
 
 ## GitLab Apps
 
-- Only named projects are looked up, 50 per GraphQL request and without a token. Don't add a search or a crawl: GitLab's API terms don't allow collecting projects in bulk
+- Only named projects are looked up, 15 per GraphQL request and without a token. Don't add a search or a crawl: GitLab's API terms don't allow collecting projects in bulk
 - `id` is negative, the app's own id for repos outside GitHub (`RepoIdCodec.encode` in komi-store). It needs 63 bits, so JavaScript can't read it exactly
-- The same installer rules as for GitHub apply (`platform_availability`). GitLab has no pre-release flag and no download counts, so every release counts and `downloadCount` is 0
-- Links that end in a file name but open a web page (`/-/blob/`, `/artifacts/file/`) don't count, and links in the release text count only when GitLab hosts the file
-- A project that moved, vanished or stopped shipping files drops out of the JSON with a warning in the run. When more than a fifth of the list is missing at once, the old files stay
+- The same installer rules as for GitHub apply (`platform_availability`), over the 50 newest releases. GitLab has no pre-release flag and no download counts, so every release counts and `downloadCount` is 0
+- Links that end in a file name but open a web page (`/-/blob/`, `/file/` addresses of job artifacts) don't count, and links in the release text count only when GitLab hosts the file
+- A project that moved, vanished or stopped shipping files drops out of the JSON with a warning in the run. When more than a fifth of the list is broken at once, the old files stay
 
 ## Development Notes
 
