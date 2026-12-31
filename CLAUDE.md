@@ -9,14 +9,18 @@ Automated GitHub repository discovery tool. Fetches and categorizes open-source 
 ```
 scripts/
   fetch_all_categories.py   — Main fetcher (async Python, aiohttp)
+  fetch_gitlab_apps.py      — Looks up the apps in gitlab-apps.txt (stdlib + the installer rules above)
   validate_releases.py      — Release date validator (sync, requests)
   requirements.txt          — Python deps: requests, aiohttp
+gitlab-apps.txt             — Hand-kept list of GitLab apps, one project path per line
 cached-data/
+  gitlab/{platform}.json
   trending/{platform}.json
   new-releases/{platform}.json
   most-popular/{platform}.json
 .github/workflows/
   fetch_all_categories_workflow.yml — Daily cron (2am UTC) + manual dispatch
+  gitlab_apps.yml           — Daily cron (05:40 UTC), on list changes, and a check on PRs
 ```
 
 ## How It Works
@@ -102,6 +106,12 @@ Each platform has: topics, installer file extensions, scoring keywords (high/med
 - **Never overwrites good data with poor results** — if fetch returns fewer than threshold but cache has more, cache is kept
 - `FORCE_REFRESH` env var bypasses cache loading entirely
 
+### Saving to Postgres
+
+- `save_to_postgres` writes one list (its repos and their ranking) in one transaction, with a savepoint per repo
+- `repos.full_name` is unique but rows are keyed by GitHub id, so a recreated or renamed repo can meet its own name under another id. That repo is left out of the ranking and logged with both ids. `db_writer` never deletes or renames the stored row; it calls the backend's `POST /v1/repo/{owner}/{name}/refresh`, which asks GitHub and repairs it
+- Any other error rolls the whole list back, and so does a list without a single saved repo. Those lists are printed as `NOT SAVED to Postgres` after each category and at the end of the run
+
 ### Fork Inclusion
 
 All search queries include `fork:true` to discover forked repositories with platform installers.
@@ -171,6 +181,14 @@ Each `{platform}.json`:
 - `force_refresh` (boolean) — Skip all caches when triggered manually
 
 **Timeout:** 45 minutes
+
+## GitLab Apps
+
+- Only named projects are looked up, 15 per GraphQL request and without a token. Don't add a search or a crawl: GitLab's API terms don't allow collecting projects in bulk
+- `id` is negative, the app's own id for repos outside GitHub (`RepoIdCodec.encode` in komi-store). It needs 63 bits, so JavaScript can't read it exactly
+- The same installer rules as for GitHub apply (`platform_availability`), over the 50 newest releases. GitLab has no pre-release flag and no download counts, so every release counts and `downloadCount` is 0
+- Links that end in a file name but open a web page (`/-/blob/`, `/file/` addresses of job artifacts) don't count, and links in the release text count only when GitLab hosts the file
+- A project that moved, vanished or stopped shipping files drops out of the JSON with a warning in the run. When more than a fifth of the list is broken at once, the old files stay
 
 ## Development Notes
 

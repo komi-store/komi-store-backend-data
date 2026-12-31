@@ -21,6 +21,22 @@ Each category is fetched across 4 platforms:
 | **macOS** | `.dmg`, `.pkg` | Swift, Objective-C |
 | **Linux** | `.AppImage`, `.deb`, `.rpm`, `.pkg.tar.zst` | C++, Rust, C |
 
+## GitLab Apps
+
+`gitlab-apps.txt` is a hand-kept list of apps on gitlab.com. Once a day, and whenever the list changes on `main`, the `GitLab Apps` workflow looks up exactly these projects and writes `cached-data/gitlab/{platform}.json`. It never searches GitLab, because GitLab's API terms don't allow collecting projects in bulk.
+
+To suggest an app, add a line with its path (`owner/name`, with all groups) and a few words about it to `gitlab-apps.txt` in a pull request. An app fits when:
+
+- it is an open source app that people install and use, not a library or a server
+- its newest releases link an `.apk`, `.exe`, `.msi`, `.dmg`, `.pkg`, `.AppImage`, `.deb`, `.rpm` or `.pkg.tar.zst` file, or have one uploaded in the release text
+- it doesn't also publish its releases on GitHub, where the main fetcher finds it already
+
+The pull request check names every line that doesn't work. If one of them isn't yours, the project has moved or is gone: please remove that line too.
+
+```bash
+python scripts/fetch_gitlab_apps.py --check   # check the list, write nothing
+```
+
 ## Requirements
 
 - Python 3.11+
@@ -169,11 +185,14 @@ If the workflow fails, it automatically creates a GitHub issue labeled `automati
 ```
 scripts/
   fetch_all_categories.py   -- Main fetcher (async Python, aiohttp)
+  fetch_gitlab_apps.py      -- Looks up the apps in gitlab-apps.txt
   validate_releases.py      -- Release date validation tool
   requirements.txt          -- Python dependencies
+gitlab-apps.txt             -- Hand-kept list of GitLab apps
 cached-data/                -- Output JSON files (committed by CI)
 .github/workflows/
   fetch_all_categories_workflow.yml  -- Daily cron + manual dispatch
+  gitlab_apps.yml                    -- Daily refresh, and the check on pull requests
 ```
 
 ## License
