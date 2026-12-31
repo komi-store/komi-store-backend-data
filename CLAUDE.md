@@ -9,14 +9,18 @@ Automated GitHub repository discovery tool. Fetches and categorizes open-source 
 ```
 scripts/
   fetch_all_categories.py   — Main fetcher (async Python, aiohttp)
+  fetch_gitlab_apps.py      — Looks up the apps in gitlab-apps.txt (stdlib + the installer rules above)
   validate_releases.py      — Release date validator (sync, requests)
   requirements.txt          — Python deps: requests, aiohttp
+gitlab-apps.txt             — Hand-kept list of GitLab apps, one project path per line
 cached-data/
+  gitlab/{platform}.json
   trending/{platform}.json
   new-releases/{platform}.json
   most-popular/{platform}.json
 .github/workflows/
   fetch_all_categories_workflow.yml — Daily cron (2am UTC) + manual dispatch
+  gitlab_apps.yml           — Daily cron (05:40 UTC), on list changes, and a check on PRs
 ```
 
 ## How It Works
@@ -170,6 +174,14 @@ Each `{platform}.json`:
 - `force_refresh` (boolean) — Skip all caches when triggered manually
 
 **Timeout:** 45 minutes
+
+## GitLab Apps
+
+- Only named projects are looked up, 15 per GraphQL request and without a token. Don't add a search or a crawl: GitLab's API terms don't allow collecting projects in bulk
+- `id` is negative, the app's own id for repos outside GitHub (`RepoIdCodec.encode` in komi-store). It needs 63 bits, so JavaScript can't read it exactly
+- The same installer rules as for GitHub apply (`platform_availability`), over the 50 newest releases. GitLab has no pre-release flag and no download counts, so every release counts and `downloadCount` is 0
+- Links that end in a file name but open a web page (`/-/blob/`, `/file/` addresses of job artifacts) don't count, and links in the release text count only when GitLab hosts the file
+- A project that moved, vanished or stopped shipping files drops out of the JSON with a warning in the run. When more than a fifth of the list is broken at once, the old files stay
 
 ## Development Notes
 
