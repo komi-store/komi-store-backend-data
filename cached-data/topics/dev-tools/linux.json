@@ -1,8 +1,8 @@
 {
   "category": "topics/dev-tools",
   "platform": "linux",
-  "lastUpdated": "2026-12-30T09:11:46.044239Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-31T09:11:44.497227Z",
+  "totalCount": 9,
   "repositories": [
     {
       "id": 663900193,
@@ -15,8 +15,8 @@
       "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sxyazi/yazi",
-      "stargazersCount": 44392,
-      "forksCount": 1100,
+      "stargazersCount": 44414,
+      "forksCount": 1098,
       "language": "Rust",
       "topics": [
         "android",
@@ -40,11 +40,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/sxyazi/yazi/releases{/id}",
-      "updatedAt": "2026-12-30T09:50:21Z",
+      "updatedAt": "2026-12-31T09:11:30Z",
       "createdAt": "2023-07-08T11:45:55Z",
-      "pushedAt": "2026-12-29T15:56:16Z",
-      "downloadCount": 943554,
-      "openIssuesCount": 56,
+      "pushedAt": "2026-12-31T08:09:06Z",
+      "downloadCount": 946842,
+      "openIssuesCount": 55,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -57,8 +57,8 @@
         }
       },
       "latestReleaseDate": "2026-09-01T08:52:30Z",
-      "releaseRecency": 120,
-      "releaseRecencyText": "Released 120 days ago"
+      "releaseRecency": 121,
+      "releaseRecencyText": "Released 121 days ago"
     },
     {
       "id": 56899284,
@@ -71,7 +71,7 @@
       "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/Kong/insomnia",
-      "stargazersCount": 40241,
+      "stargazersCount": 40243,
       "forksCount": 2398,
       "language": "TypeScript",
       "topics": [
@@ -87,10 +87,10 @@
         "websockets"
       ],
       "releasesUrl": "https://api.github.com/repos/Kong/insomnia/releases{/id}",
-      "updatedAt": "2026-12-30T09:54:34Z",
+      "updatedAt": "2026-12-31T07:40:51Z",
       "createdAt": "2016-04-23T03:54:26Z",
-      "pushedAt": "2026-12-30T09:21:50Z",
-      "downloadCount": 48860962,
+      "pushedAt": "2026-12-31T06:54:52Z",
+      "downloadCount": 145934120,
       "openIssuesCount": 951,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -112,8 +112,112 @@
         }
       },
       "latestReleaseDate": "2026-11-25T08:35:45Z",
-      "releaseRecency": 35,
-      "releaseRecencyText": "Released 35 days ago"
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago"
+    },
+    {
+      "id": 120568143,
+      "name": "wezterm",
+      "fullName": "wezterm/wezterm",
+      "owner": {
+        "login": "wezterm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/198158019?v=4"
+      },
+      "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/wezterm/wezterm",
+      "stargazersCount": 30182,
+      "forksCount": 2063,
+      "language": "Rust",
+      "topics": [
+        "rust",
+        "serial",
+        "serial-port",
+        "terminal",
+        "terminal-emulator",
+        "terminal-emulators"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wezterm/wezterm/releases{/id}",
+      "updatedAt": "2026-12-31T08:41:52Z",
+      "createdAt": "2018-02-07T05:35:46Z",
+      "pushedAt": "2026-12-28T05:11:57Z",
+      "downloadCount": 1795454,
+      "openIssuesCount": 2095,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "20240203-110809-5046fc22",
+          "publishedAt": "2024-02-03T18:32:26Z"
+        },
+        "linux": {
+          "tag": "20240203-110809-5046fc22",
+          "publishedAt": "2024-02-03T18:32:26Z"
+        },
+        "android": {
+          "tag": "20230408-112425-69ae8472",
+          "publishedAt": "2023-04-08T19:34:28Z"
+        }
+      },
+      "latestReleaseDate": "2024-02-03T18:32:26Z",
+      "releaseRecency": 1061,
+      "releaseRecencyText": "Released 1061 days ago"
+    },
+    {
+      "id": 501045649,
+      "name": "waveterm",
+      "fullName": "wavetermdev/waveterm",
+      "owner": {
+        "login": "wavetermdev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/120279640?v=4"
+      },
+      "description": "An open-source, AI-integrated, cross-platform terminal for seamless workflows",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/wavetermdev/waveterm",
+      "stargazersCount": 22892,
+      "forksCount": 1213,
+      "language": "Go",
+      "topics": [
+        "command-line",
+        "developer-tools",
+        "linux",
+        "macos",
+        "productivity",
+        "terminal",
+        "terminal-emulators",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wavetermdev/waveterm/releases{/id}",
+      "updatedAt": "2026-12-31T08:31:30Z",
+      "createdAt": "2022-06-08T00:26:00Z",
+      "pushedAt": "2026-12-23T21:16:15Z",
+      "downloadCount": 144274,
+      "openIssuesCount": 615,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.14.5",
+          "publishedAt": "2026-04-16T16:01:54Z"
+        },
+        "macos": {
+          "tag": "v0.14.5",
+          "publishedAt": "2026-04-16T16:01:54Z"
+        },
+        "linux": {
+          "tag": "v0.14.5",
+          "publishedAt": "2026-04-16T16:01:54Z"
+        }
+      },
+      "latestReleaseDate": "2026-04-16T16:01:54Z",
+      "releaseRecency": 258,
+      "releaseRecencyText": "Released 258 days ago"
     },
     {
       "id": 849406496,
@@ -126,8 +230,8 @@
       "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "stargazersCount": 35235,
-      "forksCount": 5038,
+      "stargazersCount": 35265,
+      "forksCount": 5042,
       "language": "C++",
       "topics": [
         "agent",
@@ -149,10 +253,10 @@
         "trading"
       ],
       "releasesUrl": "https://api.github.com/repos/Fincept-Corporation/FinceptTerminal/releases{/id}",
-      "updatedAt": "2026-12-30T09:51:57Z",
+      "updatedAt": "2026-12-31T09:33:20Z",
       "createdAt": "2024-08-29T14:38:08Z",
       "pushedAt": "2026-12-29T13:35:20Z",
-      "downloadCount": 173411,
+      "downloadCount": 175035,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -174,8 +278,8 @@
         }
       },
       "latestReleaseDate": "2026-12-29T13:34:38Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 77213120,
@@ -188,7 +292,7 @@
       "description": "A terminal for a more modern age",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Eugeny/tabby",
-      "stargazersCount": 76016,
+      "stargazersCount": 76023,
       "forksCount": 4417,
       "language": "TypeScript",
       "topics": [
@@ -199,11 +303,11 @@
         "terminal-emulators"
       ],
       "releasesUrl": "https://api.github.com/repos/Eugeny/tabby/releases{/id}",
-      "updatedAt": "2026-12-30T08:40:47Z",
+      "updatedAt": "2026-12-31T08:20:55Z",
       "createdAt": "2016-12-23T09:06:10Z",
       "pushedAt": "2026-12-23T20:29:12Z",
-      "downloadCount": 17233919,
-      "openIssuesCount": 2825,
+      "downloadCount": 20916499,
+      "openIssuesCount": 2827,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -224,8 +328,8 @@
         }
       },
       "latestReleaseDate": "2026-10-07T06:43:54Z",
-      "releaseRecency": 84,
-      "releaseRecencyText": "Released 84 days ago"
+      "releaseRecency": 85,
+      "releaseRecencyText": "Released 85 days ago"
     },
     {
       "id": 235901813,
@@ -238,8 +342,8 @@
       "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PostHog/posthog",
-      "stargazersCount": 41837,
-      "forksCount": 3893,
+      "stargazersCount": 41861,
+      "forksCount": 3898,
       "language": "Python",
       "topics": [
         "ab-testing",
@@ -259,11 +363,11 @@
         "web-analytics"
       ],
       "releasesUrl": "https://api.github.com/repos/PostHog/posthog/releases{/id}",
-      "updatedAt": "2026-12-30T09:49:29Z",
+      "updatedAt": "2026-12-31T07:46:01Z",
       "createdAt": "2020-01-23T22:46:58Z",
-      "pushedAt": "2026-12-22T14:55:37Z",
-      "downloadCount": 40113,
-      "openIssuesCount": 2862,
+      "pushedAt": "2026-12-31T08:21:36Z",
+      "downloadCount": 64033,
+      "openIssuesCount": 2881,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -284,8 +388,8 @@
         }
       },
       "latestReleaseDate": "2026-12-09T01:08:28Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago"
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago"
     },
     {
       "id": 1008713177,
@@ -298,8 +402,8 @@
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/QwenLM/qwen-code",
-      "stargazersCount": 31697,
-      "forksCount": 3696,
+      "stargazersCount": 31728,
+      "forksCount": 3700,
       "language": "TypeScript",
       "topics": [
         "agentic",
@@ -316,11 +420,11 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/QwenLM/qwen-code/releases{/id}",
-      "updatedAt": "2026-12-30T09:53:43Z",
+      "updatedAt": "2026-12-31T09:36:43Z",
       "createdAt": "2025-06-26T01:37:46Z",
-      "pushedAt": "2026-12-30T09:54:38Z",
-      "downloadCount": 165212,
-      "openIssuesCount": 2616,
+      "pushedAt": "2026-12-31T09:52:00Z",
+      "downloadCount": 622008,
+      "openIssuesCount": 2678,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -340,9 +444,56 @@
           "publishedAt": "2026-12-30T05:43:32Z"
         }
       },
-      "latestReleaseDate": "2026-12-30T05:02:05Z",
+      "latestReleaseDate": "2026-12-31T02:12:05Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 14614344,
+      "name": "cool-retro-term",
+      "fullName": "Swordfish90/cool-retro-term",
+      "owner": {
+        "login": "Swordfish90",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6009070?v=4"
+      },
+      "description": "A good looking terminal emulator which mimics the old cathode display...",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Swordfish90/cool-retro-term",
+      "stargazersCount": 26654,
+      "forksCount": 1059,
+      "language": "QML",
+      "topics": [
+        "linux",
+        "macos",
+        "qml",
+        "qt",
+        "retro",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Swordfish90/cool-retro-term/releases{/id}",
+      "updatedAt": "2026-12-31T04:28:36Z",
+      "createdAt": "2013-11-22T09:59:57Z",
+      "pushedAt": "2026-05-31T10:12:54Z",
+      "downloadCount": 180222,
+      "openIssuesCount": 581,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "macos": {
+          "tag": "2.0.0-beta2",
+          "publishedAt": "2026-05-31T10:12:54Z"
+        },
+        "linux": {
+          "tag": "2.0.0-beta2",
+          "publishedAt": "2026-05-31T10:12:54Z"
+        }
+      },
+      "latestReleaseDate": "2026-05-31T10:12:54Z",
+      "releaseRecency": 213,
+      "releaseRecencyText": "Released 213 days ago"
     }
   ]
 }
