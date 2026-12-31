@@ -71,6 +71,54 @@ RELEASES = [
     },
 ]
 
+
+
+def gitlab_release(tag, days_old, links, text="", is_upcoming=False):
+    links = [{"name": name, "url": url, "directAssetUrl": url} for name, url in links]
+    return {
+        "tagName": tag,
+        "releasedAt": _iso(NOW - timedelta(days=days_old)),
+        "upcomingRelease": is_upcoming,
+        "description": text,
+        "assets": {"links": {"nodes": links}},
+    }
+
+
+def gitlab_project(path, releases):
+    return {
+        "id": "gid://gitlab/Project/6922885",
+        "path": path.rsplit("/", 1)[-1],
+        "fullPath": path,
+        "webUrl": f"https://gitlab.com/{path}",
+        "description": "",
+        "avatarUrl": None,
+        "starCount": 5,
+        "forksCount": 1,
+        "openIssuesCount": None,
+        "archived": False,
+        "createdAt": _iso(NOW - timedelta(days=400)),
+        "lastActivityAt": _iso(NOW),
+        "topics": [],
+        "languages": [],
+        "repository": {"rootRef": "main"},
+        "namespace": None,
+        "releases": {"nodes": releases},
+    }
+
+
+JOB = "https://gitlab.com/octo/app/-/jobs/1/artifacts"
+GITLAB_PROJECTS = [
+    gitlab_project("octo/tools/app", [
+        gitlab_release("v3", -9, [("app.dmg", "https://example.test/app.dmg")], is_upcoming=True),
+        gitlab_release("v2", 1, [("Windows setup", f"{JOB}/raw/setup%20v2.exe")], "[Get it](/uploads/0a/app.apk)"),
+    ]),
+    # A page about a file, an Alpine package and a runtime on another site are not the app's files.
+    gitlab_project("octo/pages", [
+        gitlab_release("v1", 1, [("app.apk", f"{JOB}/file/app.apk"), ("app_linux_amd64.apk", f"{JOB}/raw/a")],
+                       "Needs https://example.test/runtime.exe"),
+    ]),
+]
+
 REPO_ROW = {
     "id": 1,
     "full_name": "octo/app",
@@ -111,6 +159,8 @@ def canned_body(url):
         return {"id": 1}
     if "/indexes" in url:
         return {"taskUid": 1}
+    if url == "https://gitlab.com/api/graphql":
+        return {"data": {"projects": {"nodes": GITLAB_PROJECTS}}}
     raise AssertionError(f"unexpected request: {url}")
 
 
@@ -237,6 +287,42 @@ def check_unsaved_repos(fac, urls):
         assert "NOT SAVED to Postgres, old content kept (1): trending/android" in out, out
 
 
+def check_gitlab_apps(gitlab, tmp):
+    gitlab.OUT_DIR = os.path.join(tmp, "cached-data", "gitlab")
+    gitlab.LIST_FILE = os.path.join(tmp, "gitlab-apps.txt")
+
+    def run(lines, check_only=False):
+        with open(gitlab.LIST_FILE, "w", encoding="utf-8") as f:
+            f.write("\n".join(["# comment", "", *lines]))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+            return gitlab.main(check_only=check_only), out.getvalue()
+
+    good = ["octo/tools/app  # A test app", "octo/pages"]
+    code, out = run(good, check_only=True)
+    assert code == 1 and "octo/pages has no release with an app file" in out, out
+    assert not os.path.exists(gitlab.OUT_DIR), "--check must not write"
+
+    code, out = run([*good, "octo/gone"])
+    assert code == 1 and "octo/gone is not on GitLab" in out, "a third of the list missing keeps the old files"
+    assert not os.path.exists(gitlab.OUT_DIR)
+
+    code, out = run(good)
+    assert code == 0 and "octo/tools/app has no description" not in out, out
+    published = {}
+    for platform in ("android", "windows", "macos", "linux"):
+        with open(os.path.join(gitlab.OUT_DIR, f"{platform}.json"), encoding="utf-8") as f:
+            published[platform] = json.load(f)["repositories"]
+    assert {p: [r["fullName"] for r in repos] for p, repos in published.items()} == {
+        "android": ["octo/tools/app"], "windows": ["octo/tools/app"], "macos": [], "linux": [],
+    }, published
+    app = published["android"][0]
+    assert app["owner"] == {"login": "octo/tools", "avatarUrl": ""} and app["name"] == "app", app
+    assert app["description"] == "A test app", app
+    # What RepoIdCodec.encode("gitlab.com", 6922885) gives in the app.
+    assert app["id"] == -((4775310 << 40) + 6922885), app["id"]
+
+
 class FakeCursor:
     rowcount = 1
 
@@ -323,6 +409,9 @@ def main():
             assert feed.main() == 0
         assert len(os.listdir(feed.OUT_DIR)) == len(feed.PLATFORMS)
         print(f"fetch_feed_cache: {len(feed.PLATFORMS)} feed files")
+
+        check_gitlab_apps(importlib.import_module("fetch_gitlab_apps"), tmp)
+        print("fetch_gitlab_apps: only real app files count, broken lines are named")
 
         meili = importlib.import_module("meili_sync")
         with contextlib.redirect_stdout(io.StringIO()):

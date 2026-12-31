@@ -45,13 +45,6 @@ CATEGORY_TOKENS = {
 }
 FALLBACK_TOKEN = os.environ.get("GITHUB_TOKEN")
 
-# Ensure at least one token is available
-_any_token = any(CATEGORY_TOKENS.values()) or FALLBACK_TOKEN
-if not _any_token:
-    print("ERROR: No GitHub tokens set. Set GH_TOKEN_TRENDING / GH_TOKEN_NEW_RELEASES / "
-          "GH_TOKEN_MOST_POPULAR / GH_TOKEN_TOPICS, or GITHUB_TOKEN as fallback.", file=sys.stderr)
-    sys.exit(1)
-
 
 def get_token(category: str) -> str:
     """Get the token for a category, falling back to GITHUB_TOKEN."""
