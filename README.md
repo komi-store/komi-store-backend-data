@@ -17,7 +17,7 @@ Each category is fetched across 4 platforms:
 | Platform | Installer types | Primary languages |
 |---|---|---|
 | **Android** | `.apk` (Alpine `.apk` excluded via `is_android_apk`) | Kotlin, Java |
-| **Windows** | `.exe`, `.msi` | C#, C++, Rust |
+| **Windows** | `.exe`, `.msi`, and `.zip` or `.msix` files the backend found an app in | C#, C++, Rust |
 | **macOS** | `.dmg`, `.pkg` | Swift, Objective-C |
 | **Linux** | `.AppImage`, `.deb`, `.rpm`, `.pkg.tar.zst` | C++, Rust, C |
 

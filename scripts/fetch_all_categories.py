@@ -19,8 +19,10 @@ from typing import Optional
 import aiohttp
 
 try:
-    from db_writer import save_daily_snapshot, save_to_postgres
+    from db_writer import load_package_checks, queue_package_checks, save_daily_snapshot, save_to_postgres
 except ImportError:
+    load_package_checks = None
+    queue_package_checks = None
     save_to_postgres = None
     save_daily_snapshot = None
 
@@ -202,16 +204,117 @@ def platform_availability(stable_releases: list[dict]) -> dict[str, dict]:
         for platform in PLATFORMS:
             if platform not in newest and ships_installer(platform, release.get("assets", [])):
                 newest[platform] = release
-    if not stable_releases:
-        return newest
-    latest_date = parse_release_date(stable_releases[0].get("published_at"))
-    available = {}
-    for platform, release in newest.items():
-        date = parse_release_date(release.get("published_at"))
-        if latest_date and date and (latest_date - date).days > STALE_PLATFORM_DAYS:
-            continue
-        available[platform] = release
-    return available
+    return {
+        platform: release
+        for platform, release in newest.items()
+        if not is_stale(release, stable_releases[0])
+    }
+
+
+def is_stale(release: dict, newest_release: dict) -> bool:
+    date = parse_release_date(release.get("published_at"))
+    latest_date = parse_release_date(newest_release.get("published_at"))
+    return bool(latest_date and date and (latest_date - date).days > STALE_PLATFORM_DAYS)
+
+
+# ─── Windows apps in a ZIP or MSIX ────────────────────────────────────────────
+
+_WINDOWS_NAME_RE = re.compile(
+    r'(^|[^a-z0-9])(windows|win|win32|win64|win-?x64|win-?x86|win-?arm64|windows64|windows32)([^a-z0-9]|$)'
+)
+_OTHER_SYSTEM_RE = re.compile(r'(linux|darwin|macos|osx|mac[^a-z]|android|freebsd|openbsd|netbsd|ios[^a-z]|appimage)')
+_SUPPORT_FILE_RE = re.compile(r'(^|[^a-z0-9])(src|sources?|symbols?|pdb|debug|checksums?)([^a-z0-9]|$)')
+
+# Must match the backend's WindowsPackages.MAX_FILES_PER_RELEASE.
+MAX_PACKAGE_FILES = 3
+
+
+def windows_package_rank(name: str) -> Optional[int]:
+    """Order in which release files that may hold a Windows app are worth opening, None for the rest.
+
+    The name only picks what to open; the backend decides from the content.
+    Must match the backend's AssetPlatform.windowsPackageRank.
+    """
+    n = name.lower()
+    if n.endswith((".msix", ".msixbundle")):
+        return 0
+    if not n.endswith(".zip") or _SUPPORT_FILE_RE.search(n):
+        return None
+    if _WINDOWS_NAME_RE.search(n):
+        return 1
+    return None if _OTHER_SYSTEM_RE.search(n) else 2
+
+
+class PackageChecks:
+    """What the backend found inside ZIP and MSIX release files (table windows_package_checks).
+
+    The fetcher never opens a file. It reads the stored verdicts and queues the
+    files that have none; the backend opens those, so they count from the next
+    run on.
+    """
+
+    def __init__(self, verdicts: dict[int, str]):
+        # asset id -> "app" / "cli" / "none", None once queued in this run
+        self.verdicts = verdicts
+        self.unqueued: list[dict] = []
+
+    def find(self, stable_releases: list[dict]) -> tuple[Optional[dict], bool]:
+        """The newest release that holds a Windows program (backend WindowsPackage shape), and
+        whether that is settled: False while the newest files are still queued and nothing older passed."""
+        candidates = [
+            (release, files)
+            for release in stable_releases
+            if not is_stale(release, stable_releases[0]) and (files := self._files_to_open(release))
+        ]
+        if not candidates:
+            return None, True
+
+        newest_files = candidates[0][1]
+        self._queue_unknown(newest_files)
+        for release, files in candidates:
+            kind = self._kind_of([self.verdicts.get(f["id"]) for f in files])
+            if kind:
+                package = {"kind": kind, "tag": release.get("tag_name"), "publishedAt": release.get("published_at")}
+                return package, True
+        return None, all(self.verdicts[f["id"]] is not None for f in newest_files)
+
+    @staticmethod
+    def _kind_of(verdicts: list[Optional[str]]) -> Optional[str]:
+        """None in the list is a file nobody has opened. It may hold the window app, so a
+        command-line tool next to it does not decide yet."""
+        if "app" in verdicts:
+            return "app"
+        return "cli" if "cli" in verdicts and None not in verdicts else None
+
+    @staticmethod
+    def _files_to_open(release: dict) -> list[dict]:
+        ranked = [(windows_package_rank(a["name"]), a["name"], a) for a in release.get("assets", [])]
+        ranked = sorted((r for r in ranked if r[0] is not None), key=lambda r: r[:2])
+        return [asset for _, _, asset in ranked[:MAX_PACKAGE_FILES]]
+
+    def _queue_unknown(self, files: list[dict]):
+        for f in files:
+            if f["id"] not in self.verdicts:
+                self.verdicts[f["id"]] = None
+                self.unqueued.append(f)
+
+    def flush(self):
+        """Hand new files to the backend."""
+        if self.unqueued:
+            queue_package_checks(self.unqueued)
+            self.unqueued = []
+
+
+# None without a database (the GitHub Actions run): ZIP and MSIX apps don't count there.
+package_checks: Optional[PackageChecks] = None
+
+
+def load_known_packages():
+    global package_checks
+    if package_checks is None and load_package_checks is not None:
+        verdicts = load_package_checks()
+        if verdicts is not None:
+            package_checks = PackageChecks(verdicts)
 
 
 # ─── Data classes ──────────────────────────────────────────────────────────────
@@ -222,9 +325,11 @@ class ReleaseInfo:
     """Cached release information for a repo."""
     has_release: bool = False
     published_at: Optional[str] = None
-    has_installers: dict[str, bool] = field(default_factory=dict)  # platform -> bool
     # platform -> {"tag", "publishedAt"} of its newest stable release (backend RepoResponse.platformReleases shape).
     platform_releases: dict[str, dict] = field(default_factory=dict)
+    # Only looked for when Windows has no .exe or .msi. See PackageChecks.find.
+    windows_package: Optional[dict] = None
+    is_windows_package_settled: bool = False
     total_downloads: int = 0  # sum of asset.download_count across ALL releases
 
 
@@ -250,6 +355,8 @@ class RepoCandidate:
     score: int = 0
     has_installers: bool = False
     platform_releases: dict[str, dict] = field(default_factory=dict)
+    windows_package: Optional[dict] = None
+    is_windows_package_settled: bool = False
     recent_stars_velocity: float = 0.0
     latest_release_date: Optional[str] = None
     download_count: int = 0
@@ -282,6 +389,10 @@ class RepoCandidate:
             "hasInstallersLinux": "linux" in self.platform_releases,
             "platformReleases": self.platform_releases,
         }
+
+        # Left out while unsettled, so db_writer keeps what the row has.
+        if self.is_windows_package_settled:
+            base["windowsPackage"] = self.windows_package
 
         if self.latest_release_date:
             base["latestReleaseDate"] = self.latest_release_date
@@ -508,11 +619,14 @@ class GitHubClient:
             info.has_release = True
             info.published_at = stable[0].get("published_at")
             for platform, release in platform_availability(stable).items():
-                info.has_installers[platform] = True
                 info.platform_releases[platform] = {
                     "tag": release.get("tag_name"),
                     "publishedAt": release.get("published_at"),
                 }
+            if "windows" in info.platform_releases:
+                info.is_windows_package_settled = True
+            elif package_checks is not None:
+                info.windows_package, info.is_windows_package_settled = package_checks.find(stable)
 
         self.release_cache[full_name] = info
         return info
@@ -640,12 +754,17 @@ async def verify_installers(
 
     async def check_one(candidate: RepoCandidate):
         info = await client.get_latest_stable_release(candidate.owner_login, candidate.name)
-        if not info.has_release or not info.has_installers.get(platform, False):
+        platform_release = info.platform_releases.get(platform)
+        # Command-line tools stay out of the Windows lists. A repo that ships
+        # nothing else is left to the backend's live search.
+        if platform == "windows" and info.windows_package and info.windows_package["kind"] == "app":
+            platform_release = info.windows_package
+        if not info.has_release or platform_release is None:
             return None
 
         # Age filter on this platform's own newest build, so a fresh release for
         # another platform doesn't make an old one look new.
-        platform_published_at = info.platform_releases.get(platform, {}).get("publishedAt") or info.published_at
+        platform_published_at = platform_release.get("publishedAt") or info.published_at
         if max_age_days and platform_published_at:
             try:
                 s = platform_published_at.replace("Z", "")
@@ -662,6 +781,8 @@ async def verify_installers(
 
         candidate.has_installers = True
         candidate.platform_releases = dict(info.platform_releases)
+        candidate.windows_package = info.windows_package
+        candidate.is_windows_package_settled = info.is_windows_package_settled
         candidate.download_count = info.total_downloads
         if need_release_date:
             candidate.latest_release_date = info.published_at
@@ -1172,7 +1293,8 @@ async def process_topics(client: GitHubClient, timestamp: str):
                 client, candidates, platform, topic_name, budget,
             )
 
-            if len(repos) == 0:
+            fetched = len(repos_with_installer(platform, repos))
+            if fetched == 0:
                 existing = _load_existing_count(f"topics/{topic_name}", platform)
                 results_summary[topic_name][platform] = existing
                 print(f"  ⚠ 0 repos fetched — skipping save (existing cache: {existing} repos)")
@@ -1180,11 +1302,11 @@ async def process_topics(client: GitHubClient, timestamp: str):
 
             # Lower threshold for topics — even 5 repos is useful
             min_threshold = 5
-            if len(repos) < min_threshold:
+            if fetched < min_threshold:
                 existing = _load_existing_count(f"topics/{topic_name}", platform)
                 if existing >= min_threshold:
                     results_summary[topic_name][platform] = existing
-                    print(f"  ⚠ Only {len(repos)} repos fetched but cache has {existing} — keeping cached data")
+                    print(f"  ⚠ Only {fetched} repos fetched but cache has {existing} — keeping cached data")
                     continue
 
             save_data(f"topics/{topic_name}", platform, repos, timestamp)
@@ -1268,20 +1390,31 @@ def _load_existing_count(category: str, platform: str) -> int:
         return 0
 
 
+def repos_with_installer(platform: str, repos: list[dict]) -> list[dict]:
+    """What the JSON files list, and what their size limits count. App versions that cannot
+    save a ZIP read them, so repos with only a ZIP or MSIX go to Postgres alone."""
+    return [
+        {k: v for k, v in repo.items() if k != "windowsPackage"}
+        for repo in repos
+        if platform != "windows" or repo["hasInstallersWindows"]
+    ]
+
+
 def save_data(category: str, platform: str, repos: list[dict], timestamp: str):
+    installable = repos_with_installer(platform, repos)
     out = {
         "category": category,
         "platform": platform,
         "lastUpdated": timestamp,
-        "totalCount": len(repos),
-        "repositories": repos,
+        "totalCount": len(installable),
+        "repositories": installable,
     }
     cat_dir = os.path.join(CACHE_DIR, category)
     os.makedirs(cat_dir, exist_ok=True)
     path = os.path.join(cat_dir, f"{platform}.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2, ensure_ascii=False)
-    print(f"  ✓ Saved {len(repos)} repos → {path}")
+    print(f"  ✓ Saved {len(installable)} repos → {path}")
 
     # Write to Postgres (if DATABASE_URL is set)
     if save_to_postgres is not None:
@@ -1308,6 +1441,7 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
     print(f"# CATEGORY: {category.upper()}")
     print(f"{'#'*70}")
 
+    load_known_packages()
     num_platforms = len(PLATFORMS)
 
     async def process_platform(platform: str, budget: int):
@@ -1318,17 +1452,18 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
         repos = await fetch_fn(client, platform, budget)
 
         # Never save 0 repos — preserve whatever exists in cache
-        if len(repos) == 0:
+        fetched = len(repos_with_installer(platform, repos))
+        if fetched == 0:
             existing = _load_existing_count(category, platform)
             print(f"  ⚠ 0 repos fetched — skipping save (existing cache: {existing} repos)")
             return True
 
         # Don't overwrite good cached data with poor results
         min_threshold = 10 if category == "new-releases" else 30
-        if len(repos) < min_threshold:
+        if fetched < min_threshold:
             existing = _load_existing_count(category, platform)
             if existing >= min_threshold:
-                print(f"  ⚠ Only {len(repos)} repos fetched but cache has {existing} — keeping cached data")
+                print(f"  ⚠ Only {fetched} repos fetched but cache has {existing} — keeping cached data")
                 return True
 
         save_data(category, platform, repos, timestamp)
@@ -1350,7 +1485,9 @@ async def process_category(client: GitHubClient, category: str, fetch_fn, timest
 
         await process_platform(p, budget)
 
-    # The 3-hourly run on the VPS calls this function directly and never reaches main's summary.
+    # The 3-hourly run on the VPS calls this function directly and never reaches main.
+    if package_checks is not None:
+        package_checks.flush()
     print_unsaved_lists(f"{category}/")
 
 
@@ -1482,6 +1619,9 @@ async def main():
             print("  ⚠ No tokens with enough budget for topics — skipping")
     else:
         print("\n⚠ No token available for topics — set GH_TOKEN_TOPICS or GITHUB_TOKEN")
+
+    if package_checks is not None:
+        package_checks.flush()
 
     # Daily velocity time-series capture — runs after the full catalog has been
     # upserted so the snapshot reflects this run's fresh values. Reads straight

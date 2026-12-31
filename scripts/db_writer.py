@@ -13,6 +13,7 @@ import json
 import os
 import sys
 import urllib.request
+from typing import Optional
 
 try:
     import psycopg2
@@ -76,6 +77,57 @@ def save_to_postgres(category: str, platform: str, repos: list[dict]) -> bool:
             _request_repair(full_name)
 
 
+def load_package_checks() -> Optional[dict[int, str]]:
+    """Verdict per release file the backend has opened.
+
+    Returns None without a database or when the read fails: the run then leaves
+    every repo's windows_package as it is.
+    """
+    conn = None
+    try:
+        conn = _get_connection()
+        if conn is None:
+            return None
+        with conn.cursor() as cur:
+            cur.execute("SELECT asset_id, verdict FROM windows_package_checks WHERE verdict IS NOT NULL")
+            checks = dict(cur.fetchall())
+        print(f"  ✓ Windows packages: {len(checks)} files known")
+        return checks
+    except Exception as e:
+        print(f"  ✗ Windows packages could not be read: {e}", file=sys.stderr)
+        return None
+    finally:
+        if conn is not None:
+            conn.close()
+
+
+def queue_package_checks(assets: list[dict]):
+    """Ask the backend's WindowsPackageWorker to open these release files (GitHub asset objects).
+
+    A file it gave up on, say because GitHub was unreachable, gets new attempts.
+    """
+    conn = None
+    try:
+        conn = _get_connection()
+        if conn is None:
+            return
+        with conn:
+            with conn.cursor() as cur:
+                for asset in assets:
+                    cur.execute(
+                        "INSERT INTO windows_package_checks (asset_id, name, url, size) VALUES (%s, %s, %s, %s) "
+                        "ON CONFLICT (asset_id) DO UPDATE SET name = EXCLUDED.name, url = EXCLUDED.url, attempts = 0 "
+                        "WHERE windows_package_checks.verdict IS NULL",
+                        (asset["id"], asset["name"], asset["browser_download_url"], asset["size"])
+                    )
+        print(f"  ✓ Windows packages: {len(assets)} files queued")
+    except Exception as e:
+        print(f"  ✗ Windows packages could not be queued: {e}", file=sys.stderr)
+    finally:
+        if conn is not None:
+            conn.close()
+
+
 def _upsert_repo(cur, repo: dict, platform: str):
     """UPSERT a single repo into the repos table."""
     owner = repo.get("owner", {})
@@ -98,14 +150,14 @@ def _upsert_repo(cur, repo: dict, platform: str):
             default_branch, html_url, stars, forks, open_issues, language,
             topics, latest_release_date, latest_release_tag,
             has_installers_android, has_installers_windows,
-            has_installers_macos, has_installers_linux, platform_releases,
+            has_installers_macos, has_installers_linux, platform_releases, windows_package,
             download_count, archived, trending_score, popularity_score,
             created_at_gh, updated_at_gh, pushed_at_gh, indexed_at
         ) VALUES (
             %(id)s, %(full_name)s, %(owner)s, %(name)s, %(avatar)s, %(description)s,
             %(default_branch)s, %(html_url)s, %(stars)s, %(forks)s, %(open_issues)s, %(language)s,
             %(topics)s, %(release_date)s, NULL,
-            %(android)s, %(windows)s, %(macos)s, %(linux)s, %(platform_releases)s,
+            %(android)s, %(windows)s, %(macos)s, %(linux)s, %(platform_releases)s, %(windows_package)s,
             %(download_count)s, %(archived)s, %(trending_score)s, %(popularity_score)s,
             %(created_at)s, %(updated_at)s, %(pushed_at)s, NOW()
         )
@@ -134,6 +186,8 @@ def _upsert_repo(cur, repo: dict, platform: str):
             has_installers_macos = EXCLUDED.has_installers_macos,
             has_installers_linux = EXCLUDED.has_installers_linux,
             platform_releases = COALESCE(EXCLUDED.platform_releases, repos.platform_releases),
+            windows_package = CASE WHEN %(windows_package_settled)s THEN EXCLUDED.windows_package
+                                   ELSE repos.windows_package END,
             download_count = GREATEST(EXCLUDED.download_count, repos.download_count)
     """, {
         "id": repo_id,
@@ -157,6 +211,8 @@ def _upsert_repo(cur, repo: dict, platform: str):
         "macos": platform_flags["has_installers_macos"],
         "linux": platform_flags["has_installers_linux"],
         "platform_releases": json.dumps(repo["platformReleases"]) if repo.get("platformReleases") else None,
+        "windows_package": json.dumps(repo["windowsPackage"]) if repo.get("windowsPackage") else None,
+        "windows_package_settled": "windowsPackage" in repo,
         "trending_score": repo.get("trendingScore"),
         "popularity_score": repo.get("popularityScore"),
         "created_at": repo.get("createdAt"),

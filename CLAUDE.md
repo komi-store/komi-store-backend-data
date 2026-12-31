@@ -30,7 +30,7 @@ cached-data/
 3. If tokens are shared (same underlying user), the budget is split evenly across categories
 4. For each category × platform (12 combos), checks if cached JSON is fresh (<23h)
 5. If stale, queries GitHub Search API with platform-specific topics/languages/keywords
-6. Filters repos that have **real releases with platform installers** — only dedicated installer formats count (no generic archives like `.zip` or `.tar.gz`)
+6. Filters repos that have **real releases with platform installers** — only dedicated installer formats count, plus ZIP and MSIX files the backend has checked for Windows (see Platform Detection)
 7. Repos with NSFW/inappropriate topics or descriptions are excluded via `BLOCKED_TOPICS`
 8. Verifies ALL candidates — no artificial caps. Stops gracefully when per-platform budget is exhausted or rate limit drops below `RATE_LIMIT_FLOOR` (50)
 9. Never saves 0-repo results; never overwrites good cached data with poor results
@@ -79,13 +79,20 @@ cached-data/
 
 Each platform has: topics, installer file extensions, scoring keywords (high/medium/low), primary/secondary languages, and frameworks. See `PLATFORMS` dict.
 
-**Installer detection** — only client-installable file extensions count (generic archives like `.zip`/`.tar.gz` are ignored). These sets MUST stay byte-for-byte equivalent to the client's `core.domain.utils.AssetPlatform` + `isAssetInstallable`, else `has_installers_*` advertises what the client refuses to install:
+**Installer detection** — only client-installable file extensions count (generic archives like `.zip`/`.tar.gz` don't count here; Windows ZIPs are handled below). These sets MUST stay byte-for-byte equivalent to the client's `core.domain.utils.AssetPlatform` + `isAssetInstallable`, else `has_installers_*` advertises what the client refuses to install:
 - Android: `.apk` **passing `is_android_apk`** — `.apk` is overloaded (nfpm/goreleaser emit Alpine Linux packages with it); a name-token discriminator (`linux`/`amd64`/`386` ⇒ NOT Android) is required. `.aab` is a Play Store bundle, not user-installable — excluded.
-- Windows: `.msi`, `.exe` (`.msix` excluded — client can't install it)
+- Windows: `.msi`, `.exe` (`.msix` and `.zip` never set the flag; see "Windows apps in a ZIP or MSIX")
 - macOS: `.dmg`, `.pkg`
 - Linux: `.appimage`, `.deb`, `.rpm`, `.pkg.tar.zst` (Alpine `.apk` is NOT in the client's Linux set, so an Alpine-`.apk`-only repo is installable on nothing)
 
 **Across releases, not just the newest** (`platform_availability`) — a platform counts when any stable release ships an installer for it, unless that platform's newest build is more than `STALE_PLATFORM_DAYS` (365) older than the repo's newest stable release. Repos that publish desktop and mobile builds in separate releases (notesnook `v3.4.8` desktop vs `3.4.13-android`, ente `photos-v*` vs `auth-v*`) would otherwise lose a platform every time the other one releases. Each platform's newest build is kept as `{tag, publishedAt}` in `ReleaseInfo.platform_releases`. The `new-releases` age filter uses that platform's own date, so an Android release doesn't put an old Windows build in `new-releases/windows`. Each summary carries all four `hasInstallers*` flags plus `platformReleases`; `db_writer` overwrites the row's flags with them (no OR), so a dropped platform clears, and writes `platform_releases` (JSON text, V22 in the backend) which `meili_sync.py` copies into the Meili doc. Must match the backend's `ingest/PlatformAvailability.kt`; served as `RepoResponse.platformReleases`.
+
+**Windows apps in a ZIP or MSIX** (`PackageChecks`, `windows_package_rank`): a ZIP can hold anything, so a name is never enough. The backend opens each file once and keeps the verdict in `windows_package_checks` (`app`, `cli` or `none`, by asset id). This script never opens files: it loads the known verdicts at the start, queues files without one after each category (again on every run until there is a verdict), and picks the answers up on the next run.
+- A repo whose newest Windows build is an `app` counts for Windows. A `cli` gets no place in a Windows list; it is only recorded on repos that are listed for another platform. Repos that ship nothing else reach the catalogue through the backend's live search.
+- `windowsPackage` is written only when every file it depends on has a verdict; otherwise `db_writer` leaves `repos.windows_package` as it is.
+- Package-only repos go to Postgres, not to the JSON files (`repos_with_installer`): old clients read those, and they can't save a ZIP. The "keep the old file" thresholds count only what goes into the file.
+- `windows_package_rank` must match `windowsPackageRank` in the backend's `util/AssetPlatform.kt`.
+- Needs the backend's V24 migration. Deploy the backend first.
 
 ### Content Filtering
 
