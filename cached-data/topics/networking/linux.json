@@ -1,9 +1,72 @@
 {
   "category": "topics/networking",
   "platform": "linux",
-  "lastUpdated": "2026-12-31T09:11:44.497227Z",
-  "totalCount": 23,
+  "lastUpdated": "2027-01-01T09:35:35.040904Z",
+  "totalCount": 44,
   "repositories": [
+    {
+      "id": 1396565186,
+      "name": "ZedSecure",
+      "fullName": "CluvexStudio/ZedSecure",
+      "owner": {
+        "login": "CluvexStudio",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125141320?v=4"
+      },
+      "description": "Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CluvexStudio/ZedSecure",
+      "stargazersCount": 1331,
+      "forksCount": 169,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "material-design-3",
+        "material-expressive",
+        "proxy",
+        "shadowsocks",
+        "sing-box",
+        "socks5",
+        "v2ray",
+        "vless",
+        "vmess",
+        "vpn",
+        "xray",
+        "xray-core",
+        "xtls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CluvexStudio/ZedSecure/releases{/id}",
+      "updatedAt": "2027-01-01T09:06:14Z",
+      "createdAt": "2026-09-29T20:36:24Z",
+      "pushedAt": "2026-12-31T17:27:03Z",
+      "downloadCount": 160338,
+      "openIssuesCount": 51,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-14T13:47:55Z"
+        },
+        "windows": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-14T13:47:55Z"
+        },
+        "macos": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-14T13:47:55Z"
+        },
+        "linux": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-14T13:47:55Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-14T13:47:55Z",
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago"
+    },
     {
       "id": 678716433,
       "name": "FlClash",
@@ -15,8 +78,8 @@
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/concord-net/FlClash",
-      "stargazersCount": 74845,
-      "forksCount": 4987,
+      "stargazersCount": 75094,
+      "forksCount": 5013,
       "language": "Dart",
       "topics": [
         "clash",
@@ -30,11 +93,11 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/concord-net/FlClash/releases{/id}",
-      "updatedAt": "2026-12-31T09:37:34Z",
+      "updatedAt": "2027-01-01T10:13:28Z",
       "createdAt": "2023-08-15T07:47:22Z",
-      "pushedAt": "2026-12-31T09:36:28Z",
-      "downloadCount": 23094480,
-      "openIssuesCount": 253,
+      "pushedAt": "2026-12-31T15:02:19Z",
+      "downloadCount": 23186222,
+      "openIssuesCount": 156,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -59,8 +122,8 @@
         }
       },
       "latestReleaseDate": "2026-12-20T19:27:15Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 643504282,
@@ -73,8 +136,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hiddify/hiddify-app",
-      "stargazersCount": 35602,
-      "forksCount": 3409,
+      "stargazersCount": 35625,
+      "forksCount": 3410,
       "language": "Dart",
       "topics": [
         "clash",
@@ -97,11 +160,11 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/hiddify/hiddify-app/releases{/id}",
-      "updatedAt": "2026-12-31T09:44:34Z",
+      "updatedAt": "2027-01-01T10:15:29Z",
       "createdAt": "2023-05-21T11:30:14Z",
-      "pushedAt": "2026-12-31T09:48:26Z",
-      "downloadCount": 25780010,
-      "openIssuesCount": 69,
+      "pushedAt": "2027-01-01T10:09:09Z",
+      "downloadCount": 25836987,
+      "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -109,25 +172,25 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v5.9.15",
-          "publishedAt": "2026-11-19T07:44:59Z"
+          "tag": "v6.4.0",
+          "publishedAt": "2026-12-31T23:39:21Z"
         },
         "windows": {
-          "tag": "v5.9.15",
-          "publishedAt": "2026-11-19T07:44:59Z"
+          "tag": "v6.4.0",
+          "publishedAt": "2026-12-31T23:39:21Z"
         },
         "macos": {
-          "tag": "v5.9.15",
-          "publishedAt": "2026-11-19T07:44:59Z"
+          "tag": "v6.4.0",
+          "publishedAt": "2026-12-31T23:39:21Z"
         },
         "linux": {
-          "tag": "v5.9.15",
-          "publishedAt": "2026-11-19T07:44:59Z"
+          "tag": "v6.4.0",
+          "publishedAt": "2026-12-31T23:39:21Z"
         }
       },
-      "latestReleaseDate": "2026-11-19T07:44:59Z",
-      "releaseRecency": 42,
-      "releaseRecencyText": "Released 42 days ago"
+      "latestReleaseDate": "2026-12-31T23:39:21Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 754327435,
@@ -140,8 +203,8 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/throneproj/Throne",
-      "stargazersCount": 9478,
-      "forksCount": 708,
+      "stargazersCount": 9498,
+      "forksCount": 711,
       "language": "C++",
       "topics": [
         "amneziawg",
@@ -157,10 +220,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/throneproj/Throne/releases{/id}",
-      "updatedAt": "2026-12-31T09:32:04Z",
+      "updatedAt": "2027-01-01T09:38:00Z",
       "createdAt": "2024-02-07T20:43:12Z",
-      "pushedAt": "2026-12-31T03:48:58Z",
-      "downloadCount": 2158759,
+      "pushedAt": "2027-01-01T02:00:41Z",
+      "downloadCount": 2167962,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -169,17 +232,75 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "windows": {
-          "tag": "1.5.0",
-          "publishedAt": "2026-12-29T11:26:05Z"
+          "tag": "1.5.1",
+          "publishedAt": "2027-01-01T01:40:00Z"
         },
         "linux": {
-          "tag": "1.5.0",
-          "publishedAt": "2026-12-29T11:26:05Z"
+          "tag": "1.5.1",
+          "publishedAt": "2027-01-01T01:40:00Z"
         }
       },
-      "latestReleaseDate": "2026-12-29T11:26:05Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2027-01-01T01:40:00Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1425063138,
+      "name": "osert-suite",
+      "fullName": "osert-org/osert-suite",
+      "owner": {
+        "login": "osert-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/370105565?v=4"
+      },
+      "description": "OSERT Suite: free and open-source web security testing. Intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/osert-org/osert-suite",
+      "stargazersCount": 3387,
+      "forksCount": 394,
+      "language": "Java",
+      "topics": [
+        "application-security",
+        "appsec",
+        "bug-bounty",
+        "dast",
+        "http-proxy",
+        "infosec",
+        "intercepting-proxy",
+        "java",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "security",
+        "security-tools",
+        "vulnerability-scanner",
+        "web-application-security",
+        "web-security",
+        "zap"
+      ],
+      "releasesUrl": "https://api.github.com/repos/osert-org/osert-suite/releases{/id}",
+      "updatedAt": "2027-01-01T10:13:21Z",
+      "createdAt": "2026-10-19T03:29:08Z",
+      "pushedAt": "2027-01-01T07:49:25Z",
+      "downloadCount": 14078,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "macos": {
+          "tag": "20261231-182631",
+          "publishedAt": "2026-12-31T18:37:31Z"
+        },
+        "linux": {
+          "tag": "20261231-182631",
+          "publishedAt": "2026-12-31T18:37:31Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T18:37:31Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 469303019,
@@ -192,8 +313,8 @@
       "description": "Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\\arm64 and loong64.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gojue/ecapture",
-      "stargazersCount": 15691,
-      "forksCount": 1670,
+      "stargazersCount": 15692,
+      "forksCount": 1672,
       "language": "C",
       "topics": [
         "android",
@@ -217,10 +338,10 @@
         "wireshark"
       ],
       "releasesUrl": "https://api.github.com/repos/gojue/ecapture/releases{/id}",
-      "updatedAt": "2026-12-31T03:48:47Z",
+      "updatedAt": "2027-01-01T07:37:24Z",
       "createdAt": "2022-03-13T07:40:48Z",
       "pushedAt": "2026-12-26T03:46:25Z",
-      "downloadCount": 88737,
+      "downloadCount": 88827,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -234,8 +355,76 @@
         }
       },
       "latestReleaseDate": "2026-12-19T06:16:18Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago"
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
+    },
+    {
+      "id": 1459201560,
+      "name": "tarn-browser",
+      "fullName": "Quavon-dev/tarn-browser",
+      "owner": {
+        "login": "Quavon-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200292274?v=4"
+      },
+      "description": "Open-source Arc & Dia alternative: a keyboard-first browser built in Rust, with vertical tabs, Spaces, split view and built-in ad and tracker blocking. No account, no telemetry. On macOS, Windows, Linux, iOS and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Quavon-dev/tarn-browser",
+      "stargazersCount": 123,
+      "forksCount": 14,
+      "language": "Rust",
+      "topics": [
+        "adblock",
+        "android",
+        "arc-alternative",
+        "browser",
+        "chromium",
+        "dia-alternative",
+        "gpui",
+        "ios",
+        "linux",
+        "macos",
+        "open-source-browser",
+        "privacy",
+        "rust",
+        "split-view",
+        "tracker-blocker",
+        "vertical-tabs",
+        "web-browser",
+        "webkit",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Quavon-dev/tarn-browser/releases{/id}",
+      "updatedAt": "2026-12-31T17:40:37Z",
+      "createdAt": "2026-11-15T20:12:43Z",
+      "pushedAt": "2026-12-31T19:59:32Z",
+      "downloadCount": 44116,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-07T09:38:09Z"
+        },
+        "windows": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-07T09:38:09Z"
+        },
+        "macos": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-07T09:38:09Z"
+        },
+        "linux": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-07T09:38:09Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-07T09:38:09Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 714929749,
@@ -248,16 +437,16 @@
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/KaringX/karing",
-      "stargazersCount": 16900,
-      "forksCount": 1413,
+      "stargazersCount": 16916,
+      "forksCount": 1415,
       "language": "Dart",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/KaringX/karing/releases{/id}",
-      "updatedAt": "2026-12-31T07:43:57Z",
+      "updatedAt": "2027-01-01T08:25:33Z",
       "createdAt": "2023-11-06T06:16:18Z",
       "pushedAt": "2026-12-25T03:17:42Z",
-      "downloadCount": 9333551,
-      "openIssuesCount": 342,
+      "downloadCount": 9382159,
+      "openIssuesCount": 346,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -282,8 +471,8 @@
         }
       },
       "latestReleaseDate": "2026-12-24T10:20:18Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 649662864,
@@ -296,8 +485,8 @@
       "description": "Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wanghongenpin/proxypin",
-      "stargazersCount": 14801,
-      "forksCount": 1339,
+      "stargazersCount": 14806,
+      "forksCount": 1338,
       "language": "Dart",
       "topics": [
         "capture-traffic",
@@ -308,11 +497,11 @@
         "zhuabao"
       ],
       "releasesUrl": "https://api.github.com/repos/wanghongenpin/proxypin/releases{/id}",
-      "updatedAt": "2026-12-31T08:50:14Z",
+      "updatedAt": "2027-01-01T03:51:46Z",
       "createdAt": "2023-06-05T11:16:00Z",
       "pushedAt": "2026-12-31T06:30:45Z",
-      "downloadCount": 272863,
-      "openIssuesCount": 80,
+      "downloadCount": 273880,
+      "openIssuesCount": 81,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -337,8 +526,8 @@
         }
       },
       "latestReleaseDate": "2026-12-12T19:30:06Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago"
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago"
     },
     {
       "id": 27358084,
@@ -351,16 +540,16 @@
       "description": "High-performance proxy for MySQL and PostgreSQL",
       "defaultBranch": "v3.1",
       "htmlUrl": "https://github.com/sysown/proxysql",
-      "stargazersCount": 6994,
+      "stargazersCount": 6995,
       "forksCount": 1105,
       "language": "C++",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/sysown/proxysql/releases{/id}",
-      "updatedAt": "2026-12-31T07:31:40Z",
+      "updatedAt": "2027-01-01T04:42:47Z",
       "createdAt": "2014-12-01T01:58:26Z",
-      "pushedAt": "2026-12-31T06:43:14Z",
-      "downloadCount": 4719156,
-      "openIssuesCount": 914,
+      "pushedAt": "2027-01-01T08:19:13Z",
+      "downloadCount": 4720203,
+      "openIssuesCount": 918,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -373,8 +562,134 @@
         }
       },
       "latestReleaseDate": "2026-12-19T17:33:08Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
+    },
+    {
+      "id": 1316755412,
+      "name": "usque-app",
+      "fullName": "GeorgeXie2333/usque-app",
+      "owner": {
+        "login": "GeorgeXie2333",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65408965?v=4"
+      },
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GeorgeXie2333/usque-app",
+      "stargazersCount": 2543,
+      "forksCount": 408,
+      "language": "Rust",
+      "topics": [
+        "android-application",
+        "android-tv",
+        "cloudflare",
+        "connect-ip",
+        "flutter",
+        "gui",
+        "http-proxy",
+        "linux",
+        "macos-application",
+        "masque",
+        "quic",
+        "rust",
+        "socks5",
+        "tunnel",
+        "usque",
+        "vpn",
+        "warp",
+        "windows-application",
+        "wireguard",
+        "zero-trust"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GeorgeXie2333/usque-app/releases{/id}",
+      "updatedAt": "2027-01-01T09:53:25Z",
+      "createdAt": "2026-07-30T02:47:06Z",
+      "pushedAt": "2027-01-01T04:09:14Z",
+      "downloadCount": 553150,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.1",
+          "publishedAt": "2026-12-25T16:08:22Z"
+        },
+        "windows": {
+          "tag": "v0.4.1",
+          "publishedAt": "2026-12-25T16:08:22Z"
+        },
+        "macos": {
+          "tag": "v0.4.1",
+          "publishedAt": "2026-12-25T16:08:22Z"
+        },
+        "linux": {
+          "tag": "v0.4.1",
+          "publishedAt": "2026-12-25T16:08:22Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-25T16:08:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
+    },
+    {
+      "id": 1288402472,
+      "name": "blanc",
+      "fullName": "bnfy/blanc",
+      "owner": {
+        "login": "bnfy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133994846?v=4"
+      },
+      "description": "Open-source browser with a minimal Island interface, built-in ad and tracker blocking, and private tabs, for macOS, Windows, Linux, iPhone, iPad and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bnfy/blanc",
+      "stargazersCount": 189,
+      "forksCount": 7,
+      "language": "JavaScript",
+      "topics": [
+        "ad-blocker",
+        "browser",
+        "chromium",
+        "desktop-browser",
+        "electron",
+        "javascript",
+        "linux",
+        "macos",
+        "open-source",
+        "privacy",
+        "tracker-blocking",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bnfy/blanc/releases{/id}",
+      "updatedAt": "2027-01-01T01:48:28Z",
+      "createdAt": "2026-07-03T15:06:24Z",
+      "pushedAt": "2027-01-01T06:48:06Z",
+      "downloadCount": 215061,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.56.1",
+          "publishedAt": "2026-12-18T11:45:02Z"
+        },
+        "macos": {
+          "tag": "v1.56.1",
+          "publishedAt": "2026-12-18T11:45:02Z"
+        },
+        "linux": {
+          "tag": "v1.56.1",
+          "publishedAt": "2026-12-18T11:45:02Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T11:45:02Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
     },
     {
       "id": 721767116,
@@ -387,8 +702,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "stargazersCount": 169282,
-      "forksCount": 12055,
+      "stargazersCount": 169522,
+      "forksCount": 12068,
       "language": "Rust",
       "topics": [
         "clash",
@@ -401,10 +716,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/clash-verge-rev/clash-verge-rev/releases{/id}",
-      "updatedAt": "2026-12-31T09:51:27Z",
+      "updatedAt": "2027-01-01T10:17:47Z",
       "createdAt": "2023-11-21T18:24:03Z",
-      "pushedAt": "2026-12-31T08:41:19Z",
-      "downloadCount": 63587715,
+      "pushedAt": "2027-01-01T09:17:48Z",
+      "downloadCount": 63933564,
       "openIssuesCount": 651,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -426,8 +741,8 @@
         }
       },
       "latestReleaseDate": "2026-12-15T10:03:04Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago"
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago"
     },
     {
       "id": 1139971460,
@@ -440,8 +755,8 @@
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/rtk-ai/rtk",
-      "stargazersCount": 91943,
-      "forksCount": 5980,
+      "stargazersCount": 92039,
+      "forksCount": 5987,
       "language": "Rust",
       "topics": [
         "agentic-coding",
@@ -459,10 +774,10 @@
         "token-optimization"
       ],
       "releasesUrl": "https://api.github.com/repos/rtk-ai/rtk/releases{/id}",
-      "updatedAt": "2026-12-31T09:49:36Z",
+      "updatedAt": "2027-01-01T09:56:18Z",
       "createdAt": "2026-01-22T16:54:16Z",
-      "pushedAt": "2026-12-31T01:48:54Z",
-      "downloadCount": 7806878,
+      "pushedAt": "2026-12-31T17:41:59Z",
+      "downloadCount": 7849335,
       "openIssuesCount": 1781,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -476,8 +791,8 @@
         }
       },
       "latestReleaseDate": "2026-12-16T08:26:32Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago"
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago"
     },
     {
       "id": 509091576,
@@ -490,16 +805,16 @@
       "description": "The universal proxy platform",
       "defaultBranch": "testing",
       "htmlUrl": "https://github.com/SagerNet/sing-box",
-      "stargazersCount": 41495,
-      "forksCount": 5162,
+      "stargazersCount": 41534,
+      "forksCount": 5169,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/SagerNet/sing-box/releases{/id}",
-      "updatedAt": "2026-12-31T09:13:20Z",
+      "updatedAt": "2027-01-01T09:41:07Z",
       "createdAt": "2022-06-30T13:27:22Z",
-      "pushedAt": "2026-12-31T09:37:29Z",
-      "downloadCount": 34908139,
-      "openIssuesCount": 421,
+      "pushedAt": "2026-12-31T11:15:58Z",
+      "downloadCount": 35052733,
+      "openIssuesCount": 410,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -507,25 +822,25 @@
       "hasInstallersLinux": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.14.12",
-          "publishedAt": "2026-12-28T15:13:30Z"
+          "tag": "v1.14.13",
+          "publishedAt": "2026-12-31T11:13:32Z"
         },
         "windows": {
-          "tag": "v1.14.12",
-          "publishedAt": "2026-12-28T15:13:30Z"
+          "tag": "v1.14.13",
+          "publishedAt": "2026-12-31T11:13:32Z"
         },
         "macos": {
-          "tag": "v1.14.12",
-          "publishedAt": "2026-12-28T15:13:30Z"
+          "tag": "v1.14.13",
+          "publishedAt": "2026-12-31T11:13:32Z"
         },
         "linux": {
-          "tag": "v1.14.12",
-          "publishedAt": "2026-12-28T15:13:30Z"
+          "tag": "v1.14.13",
+          "publishedAt": "2026-12-31T11:13:32Z"
         }
       },
-      "latestReleaseDate": "2026-12-28T15:13:30Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "latestReleaseDate": "2026-12-31T11:13:32Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 230660669,
@@ -538,8 +853,8 @@
       "description": "Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bluenviron/mediamtx",
-      "stargazersCount": 21052,
-      "forksCount": 2561,
+      "stargazersCount": 21057,
+      "forksCount": 2562,
       "language": "Go",
       "topics": [
         "go",
@@ -564,11 +879,11 @@
         "webrtc-proxy"
       ],
       "releasesUrl": "https://api.github.com/repos/bluenviron/mediamtx/releases{/id}",
-      "updatedAt": "2026-12-31T09:27:11Z",
+      "updatedAt": "2027-01-01T08:06:42Z",
       "createdAt": "2019-12-28T20:08:43Z",
-      "pushedAt": "2026-12-31T05:12:02Z",
-      "downloadCount": 3262712,
-      "openIssuesCount": 260,
+      "pushedAt": "2027-01-01T05:08:27Z",
+      "downloadCount": 3278685,
+      "openIssuesCount": 262,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -581,8 +896,8 @@
         }
       },
       "latestReleaseDate": "2026-12-21T15:55:19Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 1273824907,
@@ -595,8 +910,8 @@
       "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/lidge-jun/opencodex",
-      "stargazersCount": 19262,
-      "forksCount": 1598,
+      "stargazersCount": 19268,
+      "forksCount": 1599,
       "language": "TypeScript",
       "topics": [
         "ai-gateway",
@@ -621,11 +936,11 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/lidge-jun/opencodex/releases{/id}",
-      "updatedAt": "2026-12-31T09:40:19Z",
+      "updatedAt": "2027-01-01T07:05:22Z",
       "createdAt": "2026-06-18T23:03:18Z",
-      "pushedAt": "2026-12-30T11:40:21Z",
-      "downloadCount": 863672,
-      "openIssuesCount": 114,
+      "pushedAt": "2027-01-01T00:32:56Z",
+      "downloadCount": 883577,
+      "openIssuesCount": 77,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -646,8 +961,8 @@
         }
       },
       "latestReleaseDate": "2026-12-30T06:23:07Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 216103835,
@@ -660,8 +975,8 @@
       "description": "A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/v2rayA/v2rayA",
-      "stargazersCount": 16012,
-      "forksCount": 1630,
+      "stargazersCount": 16015,
+      "forksCount": 1631,
       "language": "Go",
       "topics": [
         "gfw",
@@ -676,11 +991,11 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/v2rayA/v2rayA/releases{/id}",
-      "updatedAt": "2026-12-31T03:35:30Z",
+      "updatedAt": "2027-01-01T07:17:26Z",
       "createdAt": "2019-10-18T20:42:06Z",
       "pushedAt": "2026-12-30T03:08:52Z",
-      "downloadCount": 1814377,
-      "openIssuesCount": 3,
+      "downloadCount": 1815307,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -701,8 +1016,8 @@
         }
       },
       "latestReleaseDate": "2026-12-17T12:18:11Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago"
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     },
     {
       "id": 3784017,
@@ -716,7 +1031,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alibaba/tengine",
       "stargazersCount": 13480,
-      "forksCount": 2503,
+      "forksCount": 2502,
       "language": "C",
       "topics": [
         "forward-proxy",
@@ -739,7 +1054,7 @@
       "updatedAt": "2026-12-30T10:29:26Z",
       "createdAt": "2012-03-21T06:34:37Z",
       "pushedAt": "2026-12-30T10:26:59Z",
-      "downloadCount": 16046,
+      "downloadCount": 16440,
       "openIssuesCount": 488,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -757,8 +1072,8 @@
         }
       },
       "latestReleaseDate": "2026-12-12T07:54:58Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago"
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago"
     },
     {
       "id": 23664475,
@@ -771,8 +1086,8 @@
       "description": ":alarm_clock: :fire: A TCP proxy to simulate network and system conditions for chaos and resiliency testing",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Shopify/toxiproxy",
-      "stargazersCount": 12637,
-      "forksCount": 542,
+      "stargazersCount": 12638,
+      "forksCount": 543,
       "language": "Go",
       "topics": [
         "chaos",
@@ -786,11 +1101,11 @@
         "testing"
       ],
       "releasesUrl": "https://api.github.com/repos/Shopify/toxiproxy/releases{/id}",
-      "updatedAt": "2026-12-31T08:02:31Z",
+      "updatedAt": "2026-12-31T14:34:09Z",
       "createdAt": "2014-09-04T13:56:38Z",
       "pushedAt": "2026-12-29T07:01:47Z",
-      "downloadCount": 3046633,
-      "openIssuesCount": 152,
+      "downloadCount": 3051126,
+      "openIssuesCount": 154,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -807,8 +1122,8 @@
         }
       },
       "latestReleaseDate": "2026-10-14T18:26:53Z",
-      "releaseRecency": 77,
-      "releaseRecencyText": "Released 77 days ago"
+      "releaseRecency": 78,
+      "releaseRecencyText": "Released 78 days ago"
     },
     {
       "id": 1172617973,
@@ -821,15 +1136,15 @@
       "description": "Local MTProto proxy server for partial bypassing of Telegram loading",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Flowseal/tg-ws-proxy",
-      "stargazersCount": 12279,
-      "forksCount": 716,
+      "stargazersCount": 12286,
+      "forksCount": 717,
       "language": "Python",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Flowseal/tg-ws-proxy/releases{/id}",
-      "updatedAt": "2026-12-31T09:42:18Z",
+      "updatedAt": "2027-01-01T08:45:21Z",
       "createdAt": "2026-03-04T14:10:26Z",
       "pushedAt": "2026-12-13T15:12:40Z",
-      "downloadCount": 5196155,
+      "downloadCount": 5206722,
       "openIssuesCount": 325,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -851,8 +1166,8 @@
         }
       },
       "latestReleaseDate": "2026-11-23T09:29:33Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago"
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago"
     },
     {
       "id": 130578889,
@@ -865,7 +1180,7 @@
       "description": "A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/smartdns/smartdns",
-      "stargazersCount": 11586,
+      "stargazersCount": 11588,
       "forksCount": 1260,
       "language": "C",
       "topics": [
@@ -887,10 +1202,10 @@
         "stubby"
       ],
       "releasesUrl": "https://api.github.com/repos/smartdns/smartdns/releases{/id}",
-      "updatedAt": "2026-12-31T08:05:10Z",
+      "updatedAt": "2026-12-31T16:08:08Z",
       "createdAt": "2018-04-22T15:09:47Z",
-      "pushedAt": "2026-12-31T07:37:01Z",
-      "downloadCount": 622771,
+      "pushedAt": "2027-01-01T08:35:49Z",
+      "downloadCount": 624294,
       "openIssuesCount": 364,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -908,8 +1223,8 @@
         }
       },
       "latestReleaseDate": "2026-11-20T01:46:31Z",
-      "releaseRecency": 41,
-      "releaseRecencyText": "Released 41 days ago"
+      "releaseRecency": 42,
+      "releaseRecencyText": "Released 42 days ago"
     },
     {
       "id": 592283952,
@@ -922,7 +1237,7 @@
       "description": "eBPF-based Linux high-performance transparent proxy solution.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/daeuniverse/dae",
-      "stargazersCount": 6579,
+      "stargazersCount": 6580,
       "forksCount": 435,
       "language": "Go",
       "topics": [
@@ -936,10 +1251,10 @@
         "v2ray"
       ],
       "releasesUrl": "https://api.github.com/repos/daeuniverse/dae/releases{/id}",
-      "updatedAt": "2026-12-31T02:45:02Z",
+      "updatedAt": "2026-12-31T15:55:20Z",
       "createdAt": "2023-01-23T11:53:16Z",
       "pushedAt": "2026-11-21T12:17:34Z",
-      "downloadCount": 146796,
+      "downloadCount": 147088,
       "openIssuesCount": 155,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -953,8 +1268,8 @@
         }
       },
       "latestReleaseDate": "2026-11-21T06:20:08Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago"
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago"
     },
     {
       "id": 18551709,
@@ -967,8 +1282,8 @@
       "description": "3proxy - tiny free proxy server",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/3proxy/3proxy",
-      "stargazersCount": 5705,
-      "forksCount": 947,
+      "stargazersCount": 5703,
+      "forksCount": 948,
       "language": "C",
       "topics": [
         "accounting",
@@ -992,11 +1307,11 @@
         "traffic-shaping"
       ],
       "releasesUrl": "https://api.github.com/repos/3proxy/3proxy/releases{/id}",
-      "updatedAt": "2026-12-30T09:28:06Z",
+      "updatedAt": "2027-01-01T07:14:32Z",
       "createdAt": "2014-04-08T08:59:11Z",
       "pushedAt": "2026-12-28T07:49:12Z",
-      "downloadCount": 1170873,
-      "openIssuesCount": 18,
+      "downloadCount": 1171920,
+      "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -1009,8 +1324,8 @@
         }
       },
       "latestReleaseDate": "2026-12-20T16:58:07Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 163722349,
@@ -1023,7 +1338,7 @@
       "description": "Pomerium is an identity and context-aware access proxy.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pomerium/pomerium",
-      "stargazersCount": 5156,
+      "stargazersCount": 5157,
       "forksCount": 381,
       "language": "Go",
       "topics": [
@@ -1040,11 +1355,11 @@
         "zero-trust"
       ],
       "releasesUrl": "https://api.github.com/repos/pomerium/pomerium/releases{/id}",
-      "updatedAt": "2026-12-30T14:55:10Z",
+      "updatedAt": "2026-12-31T12:26:13Z",
       "createdAt": "2019-01-01T08:04:37Z",
-      "pushedAt": "2026-12-31T05:51:56Z",
-      "downloadCount": 110047,
-      "openIssuesCount": 209,
+      "pushedAt": "2027-01-01T02:05:49Z",
+      "downloadCount": 110366,
+      "openIssuesCount": 202,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -1057,8 +1372,8 @@
         }
       },
       "latestReleaseDate": "2026-12-15T19:12:59Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago"
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago"
     },
     {
       "id": 211206547,
@@ -1071,7 +1386,7 @@
       "description": "NextDNS CLI client (DoH Proxy)",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/nextdns/nextdns",
-      "stargazersCount": 4344,
+      "stargazersCount": 4347,
       "forksCount": 260,
       "language": "Go",
       "topics": [
@@ -1079,11 +1394,11 @@
         "dns-over-https"
       ],
       "releasesUrl": "https://api.github.com/repos/nextdns/nextdns/releases{/id}",
-      "updatedAt": "2026-12-31T07:46:04Z",
+      "updatedAt": "2027-01-01T10:18:37Z",
       "createdAt": "2019-09-27T00:50:59Z",
       "pushedAt": "2026-12-30T21:28:54Z",
-      "downloadCount": 827318,
-      "openIssuesCount": 35,
+      "downloadCount": 827786,
+      "openIssuesCount": 36,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -1096,8 +1411,8 @@
         }
       },
       "latestReleaseDate": "2026-11-15T23:02:27Z",
-      "releaseRecency": 45,
-      "releaseRecencyText": "Released 45 days ago"
+      "releaseRecency": 46,
+      "releaseRecencyText": "Released 46 days ago"
     },
     {
       "id": 1208430144,
@@ -1110,7 +1425,7 @@
       "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Mouseww/anything-analyzer",
-      "stargazersCount": 4051,
+      "stargazersCount": 4057,
       "forksCount": 720,
       "language": "TypeScript",
       "topics": [
@@ -1126,10 +1441,10 @@
         "traffic-analysis"
       ],
       "releasesUrl": "https://api.github.com/repos/Mouseww/anything-analyzer/releases{/id}",
-      "updatedAt": "2026-12-31T09:11:58Z",
+      "updatedAt": "2027-01-01T02:59:30Z",
       "createdAt": "2026-04-12T09:12:57Z",
       "pushedAt": "2026-12-11T12:11:35Z",
-      "downloadCount": 100944,
+      "downloadCount": 101229,
       "openIssuesCount": 53,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -1151,8 +1466,8 @@
         }
       },
       "latestReleaseDate": "2026-12-11T12:17:02Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago"
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago"
     },
     {
       "id": 66963716,
@@ -1166,7 +1481,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/DNSControl/dnscontrol",
       "stargazersCount": 4048,
-      "forksCount": 574,
+      "forksCount": 575,
       "language": "Go",
       "topics": [
         "dns",
@@ -1175,11 +1490,11 @@
         "infrastructure-as-code"
       ],
       "releasesUrl": "https://api.github.com/repos/DNSControl/dnscontrol/releases{/id}",
-      "updatedAt": "2026-12-31T01:48:38Z",
+      "updatedAt": "2026-12-31T14:40:58Z",
       "createdAt": "2016-08-30T17:42:30Z",
-      "pushedAt": "2026-12-30T16:42:09Z",
-      "downloadCount": 1312476,
-      "openIssuesCount": 42,
+      "pushedAt": "2026-12-31T21:00:07Z",
+      "downloadCount": 1314336,
+      "openIssuesCount": 36,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": false,
@@ -1192,8 +1507,804 @@
         }
       },
       "latestReleaseDate": "2026-12-19T20:13:47Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
+    },
+    {
+      "id": 1146425139,
+      "name": "ccx",
+      "fullName": "BenedictKing/ccx",
+      "owner": {
+        "login": "BenedictKing",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2107330?v=4"
+      },
+      "description": "Claude / Codex / Gemini API Proxy - CCX",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BenedictKing/ccx",
+      "stargazersCount": 3978,
+      "forksCount": 323,
+      "language": "Go",
+      "topics": [
+        "claude",
+        "codex",
+        "gemini"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BenedictKing/ccx/releases{/id}",
+      "updatedAt": "2026-12-31T14:42:03Z",
+      "createdAt": "2026-01-31T04:27:57Z",
+      "pushedAt": "2026-12-27T13:02:15Z",
+      "downloadCount": 383767,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-27T12:53:53Z"
+        },
+        "macos": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-27T12:53:53Z"
+        },
+        "linux": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-27T12:53:53Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-27T12:53:53Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
+    },
+    {
+      "id": 97128069,
+      "name": "glider",
+      "fullName": "nadoo/glider",
+      "owner": {
+        "login": "nadoo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/287492?v=4"
+      },
+      "description": "glider is a forward proxy with multiple protocols support, and also a dns/dhcp server with ipset management features.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nadoo/glider",
+      "stargazersCount": 3714,
+      "forksCount": 481,
+      "language": "Go",
+      "topics": [
+        "dhcp",
+        "dns",
+        "dnsmasq",
+        "go",
+        "golang",
+        "http-proxy",
+        "ipset",
+        "proxy",
+        "socks5",
+        "ssh-tunnel",
+        "transparent-proxy",
+        "tunnel",
+        "udp-proxy",
+        "websocket"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nadoo/glider/releases{/id}",
+      "updatedAt": "2026-12-27T05:38:41Z",
+      "createdAt": "2017-07-13T13:53:15Z",
+      "pushedAt": "2026-12-18T14:56:06Z",
+      "downloadCount": 134012,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v0.16.4",
+          "publishedAt": "2024-08-14T15:20:36Z"
+        }
+      },
+      "latestReleaseDate": "2024-08-14T15:20:36Z",
+      "releaseRecency": 869,
+      "releaseRecencyText": "Released 869 days ago"
+    },
+    {
+      "id": 1433352633,
+      "name": "Moltskin-Browser",
+      "fullName": "yushui2022/Moltskin-Browser",
+      "owner": {
+        "login": "yushui2022",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/117440161?v=4"
+      },
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yushui2022/Moltskin-Browser",
+      "stargazersCount": 3288,
+      "forksCount": 499,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "anti-detect-browser",
+        "browser-automation",
+        "claude-code",
+        "fingerprint-browser",
+        "mcp",
+        "mcp-server",
+        "multi-profile"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yushui2022/Moltskin-Browser/releases{/id}",
+      "updatedAt": "2027-01-01T10:12:57Z",
+      "createdAt": "2026-10-25T15:39:06Z",
+      "pushedAt": "2027-01-01T09:58:24Z",
+      "downloadCount": 19005,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.22",
+          "publishedAt": "2026-12-31T07:45:38Z"
+        },
+        "macos": {
+          "tag": "v1.0.22",
+          "publishedAt": "2026-12-31T07:45:38Z"
+        },
+        "linux": {
+          "tag": "v1.0.22",
+          "publishedAt": "2026-12-31T07:45:38Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T07:45:38Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 410179004,
+      "name": "mieru",
+      "fullName": "enfein/mieru",
+      "owner": {
+        "login": "enfein",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/83481737?v=4"
+      },
+      "description": "mieru is a socks5 / HTTP / HTTPS proxy to bypass censorship. 見える是一款 socks5 / HTTP / HTTPS 网络代理翻墙工具。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/enfein/mieru",
+      "stargazersCount": 2913,
+      "forksCount": 258,
+      "language": "Go",
+      "topics": [
+        "anti-censorship",
+        "clash",
+        "gfw",
+        "network",
+        "proxy",
+        "socks5",
+        "tunnel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/enfein/mieru/releases{/id}",
+      "updatedAt": "2027-01-01T06:58:22Z",
+      "createdAt": "2021-09-25T04:54:02Z",
+      "pushedAt": "2026-12-30T22:42:38Z",
+      "downloadCount": 562874,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v3.41.0",
+          "publishedAt": "2026-12-14T23:09:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-14T23:09:25Z",
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago"
+    },
+    {
+      "id": 128937968,
+      "name": "graftcp",
+      "fullName": "hmgle/graftcp",
+      "owner": {
+        "login": "hmgle",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1779916?v=4"
+      },
+      "description": "A flexible tool for redirecting a program's TCP, UDP, and DNS traffic to SOCKS5 or HTTP proxies.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/hmgle/graftcp",
+      "stargazersCount": 2649,
+      "forksCount": 208,
+      "language": "C",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/hmgle/graftcp/releases{/id}",
+      "updatedAt": "2026-12-31T06:51:45Z",
+      "createdAt": "2018-04-10T13:33:49Z",
+      "pushedAt": "2026-12-18T07:27:02Z",
+      "downloadCount": 75321,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v0.12.0",
+          "publishedAt": "2026-12-17T12:08:32Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T12:08:32Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
+    },
+    {
+      "id": 343316910,
+      "name": "q",
+      "fullName": "natesales/q",
+      "owner": {
+        "login": "natesales",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20391440?v=4"
+      },
+      "description": "A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/natesales/q",
+      "stargazersCount": 2577,
+      "forksCount": 108,
+      "language": "Go",
+      "topics": [
+        "dns-client",
+        "dns-over-https",
+        "dns-over-quic",
+        "dns-over-tls",
+        "doh",
+        "oblivious-dns-over-https"
+      ],
+      "releasesUrl": "https://api.github.com/repos/natesales/q/releases{/id}",
+      "updatedAt": "2026-12-30T12:11:20Z",
+      "createdAt": "2021-03-01T06:45:22Z",
+      "pushedAt": "2026-11-17T22:26:56Z",
+      "downloadCount": 82814,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v0.19.12",
+          "publishedAt": "2026-02-27T04:52:18Z"
+        }
+      },
+      "latestReleaseDate": "2026-02-27T04:52:18Z",
+      "releaseRecency": 308,
+      "releaseRecencyText": "Released 308 days ago"
+    },
+    {
+      "id": 604734888,
+      "name": "dnsChanger-desktop",
+      "fullName": "DnsChanger/dnsChanger-desktop",
+      "owner": {
+        "login": "DnsChanger",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126006054?v=4"
+      },
+      "description": "DNS Changer for Windows, Linux, Mac operating systems",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DnsChanger/dnsChanger-desktop",
+      "stargazersCount": 1403,
+      "forksCount": 119,
+      "language": "TypeScript",
+      "topics": [
+        "cli",
+        "dns-changer",
+        "electro",
+        "electron",
+        "electronjs",
+        "macos",
+        "nodejs",
+        "pc",
+        "radar-game",
+        "reactjs",
+        "shecan",
+        "typescript",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DnsChanger/dnsChanger-desktop/releases{/id}",
+      "updatedAt": "2027-01-01T09:36:17Z",
+      "createdAt": "2023-02-21T17:20:01Z",
+      "pushedAt": "2026-12-24T17:18:53Z",
+      "downloadCount": 6902830,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.3.14",
+          "publishedAt": "2026-08-25T00:51:40Z"
+        },
+        "macos": {
+          "tag": "v2.3.14",
+          "publishedAt": "2026-08-25T00:51:40Z"
+        },
+        "linux": {
+          "tag": "v2.3.14",
+          "publishedAt": "2026-08-25T00:51:40Z"
+        }
+      },
+      "latestReleaseDate": "2026-08-25T00:51:40Z",
+      "releaseRecency": 129,
+      "releaseRecencyText": "Released 129 days ago"
+    },
+    {
+      "id": 205726729,
+      "name": "encrypted-dns-server",
+      "fullName": "DNSCrypt/encrypted-dns-server",
+      "owner": {
+        "login": "DNSCrypt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34526273?v=4"
+      },
+      "description": "An easy to install, high-performance, zero maintenance proxy to run an encrypted DNS server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/DNSCrypt/encrypted-dns-server",
+      "stargazersCount": 1336,
+      "forksCount": 135,
+      "language": "Rust",
+      "topics": [
+        "anonymized",
+        "dns",
+        "dnscrypt",
+        "doh",
+        "privacy",
+        "proxy",
+        "server"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DNSCrypt/encrypted-dns-server/releases{/id}",
+      "updatedAt": "2026-12-31T20:44:43Z",
+      "createdAt": "2019-09-01T20:07:18Z",
+      "pushedAt": "2027-01-01T10:01:28Z",
+      "downloadCount": 11653,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "0.9.22",
+          "publishedAt": "2026-09-07T13:08:04Z"
+        }
+      },
+      "latestReleaseDate": "2026-09-07T13:08:04Z",
+      "releaseRecency": 115,
+      "releaseRecencyText": "Released 115 days ago"
+    },
+    {
+      "id": 151043940,
+      "name": "sdns",
+      "fullName": "semihalev/sdns",
+      "owner": {
+        "login": "semihalev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/539588?v=4"
+      },
+      "description": "A high-performance, recursive DNS resolver server with DNSSEC support, focused on preserving privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/semihalev/sdns",
+      "stargazersCount": 1098,
+      "forksCount": 76,
+      "language": "Go",
+      "topics": [
+        "dns",
+        "dns-over-https",
+        "dns-over-quic",
+        "dns-over-tls",
+        "dns-privacy",
+        "dns-resolver",
+        "dns-server",
+        "dnssec",
+        "edns",
+        "resolver"
+      ],
+      "releasesUrl": "https://api.github.com/repos/semihalev/sdns/releases{/id}",
+      "updatedAt": "2026-12-28T11:48:50Z",
+      "createdAt": "2018-10-01T06:13:46Z",
+      "pushedAt": "2026-12-31T11:45:34Z",
+      "downloadCount": 12395,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v1.9.4",
+          "publishedAt": "2026-12-31T08:00:59Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T08:00:59Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 300549409,
+      "name": "goshs",
+      "fullName": "goshs-labs/goshs",
+      "owner": {
+        "login": "goshs-labs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/288591202?v=4"
+      },
+      "description": "Feature-rich single-binary file server for red teamers and developers.  HTTP/S · WebDAV · FTP/SFTP · SMB · LDAP/S · NTLM hash capture · DNS/SMTP callbacks ·  TLS · Auth · Share links. A powerful python3 -m http.server replacement.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/goshs-labs/goshs",
+      "stargazersCount": 1049,
+      "forksCount": 65,
+      "language": "Go",
+      "topics": [
+        "capture-the-flag",
+        "ctf",
+        "devtools",
+        "dns-server",
+        "file-server",
+        "file-transfer",
+        "golang",
+        "http-server",
+        "https-server",
+        "kali-linux",
+        "ldap",
+        "ntlm",
+        "offensive-security",
+        "penetration-testing",
+        "red-teaming",
+        "security-tools",
+        "sftp",
+        "smb",
+        "smtp-server",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/goshs-labs/goshs/releases{/id}",
+      "updatedAt": "2027-01-01T03:35:11Z",
+      "createdAt": "2020-10-02T08:24:17Z",
+      "pushedAt": "2026-12-31T10:04:39Z",
+      "downloadCount": 59108,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v2.1.9",
+          "publishedAt": "2026-12-07T10:12:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-07T10:12:25Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
+    },
+    {
+      "id": 402212200,
+      "name": "super",
+      "fullName": "spr-networks/super",
+      "owner": {
+        "login": "spr-networks",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89275507?v=4"
+      },
+      "description": "One wifi password per device. Ad Blocking & Privacy Blocklists. Policy Based Network Access",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/spr-networks/super",
+      "stargazersCount": 924,
+      "forksCount": 72,
+      "language": "JavaScript",
+      "topics": [
+        "adblock",
+        "agent-isolation",
+        "alerting",
+        "coredns",
+        "golang",
+        "homelab",
+        "internet-filtering",
+        "kvm-server",
+        "nftables",
+        "parental-control",
+        "router",
+        "security",
+        "security-tools",
+        "self-hosted",
+        "vpn",
+        "wifi",
+        "wifi-security",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/spr-networks/super/releases{/id}",
+      "updatedAt": "2026-12-31T12:37:48Z",
+      "createdAt": "2021-09-01T21:50:47Z",
+      "pushedAt": "2026-12-19T22:47:33Z",
+      "downloadCount": 6703,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v1.3.8",
+          "publishedAt": "2026-12-17T21:35:02Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T21:35:02Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
+    },
+    {
+      "id": 966918218,
+      "name": "oxidns",
+      "fullName": "svenshi/oxidns",
+      "owner": {
+        "login": "svenshi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32831774?v=4"
+      },
+      "description": "A high-performance, programmable DNS engine in Rust with flexible pipeline-based routing.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/svenshi/oxidns",
+      "stargazersCount": 719,
+      "forksCount": 69,
+      "language": "Rust",
+      "topics": [
+        "dns",
+        "dns-engine",
+        "dns-server",
+        "forgedns",
+        "mosdns",
+        "pipeline",
+        "rust",
+        "rustdns"
+      ],
+      "releasesUrl": "https://api.github.com/repos/svenshi/oxidns/releases{/id}",
+      "updatedAt": "2027-01-01T05:06:19Z",
+      "createdAt": "2025-04-15T16:42:18Z",
+      "pushedAt": "2027-01-01T03:24:54Z",
+      "downloadCount": 18758,
+      "openIssuesCount": 40,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v1.7.1",
+          "publishedAt": "2026-11-12T05:48:55Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-12T05:48:55Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago"
+    },
+    {
+      "id": 190673829,
+      "name": "routedns",
+      "fullName": "folbricht/routedns",
+      "owner": {
+        "login": "folbricht",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3505107?v=4"
+      },
+      "description": "DNS stub resolver, proxy and router with support for DoT, DoH, DoQ, and DTLS",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/folbricht/routedns",
+      "stargazersCount": 643,
+      "forksCount": 87,
+      "language": "Go",
+      "topics": [
+        "dns",
+        "dns-client",
+        "dns-over-dtls",
+        "dns-over-https",
+        "dns-over-quic",
+        "dns-over-tls",
+        "dns-privacy",
+        "dns-server",
+        "doh",
+        "doq",
+        "dot",
+        "go",
+        "golang",
+        "pipelining"
+      ],
+      "releasesUrl": "https://api.github.com/repos/folbricht/routedns/releases{/id}",
+      "updatedAt": "2026-12-28T16:08:41Z",
+      "createdAt": "2019-06-07T01:43:23Z",
+      "pushedAt": "2027-01-01T05:27:41Z",
+      "downloadCount": 9232,
+      "openIssuesCount": 18,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.1.13",
+          "publishedAt": "2027-01-01T05:27:41Z"
+        },
+        "linux": {
+          "tag": "v1.1.13",
+          "publishedAt": "2027-01-01T05:27:41Z"
+        }
+      },
+      "latestReleaseDate": "2027-01-01T05:27:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1323533763,
+      "name": "Netrex",
+      "fullName": "UserJoo9/Netrex",
+      "owner": {
+        "login": "UserJoo9",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82382970?v=4"
+      },
+      "description": "Netrex: the open-source home gateway that shares one limited internet bundle fairly. Per-person quotas across every device, live usage, speed control, ad blocking, VPN and remote access. English & Arabic. (Formerly Quota Manager.)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/UserJoo9/Netrex",
+      "stargazersCount": 269,
+      "forksCount": 60,
+      "language": "Python",
+      "topics": [
+        "ftth",
+        "network-monitoring",
+        "network-programming",
+        "network-security",
+        "networking",
+        "python3",
+        "vdsl2"
+      ],
+      "releasesUrl": "https://api.github.com/repos/UserJoo9/Netrex/releases{/id}",
+      "updatedAt": "2026-12-30T21:47:49Z",
+      "createdAt": "2026-08-05T01:59:59Z",
+      "pushedAt": "2026-12-31T11:48:51Z",
+      "downloadCount": 3268,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v0.7.6",
+          "publishedAt": "2026-12-31T11:47:37Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T11:47:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1387508032,
+      "name": "yalqen",
+      "fullName": "YSamed/yalqen",
+      "owner": {
+        "login": "YSamed",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/149694749?v=4"
+      },
+      "description": "Just a browser. But yours. A free, open-source Chromium browser with spaces, vertical tabs, split view, an AI panel and built-in ad and tracker blocking. No browser account required. For macOS, Windows and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/YSamed/yalqen",
+      "stargazersCount": 152,
+      "forksCount": 19,
+      "language": "TypeScript",
+      "topics": [
+        "ad-blocker",
+        "ai-browser",
+        "arc-alternative",
+        "brave-alternative",
+        "browser",
+        "chrome-alternative",
+        "chromium",
+        "dia-alternative",
+        "firefox-alternative",
+        "linux",
+        "macos",
+        "open-source",
+        "orion-alternative",
+        "privacy",
+        "split-view",
+        "vertical-tabs",
+        "web-browser",
+        "windows",
+        "workspaces",
+        "zen-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/YSamed/yalqen/releases{/id}",
+      "updatedAt": "2026-12-31T13:37:11Z",
+      "createdAt": "2026-09-25T13:01:23Z",
+      "pushedAt": "2026-12-31T12:15:03Z",
+      "downloadCount": 12487,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.5.36",
+          "publishedAt": "2026-12-31T12:18:39Z"
+        },
+        "macos": {
+          "tag": "v0.5.36",
+          "publishedAt": "2026-12-31T12:18:39Z"
+        },
+        "linux": {
+          "tag": "v0.5.36",
+          "publishedAt": "2026-12-31T12:18:39Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T12:18:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1473552246,
+      "name": "ZolaRK",
+      "fullName": "FadedRK/ZolaRK",
+      "owner": {
+        "login": "FadedRK",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/105328746?v=4"
+      },
+      "description": "Feature-rich Zalo iOS tweak (TrollStore / Sideload / Rootless & Rootful Jailbreak): Anti-Recall, Global Themes, Liquid Glass UI, Privacy & Ad-Block, Call Recording, AI Reply & Trilingual (EN/VI/ZH) | Zalo 防撤回美化插件 | Chống thu hồi tin nhắn Zalo iOS",
+      "defaultBranch": "release",
+      "htmlUrl": "https://github.com/FadedRK/ZolaRK",
+      "stargazersCount": 134,
+      "forksCount": 3,
+      "language": "Objective-C",
+      "topics": [
+        "anti-recall",
+        "chong-thu-hoi",
+        "dylib",
+        "ios-tweak",
+        "jailbreak",
+        "liquid-glass",
+        "rootless",
+        "sideload",
+        "trollstore",
+        "zalo",
+        "zalo-ios",
+        "zalo-theme",
+        "zalo-tweak",
+        "zolark"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FadedRK/ZolaRK/releases{/id}",
+      "updatedAt": "2027-01-01T10:03:43Z",
+      "createdAt": "2026-11-26T18:47:03Z",
+      "pushedAt": "2026-12-28T08:34:11Z",
+      "downloadCount": 138,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "linux": {
+          "tag": "v1.5.1",
+          "publishedAt": "2026-12-22T14:10:20Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-22T14:10:20Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     }
   ]
 }

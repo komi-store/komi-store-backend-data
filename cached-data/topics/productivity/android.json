@@ -1,9 +1,895 @@
 {
   "category": "topics/productivity",
   "platform": "android",
-  "lastUpdated": "2026-12-31T09:11:44.497227Z",
-  "totalCount": 5,
+  "lastUpdated": "2027-01-01T09:35:35.040904Z",
+  "totalCount": 24,
   "repositories": [
+    {
+      "id": 857694796,
+      "name": "Prism-File-Explorer",
+      "fullName": "Raival-e/Prism-File-Explorer",
+      "owner": {
+        "login": "Raival-e",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/81700082?v=4"
+      },
+      "description": "A modern, feature-rich, and lightweight file manager for Android, built entirely with Kotlin and Jetpack Compose.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Raival-e/Prism-File-Explorer",
+      "stargazersCount": 1396,
+      "forksCount": 91,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fileexplorer",
+        "jetpack-compose",
+        "kotlin",
+        "material-ui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Raival-e/Prism-File-Explorer/releases{/id}",
+      "updatedAt": "2026-12-30T21:39:04Z",
+      "createdAt": "2024-09-15T11:08:12Z",
+      "pushedAt": "2026-10-31T02:57:12Z",
+      "downloadCount": 54457,
+      "openIssuesCount": 86,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.2",
+          "publishedAt": "2025-09-12T13:45:11Z"
+        }
+      },
+      "latestReleaseDate": "2025-09-12T13:45:11Z",
+      "releaseRecency": 475,
+      "releaseRecencyText": "Released 475 days ago"
+    },
+    {
+      "id": 1421631914,
+      "name": "Strata",
+      "fullName": "CluvexStudio/Strata",
+      "owner": {
+        "login": "CluvexStudio",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125141320?v=4"
+      },
+      "description": "An open-source file manager for Android: two panes, archives, APK and DEX editing, a code editor, network storages and an encrypted vault. No ads, no accounts, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CluvexStudio/Strata",
+      "stargazersCount": 225,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "7zip",
+        "android",
+        "android-file-manager",
+        "apk",
+        "apk-signer",
+        "dex",
+        "file-manager",
+        "ftp",
+        "hex-editor",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "root",
+        "rust",
+        "sftp",
+        "shizuku",
+        "smali",
+        "smb",
+        "termux",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CluvexStudio/Strata/releases{/id}",
+      "updatedAt": "2027-01-01T03:30:18Z",
+      "createdAt": "2026-10-16T04:16:39Z",
+      "pushedAt": "2026-10-16T10:57:56Z",
+      "downloadCount": 7556,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-10-16T11:09:00Z"
+        }
+      },
+      "latestReleaseDate": "2026-10-16T11:09:00Z",
+      "releaseRecency": 76,
+      "releaseRecencyText": "Released 76 days ago"
+    },
+    {
+      "id": 1341997485,
+      "name": "TeleDrive",
+      "fullName": "Mahmud0808/TeleDrive",
+      "owner": {
+        "login": "Mahmud0808",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29881338?v=4"
+      },
+      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Mahmud0808/TeleDrive",
+      "stargazersCount": 1482,
+      "forksCount": 173,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "backup",
+        "cloud-storage",
+        "compose-multiplatform",
+        "encryption",
+        "file-manager",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "material-you",
+        "tdlib",
+        "telegram",
+        "windows-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Mahmud0808/TeleDrive/releases{/id}",
+      "updatedAt": "2027-01-01T08:47:20Z",
+      "createdAt": "2026-08-21T16:10:36Z",
+      "pushedAt": "2026-12-29T14:03:00Z",
+      "downloadCount": 53561,
+      "openIssuesCount": 65,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.1",
+          "publishedAt": "2026-12-15T07:03:20Z"
+        },
+        "windows": {
+          "tag": "v1.8.1",
+          "publishedAt": "2026-12-15T07:03:20Z"
+        },
+        "macos": {
+          "tag": "v1.8.1",
+          "publishedAt": "2026-12-15T07:03:20Z"
+        },
+        "linux": {
+          "tag": "v1.8.1",
+          "publishedAt": "2026-12-15T07:03:20Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-15T07:03:20Z",
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago"
+    },
+    {
+      "id": 135088590,
+      "name": "MaterialFiles",
+      "fullName": "zhanghai/MaterialFiles",
+      "owner": {
+        "login": "zhanghai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4469895?v=4"
+      },
+      "description": "Material Design file manager for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/zhanghai/MaterialFiles",
+      "stargazersCount": 9956,
+      "forksCount": 854,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "file-manager",
+        "kotlin",
+        "kotlin-android",
+        "material-design"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zhanghai/MaterialFiles/releases{/id}",
+      "updatedAt": "2027-01-01T09:44:16Z",
+      "createdAt": "2018-05-27T23:22:03Z",
+      "pushedAt": "2026-10-15T07:33:48Z",
+      "downloadCount": 435580,
+      "openIssuesCount": 643,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.5",
+          "publishedAt": "2026-09-20T06:28:21Z"
+        }
+      },
+      "latestReleaseDate": "2026-09-20T06:28:21Z",
+      "releaseRecency": 103,
+      "releaseRecencyText": "Released 103 days ago"
+    },
+    {
+      "id": 491202920,
+      "name": "MyBrain",
+      "fullName": "mhss1/MyBrain",
+      "owner": {
+        "login": "mhss1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58703865?v=4"
+      },
+      "description": "All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mhss1/MyBrain",
+      "stargazersCount": 2279,
+      "forksCount": 203,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chatbot",
+        "clean-architecture",
+        "gemini",
+        "gpt",
+        "jetpack-compose",
+        "koin",
+        "kotlin",
+        "kotlin-multiplatform",
+        "ktor",
+        "local-first",
+        "mvi",
+        "mvvm",
+        "notes-app",
+        "privacy",
+        "productivity",
+        "productivity-app",
+        "second-brain"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mhss1/MyBrain/releases{/id}",
+      "updatedAt": "2026-12-30T19:25:55Z",
+      "createdAt": "2022-05-11T17:06:31Z",
+      "pushedAt": "2026-12-05T11:36:41Z",
+      "downloadCount": 25663,
+      "openIssuesCount": 36,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.0",
+          "publishedAt": "2026-12-05T11:36:42Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-05T11:36:42Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago"
+    },
+    {
+      "id": 21833183,
+      "name": "AmazeFileManager",
+      "fullName": "TeamAmaze/AmazeFileManager",
+      "owner": {
+        "login": "TeamAmaze",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30984365?v=4"
+      },
+      "description": "Material design file manager for Android",
+      "defaultBranch": "release/4.0",
+      "htmlUrl": "https://github.com/TeamAmaze/AmazeFileManager",
+      "stargazersCount": 6549,
+      "forksCount": 1738,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fdroid",
+        "filemanager",
+        "frontend",
+        "java",
+        "kotlin",
+        "material-design",
+        "mobile",
+        "mvvm",
+        "playstore",
+        "rxjava"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TeamAmaze/AmazeFileManager/releases{/id}",
+      "updatedAt": "2027-01-01T08:57:44Z",
+      "createdAt": "2014-07-14T19:47:53Z",
+      "pushedAt": "2026-12-31T16:49:18Z",
+      "downloadCount": 391894,
+      "openIssuesCount": 667,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.11.5",
+          "publishedAt": "2026-11-29T19:23:27Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-29T19:23:27Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago"
+    },
+    {
+      "id": 1359971166,
+      "name": "twig",
+      "fullName": "dev2ex/twig",
+      "owner": {
+        "login": "dev2ex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/141261048?v=4"
+      },
+      "description": "Dual-pane Android file manager: local storage, archives, FTP, SFTP, SMB, NFS, WebDAV, S3, restic and Jellyfin/Emby in one tree. Plain Kotlin, compact APK.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dev2ex/twig",
+      "stargazersCount": 289,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "archive",
+        "dual-pane",
+        "emby",
+        "file-explorer",
+        "file-manager",
+        "ftp",
+        "jellyfin",
+        "kotlin",
+        "nfs",
+        "restic",
+        "s3",
+        "sftp",
+        "smb",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dev2ex/twig/releases{/id}",
+      "updatedAt": "2027-01-01T10:02:23Z",
+      "createdAt": "2026-09-07T08:33:58Z",
+      "pushedAt": "2027-01-01T08:40:55Z",
+      "downloadCount": 19819,
+      "openIssuesCount": 25,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.20.2",
+          "publishedAt": "2026-12-31T17:33:52Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T17:33:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1438677536,
+      "name": "OpenManager",
+      "fullName": "uamo11/OpenManager",
+      "owner": {
+        "login": "uamo11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/300692660?v=4"
+      },
+      "description": "Dual-panel Android file manager & reverse engineering suite (MT Manager alternative). DEX/Smali & HEX editor, Apktool, AntiSplit, ARSC/AXML editor, Shizuku & Root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/uamo11/OpenManager",
+      "stargazersCount": 1101,
+      "forksCount": 102,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "antisplit",
+        "apksigner",
+        "apktool",
+        "dex-editor",
+        "dual-panel",
+        "file-manager",
+        "hex-editor",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "mt-manager",
+        "reverse-engineering",
+        "root",
+        "shizuku",
+        "smali"
+      ],
+      "releasesUrl": "https://api.github.com/repos/uamo11/OpenManager/releases{/id}",
+      "updatedAt": "2027-01-01T10:19:58Z",
+      "createdAt": "2026-10-29T16:28:14Z",
+      "pushedAt": "2027-01-01T09:52:27Z",
+      "downloadCount": 38762,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.8.43",
+          "publishedAt": "2027-01-01T08:12:26Z"
+        }
+      },
+      "latestReleaseDate": "2027-01-01T08:12:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 496918131,
+      "name": "File-Manager",
+      "fullName": "FossifyOrg/File-Manager",
+      "owner": {
+        "login": "FossifyOrg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/152776864?v=4"
+      },
+      "description": "Easy app for managing your files without ads, respecting your privacy & security",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FossifyOrg/File-Manager",
+      "stargazersCount": 1982,
+      "forksCount": 156,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "file-manager",
+        "foss",
+        "kotlin",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FossifyOrg/File-Manager/releases{/id}",
+      "updatedAt": "2027-01-01T05:07:28Z",
+      "createdAt": "2022-05-27T08:26:08Z",
+      "pushedAt": "2027-01-01T05:02:26Z",
+      "downloadCount": 156295,
+      "openIssuesCount": 116,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "1.6.5",
+          "publishedAt": "2026-11-21T17:08:59Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-21T17:08:59Z",
+      "releaseRecency": 40,
+      "releaseRecencyText": "Released 40 days ago"
+    },
+    {
+      "id": 107244490,
+      "name": "KeePassDX",
+      "fullName": "Kunzisoft/KeePassDX",
+      "owner": {
+        "login": "Kunzisoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22522604?v=4"
+      },
+      "description": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Kunzisoft/KeePassDX",
+      "stargazersCount": 8039,
+      "forksCount": 482,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "autofill",
+        "credential-manager",
+        "fingerprint",
+        "keepass",
+        "keepass-dx",
+        "keepassdx",
+        "material",
+        "material-design",
+        "passkey",
+        "passkeys",
+        "password-manager",
+        "prf",
+        "vault"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kunzisoft/KeePassDX/releases{/id}",
+      "updatedAt": "2027-01-01T09:13:22Z",
+      "createdAt": "2017-10-17T09:08:57Z",
+      "pushedAt": "2026-12-24T16:37:07Z",
+      "downloadCount": 552779,
+      "openIssuesCount": 600,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "4.6.3",
+          "publishedAt": "2026-12-24T16:43:13Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-24T16:43:13Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
+    },
+    {
+      "id": 680275879,
+      "name": "FocusBloom",
+      "fullName": "joelkanyi/FocusBloom",
+      "owner": {
+        "login": "joelkanyi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50293753?v=4"
+      },
+      "description": "A Kotlin Multiplatform app that helps users enhance their productivity and time management skills through focused work intervals and short breaks.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/joelkanyi/FocusBloom",
+      "stargazersCount": 589,
+      "forksCount": 73,
+      "language": "Kotlin",
+      "topics": [
+        "cmp",
+        "compose-multiplatform",
+        "kmp",
+        "kotlin-multiplatform",
+        "sqldelight"
+      ],
+      "releasesUrl": "https://api.github.com/repos/joelkanyi/FocusBloom/releases{/id}",
+      "updatedAt": "2026-12-28T03:37:02Z",
+      "createdAt": "2023-08-18T19:22:49Z",
+      "pushedAt": "2026-12-10T22:22:40Z",
+      "downloadCount": 394,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.5",
+          "publishedAt": "2024-06-19T07:50:36Z"
+        },
+        "windows": {
+          "tag": "1.0.5",
+          "publishedAt": "2024-06-19T07:50:36Z"
+        },
+        "macos": {
+          "tag": "1.0.5",
+          "publishedAt": "2024-06-19T07:50:36Z"
+        },
+        "linux": {
+          "tag": "1.0.5",
+          "publishedAt": "2024-06-19T07:50:36Z"
+        }
+      },
+      "latestReleaseDate": "2024-06-19T07:50:36Z",
+      "releaseRecency": 926,
+      "releaseRecencyText": "Released 926 days ago"
+    },
+    {
+      "id": 1170204639,
+      "name": "NewTermux",
+      "fullName": "The412Banner/NewTermux",
+      "owner": {
+        "login": "The412Banner",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205237651?v=4"
+      },
+      "description": "Termux fork with modernized UI: accent colors, terminal themes, Oh My Zsh, text expansion, SSH manager, custom drawer buttons, file manager, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/The412Banner/NewTermux",
+      "stargazersCount": 162,
+      "forksCount": 31,
+      "language": "Java",
+      "topics": [
+        "android",
+        "newtermux",
+        "terminal",
+        "termux"
+      ],
+      "releasesUrl": "https://api.github.com/repos/The412Banner/NewTermux/releases{/id}",
+      "updatedAt": "2026-12-31T19:31:42Z",
+      "createdAt": "2026-03-01T21:08:03Z",
+      "pushedAt": "2026-12-29T22:54:32Z",
+      "downloadCount": 7820,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.0",
+          "publishedAt": "2026-12-29T22:26:43Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-29T22:26:43Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1277667808,
+      "name": "MP-Manager",
+      "fullName": "AbdurazaaqMohammed/MP-Manager",
+      "owner": {
+        "login": "AbdurazaaqMohammed",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/56937889?v=4"
+      },
+      "description": "Dual pane Android file manager with focus on APKs",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AbdurazaaqMohammed/MP-Manager",
+      "stargazersCount": 1286,
+      "forksCount": 174,
+      "language": "Java",
+      "topics": [
+        "android-filemanager",
+        "apk",
+        "apk-security",
+        "filemanager",
+        "mt-manager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AbdurazaaqMohammed/MP-Manager/releases{/id}",
+      "updatedAt": "2027-01-01T08:47:48Z",
+      "createdAt": "2026-06-23T05:02:07Z",
+      "pushedAt": "2027-01-01T07:10:09Z",
+      "downloadCount": 51821,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.4",
+          "publishedAt": "2026-12-17T03:12:01Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T03:12:01Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
+    },
+    {
+      "id": 1238646111,
+      "name": "NFile",
+      "fullName": "Senzme/NFile",
+      "owner": {
+        "login": "Senzme",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/251112273?v=4"
+      },
+      "description": "A Beautiful File Manager",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Senzme/NFile",
+      "stargazersCount": 481,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "beautiful-ui",
+        "file",
+        "file-manager",
+        "filemanager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Senzme/NFile/releases{/id}",
+      "updatedAt": "2026-12-30T13:33:01Z",
+      "createdAt": "2026-05-14T10:10:01Z",
+      "pushedAt": "2026-08-11T04:36:48Z",
+      "downloadCount": 72417,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.43",
+          "publishedAt": "2026-07-04T09:25:07Z"
+        }
+      },
+      "latestReleaseDate": "2026-07-04T09:25:07Z",
+      "releaseRecency": 181,
+      "releaseRecencyText": "Released 181 days ago"
+    },
+    {
+      "id": 834899046,
+      "name": "whph",
+      "fullName": "ahmet-cetinkaya/whph",
+      "owner": {
+        "login": "ahmet-cetinkaya",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/53148314?v=4"
+      },
+      "description": "WHPH is a comprehensive productivity app designed to help you manage tasks, develop new habits, and optimize your time.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ahmet-cetinkaya/whph",
+      "stargazersCount": 444,
+      "forksCount": 30,
+      "language": "Dart",
+      "topics": [
+        "app",
+        "cross-platform",
+        "flutter",
+        "foss",
+        "habit-tracking",
+        "task-manager",
+        "time-management"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ahmet-cetinkaya/whph/releases{/id}",
+      "updatedAt": "2026-12-30T12:49:28Z",
+      "createdAt": "2024-07-28T17:27:37Z",
+      "pushedAt": "2027-01-01T10:10:25Z",
+      "downloadCount": 17464,
+      "openIssuesCount": 46,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.24.5",
+          "publishedAt": "2026-12-31T21:38:48Z"
+        },
+        "windows": {
+          "tag": "v0.24.5",
+          "publishedAt": "2026-12-31T21:38:48Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T21:38:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1322435165,
+      "name": "TVFileBox",
+      "fullName": "w1lli4m666-droid/TVFileBox",
+      "owner": {
+        "login": "w1lli4m666-droid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268493782?v=4"
+      },
+      "description": "file manager for android TV",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/w1lli4m666-droid/TVFileBox",
+      "stargazersCount": 221,
+      "forksCount": 11,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/w1lli4m666-droid/TVFileBox/releases{/id}",
+      "updatedAt": "2027-01-01T02:42:44Z",
+      "createdAt": "2026-08-04T02:57:42Z",
+      "pushedAt": "2026-08-15T00:08:07Z",
+      "downloadCount": 4691,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.5",
+          "publishedAt": "2026-08-15T00:08:07Z"
+        }
+      },
+      "latestReleaseDate": "2026-08-15T00:08:07Z",
+      "releaseRecency": 139,
+      "releaseRecencyText": "Released 139 days ago"
+    },
+    {
+      "id": 1298367827,
+      "name": "XFiles",
+      "fullName": "Local1stDotApp/XFiles",
+      "owner": {
+        "login": "Local1stDotApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/94167227?v=4"
+      },
+      "description": "Offline, open-source Android file manager (X-plore-style, Material 3 Expressive). No network, no telemetry.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Local1stDotApp/XFiles",
+      "stargazersCount": 153,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Local1stDotApp/XFiles/releases{/id}",
+      "updatedAt": "2026-12-31T20:21:01Z",
+      "createdAt": "2026-07-12T14:52:21Z",
+      "pushedAt": "2027-01-01T01:59:52Z",
+      "downloadCount": 7368,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-12-20T12:34:36Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-20T12:34:36Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
+    },
+    {
+      "id": 1264846533,
+      "name": "ultimate-file-manager-pro",
+      "fullName": "Kilowatch/ultimate-file-manager-pro",
+      "owner": {
+        "login": "Kilowatch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/292374904?v=4"
+      },
+      "description": "Ultimate File Manager Pro",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Kilowatch/ultimate-file-manager-pro",
+      "stargazersCount": 459,
+      "forksCount": 22,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Kilowatch/ultimate-file-manager-pro/releases{/id}",
+      "updatedAt": "2026-12-30T09:34:24Z",
+      "createdAt": "2026-06-10T08:27:10Z",
+      "pushedAt": "2026-12-31T15:14:13Z",
+      "downloadCount": 37101,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.8",
+          "publishedAt": "2026-12-28T20:24:44Z"
+        },
+        "windows": {
+          "tag": "v2.3.8",
+          "publishedAt": "2026-12-28T20:24:44Z"
+        },
+        "linux": {
+          "tag": "v2.3.8",
+          "publishedAt": "2026-12-28T20:24:44Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-28T20:24:44Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
+    },
+    {
+      "id": 1324919741,
+      "name": "RippleFiles-FileManager",
+      "fullName": "GokulSB/RippleFiles-FileManager",
+      "owner": {
+        "login": "GokulSB",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/108936229?v=4"
+      },
+      "description": null,
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GokulSB/RippleFiles-FileManager",
+      "stargazersCount": 194,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/GokulSB/RippleFiles-FileManager/releases{/id}",
+      "updatedAt": "2026-12-31T11:17:16Z",
+      "createdAt": "2026-08-06T07:55:12Z",
+      "pushedAt": "2026-12-10T07:26:55Z",
+      "downloadCount": 11770,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "V4.0",
+          "publishedAt": "2026-12-08T08:14:39Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-08T08:14:39Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago"
+    },
     {
       "id": 78243781,
       "name": "super-productivity",
@@ -15,8 +901,8 @@
       "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/super-productivity/super-productivity",
-      "stargazersCount": 25059,
-      "forksCount": 2544,
+      "stargazersCount": 25088,
+      "forksCount": 2552,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -41,11 +927,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
-      "updatedAt": "2026-12-31T08:46:59Z",
+      "updatedAt": "2027-01-01T10:04:27Z",
       "createdAt": "2017-01-06T22:30:58Z",
-      "pushedAt": "2026-12-31T04:00:22Z",
-      "downloadCount": 1952676,
-      "openIssuesCount": 1305,
+      "pushedAt": "2027-01-01T08:32:56Z",
+      "downloadCount": 1957679,
+      "openIssuesCount": 1326,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
@@ -70,266 +956,212 @@
         }
       },
       "latestReleaseDate": "2026-12-30T19:47:48Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
-    },
-    {
-      "id": 92111509,
-      "name": "Trilium",
-      "fullName": "TriliumNext/Trilium",
-      "owner": {
-        "login": "TriliumNext",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/160046342?v=4"
-      },
-      "description": "Build your personal knowledge base with Trilium Notes",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TriliumNext/Trilium",
-      "stargazersCount": 39784,
-      "forksCount": 2725,
-      "language": "TypeScript",
-      "topics": [
-        "electron",
-        "electron-app",
-        "knowledge-base",
-        "knowledge-graph",
-        "knowledge-management",
-        "knowledge-management-graph",
-        "local-first",
-        "note-managment",
-        "note-taker",
-        "note-taking",
-        "notebook",
-        "notes",
-        "notes-app",
-        "personal-knowledge-base",
-        "personal-wiki",
-        "scriptable",
-        "self-hosted",
-        "self-hosting",
-        "wiki"
-      ],
-      "releasesUrl": "https://api.github.com/repos/TriliumNext/Trilium/releases{/id}",
-      "updatedAt": "2026-12-31T09:22:13Z",
-      "createdAt": "2017-05-23T00:30:20Z",
-      "pushedAt": "2026-12-31T09:50:58Z",
-      "downloadCount": 1215350,
-      "openIssuesCount": 622,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.109.0",
-          "publishedAt": "2026-12-25T19:27:08Z"
-        },
-        "windows": {
-          "tag": "v0.109.0",
-          "publishedAt": "2026-12-25T19:27:08Z"
-        },
-        "macos": {
-          "tag": "v0.109.0",
-          "publishedAt": "2026-12-25T19:27:08Z"
-        },
-        "linux": {
-          "tag": "v0.109.0",
-          "publishedAt": "2026-12-25T19:27:08Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-25T19:27:08Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
-    },
-    {
-      "id": 353775942,
-      "name": "notesnook",
-      "fullName": "streetwriters/notesnook",
-      "owner": {
-        "login": "streetwriters",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/63662537?v=4"
-      },
-      "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/streetwriters/notesnook",
-      "stargazersCount": 15137,
-      "forksCount": 1069,
-      "language": "TypeScript",
-      "topics": [
-        "asp-net-core",
-        "dotnet-core",
-        "electron",
-        "foss",
-        "hacktoberfest",
-        "note-managment",
-        "note-taking",
-        "note-taking-app",
-        "notebook",
-        "notes",
-        "notes-app",
-        "open-source",
-        "opensource",
-        "privacy",
-        "productivity",
-        "react",
-        "react-native",
-        "reactjs",
-        "self-hosted"
-      ],
-      "releasesUrl": "https://api.github.com/repos/streetwriters/notesnook/releases{/id}",
-      "updatedAt": "2026-12-31T08:25:26Z",
-      "createdAt": "2021-04-01T17:25:54Z",
-      "pushedAt": "2026-12-31T09:21:22Z",
-      "downloadCount": 9478690,
-      "openIssuesCount": 1248,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
-      "platformReleases": {
-        "android": {
-          "tag": "3.4.19-android",
-          "publishedAt": "2026-12-29T10:33:38Z"
-        },
-        "windows": {
-          "tag": "v3.4.15",
-          "publishedAt": "2026-12-12T07:43:22Z"
-        },
-        "macos": {
-          "tag": "v3.4.15",
-          "publishedAt": "2026-12-12T07:43:22Z"
-        },
-        "linux": {
-          "tag": "v3.4.15",
-          "publishedAt": "2026-12-12T07:43:22Z"
-        }
-      },
-      "latestReleaseDate": "2026-12-29T10:33:38Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday"
     },
     {
-      "id": 838659679,
-      "name": "note-gen",
-      "fullName": "codexu/note-gen",
+      "id": 1263054462,
+      "name": "ZenFile",
+      "fullName": "l930203811/ZenFile",
       "owner": {
-        "login": "codexu",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/15899990?v=4"
+        "login": "l930203811",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/188422322?v=4"
       },
-      "description": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/codexu/note-gen",
-      "stargazersCount": 13187,
-      "forksCount": 1015,
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "ai-notes",
-        "knowledge-base",
-        "knowledge-management",
-        "llm",
-        "local-first",
-        "markdown",
-        "markdown-editor",
-        "mcp",
-        "nextjs",
-        "note-taking",
-        "open-source",
-        "personal-knowledge-management",
-        "rag",
-        "tauri",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/codexu/note-gen/releases{/id}",
-      "updatedAt": "2026-12-31T06:17:57Z",
-      "createdAt": "2024-08-06T05:20:16Z",
-      "pushedAt": "2026-12-27T23:23:25Z",
-      "downloadCount": 292801,
-      "openIssuesCount": 108,
+      "description": "一款现代化、精美、丰富的安卓文件管理器 。 Modern, elegant, and fully-featured - a next-gen file manager for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/l930203811/ZenFile",
+      "stargazersCount": 251,
+      "forksCount": 9,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/l930203811/ZenFile/releases{/id}",
+      "updatedAt": "2026-12-31T06:51:24Z",
+      "createdAt": "2026-06-08T15:19:58Z",
+      "pushedAt": "2026-12-29T08:04:20Z",
+      "downloadCount": 33052,
+      "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
-      "hasInstallersWindows": true,
-      "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "note-gen-v0.43.0",
-          "publishedAt": "2026-12-27T14:20:16Z"
-        },
-        "windows": {
-          "tag": "note-gen-v0.43.0",
-          "publishedAt": "2026-12-27T14:20:16Z"
-        },
-        "macos": {
-          "tag": "note-gen-v0.43.0",
-          "publishedAt": "2026-12-27T14:20:16Z"
-        },
-        "linux": {
-          "tag": "note-gen-v0.43.0",
-          "publishedAt": "2026-12-27T14:20:16Z"
+          "tag": "v3.9.11",
+          "publishedAt": "2026-12-29T05:28:54Z"
         }
       },
-      "latestReleaseDate": "2026-12-27T14:20:16Z",
+      "latestReleaseDate": "2026-12-29T05:28:54Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago"
     },
     {
-      "id": 877230294,
-      "name": "blinko",
-      "fullName": "blinkospace/blinko",
+      "id": 1009719992,
+      "name": "Focus",
+      "fullName": "Appaxaap/Focus",
       "owner": {
-        "login": "blinkospace",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/210232737?v=4"
+        "login": "Appaxaap",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/101052048?v=4"
       },
-      "description": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
+      "description": "Offline-first Eisenhower Matrix productivity app",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/blinkospace/blinko",
-      "stargazersCount": 11359,
-      "forksCount": 821,
-      "language": "TypeScript",
+      "htmlUrl": "https://github.com/Appaxaap/Focus",
+      "stargazersCount": 242,
+      "forksCount": 12,
+      "language": "Dart",
       "topics": [
-        "markdown",
-        "memos",
-        "nextjs",
-        "notebook",
-        "openai",
-        "postgres",
-        "react",
-        "self-hosted"
+        "eisenhower-matrix",
+        "eisenhower-method-of-prioritization",
+        "offline-first",
+        "priority",
+        "productivity",
+        "tools"
       ],
-      "releasesUrl": "https://api.github.com/repos/blinkospace/blinko/releases{/id}",
-      "updatedAt": "2026-12-31T09:17:28Z",
-      "createdAt": "2024-10-23T10:04:59Z",
-      "pushedAt": "2026-12-08T14:05:26Z",
-      "downloadCount": 41948,
-      "openIssuesCount": 474,
+      "releasesUrl": "https://api.github.com/repos/Appaxaap/Focus/releases{/id}",
+      "updatedAt": "2026-12-29T00:56:42Z",
+      "createdAt": "2025-06-27T15:41:12Z",
+      "pushedAt": "2026-08-23T14:22:00Z",
+      "downloadCount": 5847,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": false,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-2.2.8",
+          "publishedAt": "2026-08-20T06:12:03Z"
+        },
+        "linux": {
+          "tag": "linux-2.2.4",
+          "publishedAt": "2026-06-06T09:43:58Z"
+        },
+        "windows": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-04-16T10:47:32Z"
+        }
+      },
+      "latestReleaseDate": "2026-08-20T06:12:03Z",
+      "releaseRecency": 134,
+      "releaseRecencyText": "Released 134 days ago"
+    },
+    {
+      "id": 438273927,
+      "name": "Bakabase",
+      "fullName": "anobaka/Bakabase",
+      "owner": {
+        "login": "anobaka",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2888789?v=4"
+      },
+      "description": "Open-source local media manager for anime, manga, artwork, audio, ebooks, games & creator assets—files stay in place on PC & NAS. 开源本地媒体管理工具，统一整理电脑、多硬盘与 NAS 上的动画、漫画、图集、音声、小说、本地与 Steam 游戏及影音素材，支持 Bangumi/TMDB/DLsite 补全与自定义多维筛选。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/anobaka/Bakabase",
+      "stargazersCount": 579,
+      "forksCount": 22,
+      "language": "C#",
+      "topics": [
+        "acg",
+        "anime",
+        "anime-manager",
+        "asset-manager",
+        "audio-manager",
+        "bangumi",
+        "comic",
+        "dlsite",
+        "docker",
+        "file-processor",
+        "game-manager",
+        "image-manager",
+        "local-first",
+        "manga",
+        "media-manager",
+        "nas",
+        "novel",
+        "self-hosted",
+        "steam",
+        "tmdb"
+      ],
+      "releasesUrl": "https://api.github.com/repos/anobaka/Bakabase/releases{/id}",
+      "updatedAt": "2026-12-31T12:15:44Z",
+      "createdAt": "2021-12-14T14:00:11Z",
+      "pushedAt": "2026-12-31T14:46:22Z",
+      "downloadCount": 7094,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "hasInstallersWindows": true,
       "hasInstallersMacos": true,
-      "hasInstallersLinux": true,
+      "hasInstallersLinux": false,
       "platformReleases": {
         "android": {
-          "tag": "1.8.9",
-          "publishedAt": "2026-11-05T02:51:35Z"
+          "tag": "mobile-v2.3.0",
+          "publishedAt": "2026-12-30T07:13:01Z"
         },
         "windows": {
-          "tag": "1.8.9",
-          "publishedAt": "2026-11-05T02:51:35Z"
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-04T08:28:19Z"
         },
         "macos": {
-          "tag": "1.8.9",
-          "publishedAt": "2026-11-05T02:51:35Z"
-        },
-        "linux": {
-          "tag": "1.8.9",
-          "publishedAt": "2026-11-05T02:51:35Z"
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-04T08:28:19Z"
         }
       },
-      "latestReleaseDate": "2026-11-05T02:51:35Z",
-      "releaseRecency": 56,
-      "releaseRecencyText": "Released 56 days ago"
+      "latestReleaseDate": "2026-12-30T07:13:01Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1023135889,
+      "name": "priospace",
+      "fullName": "AnoyRC/priospace",
+      "owner": {
+        "login": "AnoyRC",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38689344?v=4"
+      },
+      "description": "All-in-one Productivity App",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AnoyRC/priospace",
+      "stargazersCount": 567,
+      "forksCount": 49,
+      "language": "JavaScript",
+      "topics": [
+        "ios",
+        "mac",
+        "open-source",
+        "private",
+        "productivity",
+        "website",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AnoyRC/priospace/releases{/id}",
+      "updatedAt": "2026-11-25T20:52:49Z",
+      "createdAt": "2025-07-20T15:49:37Z",
+      "pushedAt": "2026-01-19T14:36:31Z",
+      "downloadCount": 1462,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "0.1.4",
+          "publishedAt": "2026-01-19T14:00:51Z"
+        },
+        "windows": {
+          "tag": "0.1.4",
+          "publishedAt": "2026-01-19T14:00:51Z"
+        },
+        "macos": {
+          "tag": "0.1.4",
+          "publishedAt": "2026-01-19T14:00:51Z"
+        }
+      },
+      "latestReleaseDate": "2026-01-19T14:00:51Z",
+      "releaseRecency": 346,
+      "releaseRecencyText": "Released 346 days ago"
     }
   ]
 }

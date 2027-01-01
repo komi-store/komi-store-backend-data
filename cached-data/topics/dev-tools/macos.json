@@ -1,9 +1,344 @@
 {
   "category": "topics/dev-tools",
   "platform": "macos",
-  "lastUpdated": "2026-12-31T09:11:44.497227Z",
-  "totalCount": 10,
+  "lastUpdated": "2027-01-01T09:35:35.040904Z",
+  "totalCount": 42,
   "repositories": [
+    {
+      "id": 409737972,
+      "name": "Gitnuro",
+      "fullName": "JetpackDuba/Gitnuro",
+      "owner": {
+        "login": "JetpackDuba",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16917468?v=4"
+      },
+      "description": "A FOSS Git multiplatform client for newbies and pros",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JetpackDuba/Gitnuro",
+      "stargazersCount": 2913,
+      "forksCount": 174,
+      "language": "Kotlin",
+      "topics": [
+        "compose-multiplatform",
+        "git",
+        "jetbrains-compose",
+        "jgit",
+        "kotlin",
+        "multiplatform",
+        "rust"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JetpackDuba/Gitnuro/releases{/id}",
+      "updatedAt": "2026-12-31T14:45:02Z",
+      "createdAt": "2021-09-23T20:41:02Z",
+      "pushedAt": "2026-12-17T19:43:27Z",
+      "downloadCount": 63020,
+      "openIssuesCount": 97,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "2.3.0",
+          "publishedAt": "2026-12-17T07:15:04Z"
+        },
+        "macos": {
+          "tag": "2.3.0",
+          "publishedAt": "2026-12-17T07:15:04Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-17T07:15:04Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
+    },
+    {
+      "id": 973688295,
+      "name": "rustnet",
+      "fullName": "domcyrus/rustnet",
+      "owner": {
+        "login": "domcyrus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/884083?v=4"
+      },
+      "description": "Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/domcyrus/rustnet",
+      "stargazersCount": 6024,
+      "forksCount": 291,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "cli",
+        "command-line",
+        "dpi",
+        "ebpf",
+        "freebsd",
+        "geoip",
+        "kubernetes",
+        "landlock",
+        "linux",
+        "macos",
+        "netstat-alternative",
+        "network-monitoring",
+        "packet-capture",
+        "process-monitoring",
+        "ratatui",
+        "rust",
+        "seatbelt",
+        "tui",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/domcyrus/rustnet/releases{/id}",
+      "updatedAt": "2027-01-01T09:49:17Z",
+      "createdAt": "2025-04-27T14:29:47Z",
+      "pushedAt": "2026-12-31T08:53:25Z",
+      "downloadCount": 59156,
+      "openIssuesCount": 38,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-11-30T19:21:33Z"
+        },
+        "macos": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-11-30T19:21:33Z"
+        },
+        "linux": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-11-30T19:21:33Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-30T19:21:33Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago"
+    },
+    {
+      "id": 1289958986,
+      "name": "pebrel",
+      "fullName": "Kuddev/pebrel",
+      "owner": {
+        "login": "Kuddev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/292709043?v=4"
+      },
+      "description": "A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Kuddev/pebrel",
+      "stargazersCount": 4247,
+      "forksCount": 244,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "ai-terminal",
+        "android",
+        "claude-code",
+        "codex",
+        "cross-platform",
+        "gpu-accelerated",
+        "gpui",
+        "linux",
+        "lua",
+        "macos",
+        "multiplexer",
+        "rust",
+        "sftp",
+        "split-panes",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "terminal-emulator",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kuddev/pebrel/releases{/id}",
+      "updatedAt": "2027-01-01T09:47:58Z",
+      "createdAt": "2026-07-05T12:17:36Z",
+      "pushedAt": "2027-01-01T07:21:30Z",
+      "downloadCount": 98963,
+      "openIssuesCount": 116,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.3",
+          "publishedAt": "2026-12-31T10:43:06Z"
+        },
+        "windows": {
+          "tag": "v2.7.3",
+          "publishedAt": "2026-12-31T10:43:06Z"
+        },
+        "macos": {
+          "tag": "v2.7.3",
+          "publishedAt": "2026-12-31T10:43:06Z"
+        },
+        "linux": {
+          "tag": "v2.7.3",
+          "publishedAt": "2026-12-31T10:43:06Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T10:43:06Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 106087444,
+      "name": "electerm",
+      "fullName": "electerm/electerm",
+      "owner": {
+        "login": "electerm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32591856?v=4"
+      },
+      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/electerm/electerm",
+      "stargazersCount": 16026,
+      "forksCount": 1307,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "android",
+        "electerm",
+        "electron",
+        "ftp",
+        "harmonyos",
+        "linux-app",
+        "macos-app",
+        "mcp",
+        "open-source",
+        "rdp",
+        "serialport",
+        "sftp",
+        "spice",
+        "ssh",
+        "telnet",
+        "terminal",
+        "vnc",
+        "windows-app",
+        "zmodem"
+      ],
+      "releasesUrl": "https://api.github.com/repos/electerm/electerm/releases{/id}",
+      "updatedAt": "2027-01-01T07:38:46Z",
+      "createdAt": "2017-10-07T09:54:11Z",
+      "pushedAt": "2027-01-01T10:19:20Z",
+      "downloadCount": 3691840,
+      "openIssuesCount": 132,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v7.0.6",
+          "publishedAt": "2026-12-28T01:45:58Z"
+        },
+        "macos": {
+          "tag": "v7.0.6",
+          "publishedAt": "2026-12-28T01:45:58Z"
+        },
+        "linux": {
+          "tag": "v7.0.6",
+          "publishedAt": "2026-12-28T01:45:58Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-28T01:45:58Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
+    },
+    {
+      "id": 1131194319,
+      "name": "rebased",
+      "fullName": "DetachHead/rebased",
+      "owner": {
+        "login": "DetachHead",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57028336?v=4"
+      },
+      "description": "A git client based on the IntelliJ platform",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/DetachHead/rebased",
+      "stargazersCount": 6987,
+      "forksCount": 289,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/DetachHead/rebased/releases{/id}",
+      "updatedAt": "2027-01-01T08:47:43Z",
+      "createdAt": "2026-01-09T16:06:43Z",
+      "pushedAt": "2026-12-23T00:01:09Z",
+      "downloadCount": 106268,
+      "openIssuesCount": 64,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "1.1.26",
+          "publishedAt": "2026-12-23T01:13:25Z"
+        },
+        "macos": {
+          "tag": "1.1.26",
+          "publishedAt": "2026-12-23T01:13:25Z"
+        },
+        "linux": {
+          "tag": "1.1.26",
+          "publishedAt": "2026-12-23T01:13:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-23T01:13:25Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
+    },
+    {
+      "id": 911000471,
+      "name": "termora",
+      "fullName": "TermoraDev/termora",
+      "owner": {
+        "login": "TermoraDev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191319894?v=4"
+      },
+      "description": "Termora is a terminal emulator and SSH client for Windows, macOS and Linux.",
+      "defaultBranch": "2.x",
+      "htmlUrl": "https://github.com/TermoraDev/termora",
+      "stargazersCount": 3873,
+      "forksCount": 254,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/TermoraDev/termora/releases{/id}",
+      "updatedAt": "2027-01-01T08:01:20Z",
+      "createdAt": "2025-01-02T02:41:09Z",
+      "pushedAt": "2026-09-29T07:03:31Z",
+      "downloadCount": 181450,
+      "openIssuesCount": 211,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "1.0.17",
+          "publishedAt": "2025-06-17T01:57:28Z"
+        },
+        "macos": {
+          "tag": "1.0.17",
+          "publishedAt": "2025-06-17T01:57:28Z"
+        },
+        "linux": {
+          "tag": "1.0.17",
+          "publishedAt": "2025-06-17T01:57:28Z"
+        }
+      },
+      "latestReleaseDate": "2025-06-17T01:57:28Z",
+      "releaseRecency": 563,
+      "releaseRecencyText": "Released 563 days ago"
+    },
     {
       "id": 51980455,
       "name": "alacritty",
@@ -15,7 +350,7 @@
       "description": "A cross-platform, OpenGL terminal emulator.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alacritty/alacritty",
-      "stargazersCount": 66777,
+      "stargazersCount": 66792,
       "forksCount": 3770,
       "language": "Rust",
       "topics": [
@@ -31,10 +366,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/alacritty/alacritty/releases{/id}",
-      "updatedAt": "2026-12-31T08:24:03Z",
+      "updatedAt": "2027-01-01T10:03:06Z",
       "createdAt": "2016-02-18T05:02:30Z",
       "pushedAt": "2026-12-20T22:00:23Z",
-      "downloadCount": 4382529,
+      "downloadCount": 4440102,
       "openIssuesCount": 349,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -52,8 +387,8 @@
         }
       },
       "latestReleaseDate": "2026-04-06T19:24:18Z",
-      "releaseRecency": 268,
-      "releaseRecencyText": "Released 268 days ago"
+      "releaseRecency": 269,
+      "releaseRecencyText": "Released 269 days ago"
     },
     {
       "id": 56899284,
@@ -82,11 +417,11 @@
         "websockets"
       ],
       "releasesUrl": "https://api.github.com/repos/Kong/insomnia/releases{/id}",
-      "updatedAt": "2026-12-31T07:40:51Z",
+      "updatedAt": "2026-12-31T21:12:51Z",
       "createdAt": "2016-04-23T03:54:26Z",
       "pushedAt": "2026-12-31T06:54:52Z",
-      "downloadCount": 145934120,
-      "openIssuesCount": 951,
+      "downloadCount": 145973539,
+      "openIssuesCount": 952,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -107,8 +442,8 @@
         }
       },
       "latestReleaseDate": "2026-11-25T08:35:45Z",
-      "releaseRecency": 36,
-      "releaseRecencyText": "Released 36 days ago"
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago"
     },
     {
       "id": 71056775,
@@ -121,8 +456,8 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/kovidgoyal/kitty",
-      "stargazersCount": 36277,
-      "forksCount": 1720,
+      "stargazersCount": 36280,
+      "forksCount": 1726,
       "language": "Go",
       "topics": [
         "c",
@@ -139,10 +474,10 @@
         "vt100"
       ],
       "releasesUrl": "https://api.github.com/repos/kovidgoyal/kitty/releases{/id}",
-      "updatedAt": "2026-12-31T07:14:51Z",
+      "updatedAt": "2027-01-01T09:38:38Z",
       "createdAt": "2016-10-16T14:48:28Z",
-      "pushedAt": "2026-12-31T09:10:29Z",
-      "downloadCount": 4280299,
+      "pushedAt": "2027-01-01T10:08:18Z",
+      "downloadCount": 4284254,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -156,8 +491,8 @@
         }
       },
       "latestReleaseDate": "2026-11-23T06:15:27Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago"
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago"
     },
     {
       "id": 501045649,
@@ -171,7 +506,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wavetermdev/waveterm",
       "stargazersCount": 22892,
-      "forksCount": 1213,
+      "forksCount": 1210,
       "language": "Go",
       "topics": [
         "command-line",
@@ -184,10 +519,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/wavetermdev/waveterm/releases{/id}",
-      "updatedAt": "2026-12-31T08:31:30Z",
+      "updatedAt": "2027-01-01T09:05:48Z",
       "createdAt": "2022-06-08T00:26:00Z",
       "pushedAt": "2026-12-23T21:16:15Z",
-      "downloadCount": 144274,
+      "downloadCount": 144506,
       "openIssuesCount": 615,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -209,8 +544,173 @@
         }
       },
       "latestReleaseDate": "2026-04-16T16:01:54Z",
-      "releaseRecency": 258,
-      "releaseRecencyText": "Released 258 days ago"
+      "releaseRecency": 259,
+      "releaseRecencyText": "Released 259 days ago"
+    },
+    {
+      "id": 1428347546,
+      "name": "openidea",
+      "fullName": "l0ng-ai/openidea",
+      "owner": {
+        "login": "l0ng-ai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4"
+      },
+      "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/l0ng-ai/openidea",
+      "stargazersCount": 18379,
+      "forksCount": 1851,
+      "language": "TypeScript",
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide",
+        "intellij",
+        "lsp",
+        "rust",
+        "tauri",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/l0ng-ai/openidea/releases{/id}",
+      "updatedAt": "2027-01-01T10:12:22Z",
+      "createdAt": "2026-10-21T12:23:14Z",
+      "pushedAt": "2027-01-01T10:18:31Z",
+      "downloadCount": 1563395,
+      "openIssuesCount": 667,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.1.64",
+          "publishedAt": "2026-12-29T14:38:47Z"
+        },
+        "macos": {
+          "tag": "v0.1.64",
+          "publishedAt": "2026-12-29T14:38:47Z"
+        },
+        "linux": {
+          "tag": "v0.1.64",
+          "publishedAt": "2026-12-29T14:38:47Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-29T14:38:47Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1117208510,
+      "name": "port-killer",
+      "fullName": "productdevbook/port-killer",
+      "owner": {
+        "login": "productdevbook",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38668796?v=4"
+      },
+      "description": "A powerful cross-platform port management tool for developers. Monitor ports, manage Kubernetes port forwards, integrate Cloudflare Tunnels, and kill processes with one click.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/productdevbook/port-killer",
+      "stargazersCount": 5202,
+      "forksCount": 209,
+      "language": "Swift",
+      "topics": [
+        "developer-tools",
+        "kubernetes",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "port-killer",
+        "process-manager",
+        "swift",
+        "swiftui",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/productdevbook/port-killer/releases{/id}",
+      "updatedAt": "2026-12-30T21:28:13Z",
+      "createdAt": "2025-12-16T01:44:50Z",
+      "pushedAt": "2026-12-03T13:12:52Z",
+      "downloadCount": 54584,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "macos": {
+          "tag": "v3.4.0",
+          "publishedAt": "2026-10-15T07:38:52Z"
+        },
+        "linux": {
+          "tag": "v3.4.0",
+          "publishedAt": "2026-10-15T07:38:52Z"
+        }
+      },
+      "latestReleaseDate": "2026-10-15T07:38:52Z",
+      "releaseRecency": 78,
+      "releaseRecencyText": "Released 78 days ago"
+    },
+    {
+      "id": 1489138749,
+      "name": "tern",
+      "fullName": "stencil-hq/tern",
+      "owner": {
+        "login": "stencil-hq",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/290938359?v=4"
+      },
+      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/stencil-hq/tern",
+      "stargazersCount": 3673,
+      "forksCount": 440,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "cross-platform",
+        "developer-tools",
+        "gpu-rendering",
+        "remote-terminal",
+        "rust",
+        "terminal",
+        "terminal-emulator",
+        "terminal-multiplexer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/stencil-hq/tern/releases{/id}",
+      "updatedAt": "2027-01-01T08:45:07Z",
+      "createdAt": "2026-12-08T23:15:03Z",
+      "pushedAt": "2027-01-01T10:14:18Z",
+      "downloadCount": 7475,
+      "openIssuesCount": 641,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.8",
+          "publishedAt": "2026-12-31T03:42:23Z"
+        },
+        "windows": {
+          "tag": "v1.0.8",
+          "publishedAt": "2026-12-31T03:42:23Z"
+        },
+        "macos": {
+          "tag": "v1.0.8",
+          "publishedAt": "2026-12-31T03:42:23Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T03:42:23Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 849406496,
@@ -223,8 +723,8 @@
       "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "stargazersCount": 35265,
-      "forksCount": 5042,
+      "stargazersCount": 35291,
+      "forksCount": 5049,
       "language": "C++",
       "topics": [
         "agent",
@@ -246,11 +746,11 @@
         "trading"
       ],
       "releasesUrl": "https://api.github.com/repos/Fincept-Corporation/FinceptTerminal/releases{/id}",
-      "updatedAt": "2026-12-31T09:33:20Z",
+      "updatedAt": "2027-01-01T10:08:14Z",
       "createdAt": "2024-08-29T14:38:08Z",
       "pushedAt": "2026-12-29T13:35:20Z",
-      "downloadCount": 175035,
-      "openIssuesCount": 5,
+      "downloadCount": 176301,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -271,8 +771,217 @@
         }
       },
       "latestReleaseDate": "2026-12-29T13:34:38Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 167828165,
+      "name": "FTXUI",
+      "fullName": "ArthurSonzogni/FTXUI",
+      "owner": {
+        "login": "ArthurSonzogni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4759106?v=4"
+      },
+      "description": ":computer: C++ Functional Terminal User Interface. :heart:",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ArthurSonzogni/FTXUI",
+      "stargazersCount": 10995,
+      "forksCount": 643,
+      "language": "C++",
+      "topics": [
+        "arthursonzogni",
+        "ascii",
+        "ascii-art",
+        "cpp",
+        "curse",
+        "simple",
+        "terminal",
+        "terminal-based",
+        "tui",
+        "ui",
+        "user-interface",
+        "xterm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ArthurSonzogni/FTXUI/releases{/id}",
+      "updatedAt": "2027-01-01T06:16:57Z",
+      "createdAt": "2019-01-27T16:06:20Z",
+      "pushedAt": "2026-12-28T18:31:55Z",
+      "downloadCount": 80577,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "macos": {
+          "tag": "v7.0.3",
+          "publishedAt": "2026-08-06T07:35:57Z"
+        },
+        "linux": {
+          "tag": "v7.0.3",
+          "publishedAt": "2026-08-06T07:35:57Z"
+        }
+      },
+      "latestReleaseDate": "2026-08-06T07:35:57Z",
+      "releaseRecency": 148,
+      "releaseRecencyText": "Released 148 days ago"
+    },
+    {
+      "id": 202277409,
+      "name": "contour",
+      "fullName": "contour-terminal/contour",
+      "owner": {
+        "login": "contour-terminal",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86773043?v=4"
+      },
+      "description": "Modern C++ Terminal Emulator",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/contour-terminal/contour",
+      "stargazersCount": 3137,
+      "forksCount": 169,
+      "language": "C++",
+      "topics": [
+        "console",
+        "emoji",
+        "grapheme-cluster",
+        "hacktoberfest",
+        "library",
+        "linux",
+        "sixel-graphics",
+        "terminal",
+        "terminal-emulators",
+        "unicode",
+        "unicode-support",
+        "vte",
+        "windows-terminal",
+        "xterm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/contour-terminal/contour/releases{/id}",
+      "updatedAt": "2027-01-01T01:37:44Z",
+      "createdAt": "2019-08-14T04:56:47Z",
+      "pushedAt": "2026-12-31T14:42:31Z",
+      "downloadCount": 53495,
+      "openIssuesCount": 155,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-31T19:43:32Z"
+        },
+        "macos": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-31T19:43:32Z"
+        },
+        "linux": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-31T19:43:32Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T19:43:32Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 214978063,
+      "name": "MooTool",
+      "fullName": "rememberber/MooTool",
+      "owner": {
+        "login": "rememberber",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4653893?v=4"
+      },
+      "description": "Handy tool set for developers",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/rememberber/MooTool",
+      "stargazersCount": 2059,
+      "forksCount": 262,
+      "language": "TypeScript",
+      "topics": [
+        "desktop-app",
+        "gui",
+        "httpclient",
+        "httprequest",
+        "java",
+        "jsonformat",
+        "qrcode",
+        "quicknote",
+        "swing",
+        "swing-gui",
+        "switchhost",
+        "tool"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rememberber/MooTool/releases{/id}",
+      "updatedAt": "2027-01-01T01:44:49Z",
+      "createdAt": "2019-10-14T07:35:58Z",
+      "pushedAt": "2026-12-31T02:12:26Z",
+      "downloadCount": 50275,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "next-compose-v1.0.0",
+          "publishedAt": "2026-12-31T02:14:06Z"
+        },
+        "macos": {
+          "tag": "next-compose-v1.0.0",
+          "publishedAt": "2026-12-31T02:14:06Z"
+        },
+        "linux": {
+          "tag": "next-compose-v1.0.0",
+          "publishedAt": "2026-12-31T02:14:06Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T02:14:06Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 965415649,
+      "name": "codex",
+      "fullName": "openai/codex",
+      "owner": {
+        "login": "openai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4"
+      },
+      "description": "Coding agent that runs in your terminal",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/openai/codex",
+      "stargazersCount": 140919,
+      "forksCount": 22344,
+      "language": "Rust",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/openai/codex/releases{/id}",
+      "updatedAt": "2027-01-01T10:19:46Z",
+      "createdAt": "2025-04-13T05:37:54Z",
+      "pushedAt": "2026-12-28T18:09:12Z",
+      "downloadCount": 84352808,
+      "openIssuesCount": 31943,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "rust-v0.180.0",
+          "publishedAt": "2026-12-23T01:47:07Z"
+        },
+        "macos": {
+          "tag": "rust-v0.180.0",
+          "publishedAt": "2026-12-23T01:47:07Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-23T01:47:07Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 77213120,
@@ -285,8 +994,8 @@
       "description": "A terminal for a more modern age",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Eugeny/tabby",
-      "stargazersCount": 76023,
-      "forksCount": 4417,
+      "stargazersCount": 76034,
+      "forksCount": 4422,
       "language": "TypeScript",
       "topics": [
         "serial",
@@ -296,11 +1005,11 @@
         "terminal-emulators"
       ],
       "releasesUrl": "https://api.github.com/repos/Eugeny/tabby/releases{/id}",
-      "updatedAt": "2026-12-31T08:20:55Z",
+      "updatedAt": "2027-01-01T09:21:55Z",
       "createdAt": "2016-12-23T09:06:10Z",
       "pushedAt": "2026-12-23T20:29:12Z",
-      "downloadCount": 20916499,
-      "openIssuesCount": 2827,
+      "downloadCount": 20921764,
+      "openIssuesCount": 2832,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -321,8 +1030,8 @@
         }
       },
       "latestReleaseDate": "2026-10-07T06:43:54Z",
-      "releaseRecency": 85,
-      "releaseRecencyText": "Released 85 days ago"
+      "releaseRecency": 86,
+      "releaseRecencyText": "Released 86 days ago"
     },
     {
       "id": 666299222,
@@ -335,8 +1044,8 @@
       "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/openinterpreter/openinterpreter",
-      "stargazersCount": 69167,
-      "forksCount": 5960,
+      "stargazersCount": 69177,
+      "forksCount": 5961,
       "language": "Rust",
       "topics": [
         "acp",
@@ -348,11 +1057,11 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/openinterpreter/openinterpreter/releases{/id}",
-      "updatedAt": "2026-12-31T07:26:53Z",
+      "updatedAt": "2027-01-01T10:17:52Z",
       "createdAt": "2023-07-14T07:10:44Z",
       "pushedAt": "2026-12-28T07:35:01Z",
-      "downloadCount": 242460,
-      "openIssuesCount": 55,
+      "downloadCount": 244110,
+      "openIssuesCount": 58,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -369,8 +1078,8 @@
         }
       },
       "latestReleaseDate": "2026-12-07T10:20:25Z",
-      "releaseRecency": 23,
-      "releaseRecencyText": "Released 23 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 235901813,
@@ -383,8 +1092,8 @@
       "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PostHog/posthog",
-      "stargazersCount": 41861,
-      "forksCount": 3898,
+      "stargazersCount": 41869,
+      "forksCount": 3902,
       "language": "Python",
       "topics": [
         "ab-testing",
@@ -404,11 +1113,11 @@
         "web-analytics"
       ],
       "releasesUrl": "https://api.github.com/repos/PostHog/posthog/releases{/id}",
-      "updatedAt": "2026-12-31T07:46:01Z",
+      "updatedAt": "2027-01-01T09:44:04Z",
       "createdAt": "2020-01-23T22:46:58Z",
       "pushedAt": "2026-12-31T08:21:36Z",
-      "downloadCount": 64033,
-      "openIssuesCount": 2881,
+      "downloadCount": 25500423,
+      "openIssuesCount": 2893,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -429,8 +1138,8 @@
         }
       },
       "latestReleaseDate": "2026-12-09T01:08:28Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago"
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago"
     },
     {
       "id": 1008713177,
@@ -443,8 +1152,8 @@
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/QwenLM/qwen-code",
-      "stargazersCount": 31728,
-      "forksCount": 3700,
+      "stargazersCount": 31747,
+      "forksCount": 3705,
       "language": "TypeScript",
       "topics": [
         "agentic",
@@ -461,11 +1170,11 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/QwenLM/qwen-code/releases{/id}",
-      "updatedAt": "2026-12-31T09:36:43Z",
+      "updatedAt": "2027-01-01T09:18:08Z",
       "createdAt": "2025-06-26T01:37:46Z",
-      "pushedAt": "2026-12-31T09:52:00Z",
-      "downloadCount": 622008,
-      "openIssuesCount": 2678,
+      "pushedAt": "2027-01-01T10:13:02Z",
+      "downloadCount": 629689,
+      "openIssuesCount": 2692,
       "archived": false,
       "hasInstallersAndroid": false,
       "hasInstallersWindows": true,
@@ -485,9 +1194,64 @@
           "publishedAt": "2026-12-30T05:43:32Z"
         }
       },
-      "latestReleaseDate": "2026-12-31T02:12:05Z",
+      "latestReleaseDate": "2027-01-01T07:03:35Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1144115288,
+      "name": "cmux",
+      "fullName": "manaflow-ai/cmux",
+      "owner": {
+        "login": "manaflow-ai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/171392238?v=4"
+      },
+      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/manaflow-ai/cmux",
+      "stargazersCount": 29368,
+      "forksCount": 2800,
+      "language": "Swift",
+      "topics": [
+        "amp",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini",
+        "ghostty",
+        "macos",
+        "multiplexer",
+        "multitasking",
+        "opencode",
+        "organization",
+        "parallel-agents",
+        "programmability",
+        "terminal",
+        "terminal-multiplexer",
+        "tmux",
+        "workspace-manager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/manaflow-ai/cmux/releases{/id}",
+      "updatedAt": "2027-01-01T06:42:51Z",
+      "createdAt": "2026-01-28T10:03:24Z",
+      "pushedAt": "2027-01-01T10:19:05Z",
+      "downloadCount": 42079606,
+      "openIssuesCount": 16944,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "macos": {
+          "tag": "v0.65.2.2",
+          "publishedAt": "2026-10-27T13:33:33Z"
+        }
+      },
+      "latestReleaseDate": "2026-10-27T13:33:33Z",
+      "releaseRecency": 65,
+      "releaseRecencyText": "Released 65 days ago"
     },
     {
       "id": 14614344,
@@ -500,8 +1264,8 @@
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Swordfish90/cool-retro-term",
-      "stargazersCount": 26654,
-      "forksCount": 1059,
+      "stargazersCount": 26656,
+      "forksCount": 1058,
       "language": "QML",
       "topics": [
         "linux",
@@ -512,10 +1276,10 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/Swordfish90/cool-retro-term/releases{/id}",
-      "updatedAt": "2026-12-31T04:28:36Z",
+      "updatedAt": "2027-01-01T05:38:57Z",
       "createdAt": "2013-11-22T09:59:57Z",
       "pushedAt": "2026-05-31T10:12:54Z",
-      "downloadCount": 180222,
+      "downloadCount": 180261,
       "openIssuesCount": 581,
       "archived": false,
       "hasInstallersAndroid": false,
@@ -533,8 +1297,1044 @@
         }
       },
       "latestReleaseDate": "2026-05-31T10:12:54Z",
-      "releaseRecency": 213,
-      "releaseRecencyText": "Released 213 days ago"
+      "releaseRecency": 215,
+      "releaseRecencyText": "Released 215 days ago"
+    },
+    {
+      "id": 1191052193,
+      "name": "locally-uncensored",
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "owner": {
+        "login": "PurpleDoubleD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/224399100?v=4"
+      },
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stargazersCount": 10812,
+      "forksCount": 1399,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "stable-diffusion",
+        "uncensored",
+        "uncensored-ai",
+        "video-generation",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/PurpleDoubleD/locally-uncensored/releases{/id}",
+      "updatedAt": "2027-01-01T10:20:20Z",
+      "createdAt": "2026-03-24T21:52:47Z",
+      "pushedAt": "2027-01-01T09:46:37Z",
+      "downloadCount": 1794796,
+      "openIssuesCount": 172,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.9",
+          "publishedAt": "2026-12-23T13:55:02Z"
+        },
+        "windows": {
+          "tag": "v3.1.9",
+          "publishedAt": "2026-12-23T13:55:02Z"
+        },
+        "macos": {
+          "tag": "v3.1.9",
+          "publishedAt": "2026-12-23T13:55:02Z"
+        },
+        "linux": {
+          "tag": "v3.1.9",
+          "publishedAt": "2026-12-23T13:55:02Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-23T13:55:02Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
+    },
+    {
+      "id": 907990001,
+      "name": "fresh",
+      "fullName": "sinelaw/fresh",
+      "owner": {
+        "login": "sinelaw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/84020?v=4"
+      },
+      "description": "Terminal based IDE & text editor: easy, powerful and fast",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sinelaw/fresh",
+      "stargazersCount": 9900,
+      "forksCount": 407,
+      "language": "Rust",
+      "topics": [
+        "ide",
+        "terminal-based",
+        "text-editor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sinelaw/fresh/releases{/id}",
+      "updatedAt": "2027-01-01T10:20:19Z",
+      "createdAt": "2024-12-24T19:50:15Z",
+      "pushedAt": "2027-01-01T07:47:45Z",
+      "downloadCount": 712105,
+      "openIssuesCount": 395,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.5.13",
+          "publishedAt": "2026-12-18T10:52:23Z"
+        },
+        "macos": {
+          "tag": "v0.5.13",
+          "publishedAt": "2026-12-18T10:52:23Z"
+        },
+        "linux": {
+          "tag": "v0.5.13",
+          "publishedAt": "2026-12-18T10:52:23Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-18T10:52:23Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
+    },
+    {
+      "id": 1217291538,
+      "name": "terax-ai",
+      "fullName": "crynta/terax-ai",
+      "owner": {
+        "login": "crynta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135257643?v=4"
+      },
+      "description": "Lightweight (15MB) terminal-first agentic development environment ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/crynta/terax-ai",
+      "stargazersCount": 9541,
+      "forksCount": 1082,
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agents",
+        "ai",
+        "code-editor",
+        "ide",
+        "libghostty",
+        "linux",
+        "macos",
+        "rust",
+        "solidjs",
+        "tauri",
+        "terminal",
+        "webgpu",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/crynta/terax-ai/releases{/id}",
+      "updatedAt": "2027-01-01T09:29:05Z",
+      "createdAt": "2026-04-21T18:33:12Z",
+      "pushedAt": "2026-12-30T14:11:45Z",
+      "downloadCount": 468868,
+      "openIssuesCount": 522,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-29T00:18:30Z"
+        },
+        "macos": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-29T00:18:30Z"
+        },
+        "linux": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-29T00:18:30Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-29T00:18:30Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
+    },
+    {
+      "id": 1111357457,
+      "name": "Netcatty",
+      "fullName": "binaricat/Netcatty",
+      "owner": {
+        "login": "binaricat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16399091?v=4"
+      },
+      "description": "SSH workspace, SFTP, and terminals in one",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/binaricat/Netcatty",
+      "stargazersCount": 8348,
+      "forksCount": 813,
+      "language": "Rust",
+      "topics": [
+        "electron",
+        "electron-app",
+        "radix-ui",
+        "react",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "terminal-emulator",
+        "xterm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/binaricat/Netcatty/releases{/id}",
+      "updatedAt": "2027-01-01T09:23:50Z",
+      "createdAt": "2025-12-06T19:22:10Z",
+      "pushedAt": "2027-01-01T09:49:42Z",
+      "downloadCount": 1568281,
+      "openIssuesCount": 219,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.2.4",
+          "publishedAt": "2026-12-20T13:48:25Z"
+        },
+        "macos": {
+          "tag": "v1.2.4",
+          "publishedAt": "2026-12-20T13:48:25Z"
+        },
+        "linux": {
+          "tag": "v1.2.4",
+          "publishedAt": "2026-12-20T13:48:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-20T13:48:25Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
+    },
+    {
+      "id": 465844859,
+      "name": "podman-desktop",
+      "fullName": "podman-desktop/podman-desktop",
+      "owner": {
+        "login": "podman-desktop",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129859460?v=4"
+      },
+      "description": "Podman Desktop is the best free and open source tool to work with Containers and Kubernetes for developers. Get an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from your desktop.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/podman-desktop/podman-desktop",
+      "stargazersCount": 8309,
+      "forksCount": 610,
+      "language": "TypeScript",
+      "topics": [
+        "container",
+        "containers",
+        "desktop",
+        "docker",
+        "hacktoberfest",
+        "kubernetes",
+        "podman",
+        "podman-desktop",
+        "tray-application",
+        "ui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/podman-desktop/podman-desktop/releases{/id}",
+      "updatedAt": "2027-01-01T00:46:52Z",
+      "createdAt": "2022-03-03T18:45:51Z",
+      "pushedAt": "2027-01-01T03:06:43Z",
+      "downloadCount": 88882893,
+      "openIssuesCount": 831,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v1.31.0",
+          "publishedAt": "2026-11-18T23:51:18Z"
+        },
+        "macos": {
+          "tag": "v1.31.0",
+          "publishedAt": "2026-11-18T23:51:18Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-18T23:51:18Z",
+      "releaseRecency": 43,
+      "releaseRecencyText": "Released 43 days ago"
+    },
+    {
+      "id": 546129875,
+      "name": "rio",
+      "fullName": "raphamorim/rio",
+      "owner": {
+        "login": "raphamorim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3630346?v=4"
+      },
+      "description": "A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/raphamorim/rio",
+      "stargazersCount": 7880,
+      "forksCount": 415,
+      "language": "Rust",
+      "topics": [
+        "gpu-acceleration",
+        "metal",
+        "rio",
+        "rio-terminal",
+        "rust",
+        "rust-lang",
+        "terminal",
+        "terminal-emulator",
+        "terminal-emulators",
+        "terminal-ui",
+        "vte",
+        "vulkan",
+        "wgpu"
+      ],
+      "releasesUrl": "https://api.github.com/repos/raphamorim/rio/releases{/id}",
+      "updatedAt": "2027-01-01T06:26:32Z",
+      "createdAt": "2022-10-05T15:18:41Z",
+      "pushedAt": "2026-12-30T17:58:06Z",
+      "downloadCount": 333515,
+      "openIssuesCount": 386,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-12-29T23:52:36Z"
+        },
+        "macos": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-12-29T23:52:36Z"
+        },
+        "linux": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-12-29T23:52:36Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-29T23:52:36Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
+    },
+    {
+      "id": 1150626239,
+      "name": "ClawX",
+      "fullName": "ValueCell-ai/ClawX",
+      "owner": {
+        "login": "ValueCell-ai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/234340495?v=4"
+      },
+      "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ValueCell-ai/ClawX",
+      "stargazersCount": 7581,
+      "forksCount": 1128,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "clawdbot",
+        "moltbot",
+        "openclaw",
+        "skill"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ValueCell-ai/ClawX/releases{/id}",
+      "updatedAt": "2026-12-31T14:59:36Z",
+      "createdAt": "2026-02-05T13:58:36Z",
+      "pushedAt": "2026-12-31T07:09:32Z",
+      "downloadCount": 205766,
+      "openIssuesCount": 49,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-23T04:45:06Z"
+        },
+        "macos": {
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-23T04:45:06Z"
+        },
+        "linux": {
+          "tag": "v0.7.3",
+          "publishedAt": "2026-12-23T04:45:06Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-23T04:45:06Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
+    },
+    {
+      "id": 475337801,
+      "name": "massCode",
+      "fullName": "massCodeIO/massCode",
+      "owner": {
+        "login": "massCodeIO",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58937609?v=4"
+      },
+      "description": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/massCodeIO/massCode",
+      "stargazersCount": 7154,
+      "forksCount": 295,
+      "language": "TypeScript",
+      "topics": [
+        "ai-assistant",
+        "api-client",
+        "bruno-alternative",
+        "claude-code",
+        "code-snippets",
+        "cursor",
+        "developer-tools",
+        "developer-workspace",
+        "excalidraw",
+        "graphql",
+        "http-client",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "math-notebook",
+        "mcp",
+        "mcp-server",
+        "notes",
+        "open-source",
+        "postman-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/massCodeIO/massCode/releases{/id}",
+      "updatedAt": "2027-01-01T07:32:41Z",
+      "createdAt": "2022-03-29T07:54:21Z",
+      "pushedAt": "2026-12-28T17:26:11Z",
+      "downloadCount": 806760,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v6.5.1",
+          "publishedAt": "2026-12-23T06:35:24Z"
+        },
+        "macos": {
+          "tag": "v6.5.1",
+          "publishedAt": "2026-12-23T06:35:24Z"
+        },
+        "linux": {
+          "tag": "v6.5.1",
+          "publishedAt": "2026-12-23T06:35:24Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-23T06:35:24Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
+    },
+    {
+      "id": 119336293,
+      "name": "yn",
+      "fullName": "purocean/yn",
+      "owner": {
+        "login": "purocean",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7115690?v=4"
+      },
+      "description": "A highly extensible Markdown editor featuring version control, AI Copilot, document annotations, mind maps, document encryption, executable code snippets, chart embedding, HTML applets, plugins, and macro replacement. Its integrated sidebar terminal makes working with AI faster and more convenient.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/purocean/yn",
+      "stargazersCount": 6793,
+      "forksCount": 916,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "chatgpt",
+        "deepseek",
+        "drawio",
+        "editor",
+        "electron",
+        "gemini",
+        "koa2",
+        "markdown",
+        "markdown-editor",
+        "markdown-it",
+        "mermaid",
+        "monaco-editor",
+        "notebook",
+        "openai",
+        "opencode",
+        "plantuml",
+        "reveal-js",
+        "vscode",
+        "vue"
+      ],
+      "releasesUrl": "https://api.github.com/repos/purocean/yn/releases{/id}",
+      "updatedAt": "2026-12-31T12:11:05Z",
+      "createdAt": "2018-01-29T05:30:00Z",
+      "pushedAt": "2026-12-31T13:53:12Z",
+      "downloadCount": 615844,
+      "openIssuesCount": 93,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v3.93.1",
+          "publishedAt": "2026-10-17T04:43:07Z"
+        },
+        "macos": {
+          "tag": "v3.93.1",
+          "publishedAt": "2026-10-17T04:43:07Z"
+        },
+        "linux": {
+          "tag": "v3.93.1",
+          "publishedAt": "2026-10-17T04:43:07Z"
+        }
+      },
+      "latestReleaseDate": "2026-10-17T04:43:07Z",
+      "releaseRecency": 76,
+      "releaseRecencyText": "Released 76 days ago"
+    },
+    {
+      "id": 1152157239,
+      "name": "Kaku",
+      "fullName": "tw93/Kaku",
+      "owner": {
+        "login": "tw93",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8736212?v=4"
+      },
+      "description": "A fast, AI-friendly Mac terminal.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tw93/Kaku",
+      "stargazersCount": 6336,
+      "forksCount": 337,
+      "language": "Rust",
+      "topics": [
+        "ai-coding",
+        "macos",
+        "rust",
+        "serial",
+        "terminal",
+        "terminal-app",
+        "terminal-emulator",
+        "vibe-coding"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tw93/Kaku/releases{/id}",
+      "updatedAt": "2027-01-01T06:28:31Z",
+      "createdAt": "2026-02-07T13:00:49Z",
+      "pushedAt": "2026-12-29T23:30:57Z",
+      "downloadCount": 317987,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "macos": {
+          "tag": "V0.35.0",
+          "publishedAt": "2026-12-26T10:07:06Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-26T10:07:06Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
+    },
+    {
+      "id": 618514446,
+      "name": "gptme",
+      "fullName": "gptme/gptme",
+      "owner": {
+        "login": "gptme",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157223935?v=4"
+      },
+      "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/gptme/gptme",
+      "stargazersCount": 4606,
+      "forksCount": 592,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agents",
+        "ai-agents",
+        "ai-assistant",
+        "anthropic",
+        "autonomous-agents",
+        "chatbot",
+        "chatgpt",
+        "cli",
+        "code-generation",
+        "deepseek",
+        "llm",
+        "llm-agent",
+        "llm-apps",
+        "local-first",
+        "openai",
+        "openrouter",
+        "python",
+        "rag",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gptme/gptme/releases{/id}",
+      "updatedAt": "2027-01-01T09:18:33Z",
+      "createdAt": "2023-03-24T16:25:01Z",
+      "pushedAt": "2027-01-01T10:06:07Z",
+      "downloadCount": 23390,
+      "openIssuesCount": 139,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.41.3",
+          "publishedAt": "2026-12-31T11:14:52Z"
+        },
+        "windows": {
+          "tag": "v0.41.3",
+          "publishedAt": "2026-12-31T11:14:52Z"
+        },
+        "macos": {
+          "tag": "v0.41.3",
+          "publishedAt": "2026-12-31T11:14:52Z"
+        },
+        "linux": {
+          "tag": "v0.41.3",
+          "publishedAt": "2026-12-31T11:14:52Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T11:14:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 1158449837,
+      "name": "golutra",
+      "fullName": "golutra/golutra",
+      "owner": {
+        "login": "golutra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/255504227?v=4"
+      },
+      "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/golutra/golutra",
+      "stargazersCount": 3898,
+      "forksCount": 434,
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "codex-cli",
+        "desktop-app",
+        "developer",
+        "developer-tools",
+        "gemini",
+        "multi-agent",
+        "openai",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "productivity",
+        "qwen-coder",
+        "workflows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/golutra/golutra/releases{/id}",
+      "updatedAt": "2027-01-01T09:34:37Z",
+      "createdAt": "2026-02-15T11:49:39Z",
+      "pushedAt": "2026-12-20T15:31:57Z",
+      "downloadCount": 20640,
+      "openIssuesCount": 47,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-20T15:31:58Z"
+        },
+        "macos": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-20T15:31:58Z"
+        },
+        "linux": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-20T15:31:58Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-20T15:31:58Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
+    },
+    {
+      "id": 1222665950,
+      "name": "nyaterm",
+      "fullName": "nyakang/nyaterm",
+      "owner": {
+        "login": "nyakang",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/61106285?v=4"
+      },
+      "description": "A modern remote terminal workspace",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nyakang/nyaterm",
+      "stargazersCount": 3254,
+      "forksCount": 297,
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "gpui",
+        "otp",
+        "rdp",
+        "rdp-client",
+        "serialport",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "telnet",
+        "telnet-client",
+        "terminal",
+        "vnc-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nyakang/nyaterm/releases{/id}",
+      "updatedAt": "2026-12-31T19:50:21Z",
+      "createdAt": "2026-04-27T15:31:38Z",
+      "pushedAt": "2027-01-01T05:26:42Z",
+      "downloadCount": 65680,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.2.2",
+          "publishedAt": "2027-01-01T06:32:19Z"
+        },
+        "macos": {
+          "tag": "v2.2.2",
+          "publishedAt": "2027-01-01T06:32:19Z"
+        },
+        "linux": {
+          "tag": "v2.2.2",
+          "publishedAt": "2027-01-01T06:32:19Z"
+        }
+      },
+      "latestReleaseDate": "2027-01-01T06:32:19Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
+    },
+    {
+      "id": 833306239,
+      "name": "ramalama",
+      "fullName": "containers/ramalama",
+      "owner": {
+        "login": "containers",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5874934?v=4"
+      },
+      "description": "RamaLama is an open-source developer tool that simplifies the local serving of AI models from any source and facilitates their use for inference in production, all through the familiar language of containers.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/containers/ramalama",
+      "stargazersCount": 3149,
+      "forksCount": 399,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "containers",
+        "cuda",
+        "hacktoberfest",
+        "hip",
+        "inference-server",
+        "intel",
+        "llamacpp",
+        "llm",
+        "podman",
+        "vllm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/containers/ramalama/releases{/id}",
+      "updatedAt": "2026-12-30T15:05:14Z",
+      "createdAt": "2024-07-24T19:09:58Z",
+      "pushedAt": "2026-12-26T00:06:12Z",
+      "downloadCount": 1693,
+      "openIssuesCount": 132,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": false,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "macos": {
+          "tag": "v0.26.0",
+          "publishedAt": "2026-11-04T09:56:18Z"
+        }
+      },
+      "latestReleaseDate": "2026-11-04T09:56:18Z",
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago"
+    },
+    {
+      "id": 965885460,
+      "name": "Chaterm",
+      "fullName": "chaterm/Chaterm",
+      "owner": {
+        "login": "chaterm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/206796645?v=4"
+      },
+      "description": "Open source AI terminal for cloud and infrastructure management, enabling you to deploy, troubleshoot, and automate services using natural language and intelligent agents.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/chaterm/Chaterm",
+      "stargazersCount": 3125,
+      "forksCount": 300,
+      "language": "TypeScript",
+      "topics": [
+        "aiagent",
+        "bastion",
+        "codex-cli",
+        "cursor",
+        "cyberark",
+        "devops",
+        "pam",
+        "putty",
+        "security",
+        "sre",
+        "ssh",
+        "terminal",
+        "vibe-coding",
+        "vibecoding",
+        "windsurf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/chaterm/Chaterm/releases{/id}",
+      "updatedAt": "2026-12-30T19:06:10Z",
+      "createdAt": "2025-04-14T04:19:01Z",
+      "pushedAt": "2026-12-30T21:45:34Z",
+      "downloadCount": 19429,
+      "openIssuesCount": 58,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.14.2",
+          "publishedAt": "2026-12-10T03:34:25Z"
+        },
+        "macos": {
+          "tag": "v0.14.2",
+          "publishedAt": "2026-12-10T03:34:25Z"
+        },
+        "linux": {
+          "tag": "v0.14.2",
+          "publishedAt": "2026-12-10T03:34:25Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-10T03:34:25Z",
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago"
+    },
+    {
+      "id": 1185223752,
+      "name": "Codync",
+      "fullName": "leepokai/Codync",
+      "owner": {
+        "login": "leepokai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109857817?v=4"
+      },
+      "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/leepokai/Codync",
+      "stargazersCount": 3102,
+      "forksCount": 332,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agents",
+        "ai-assistant",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "gemini",
+        "gemini-cli",
+        "grok-bot-alternative",
+        "ios",
+        "iphone",
+        "linux",
+        "macos",
+        "mcp",
+        "open-source",
+        "rust",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/leepokai/Codync/releases{/id}",
+      "updatedAt": "2027-01-01T09:36:04Z",
+      "createdAt": "2026-03-18T11:11:05Z",
+      "pushedAt": "2027-01-01T10:11:08Z",
+      "downloadCount": 1487464,
+      "openIssuesCount": 220,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v2.67.0",
+          "publishedAt": "2026-12-31T06:26:12Z"
+        },
+        "macos": {
+          "tag": "v2.67.0",
+          "publishedAt": "2026-12-31T06:26:12Z"
+        },
+        "linux": {
+          "tag": "v2.67.0",
+          "publishedAt": "2026-12-31T06:26:12Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-31T06:26:12Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 1191195886,
+      "name": "gloomberb",
+      "fullName": "gloom-sh/gloomberb",
+      "owner": {
+        "login": "gloom-sh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/312960844?v=4"
+      },
+      "description": "Open-source market research, in your terminal.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/gloom-sh/gloomberb",
+      "stargazersCount": 2970,
+      "forksCount": 231,
+      "language": "TypeScript",
+      "topics": [
+        "finance",
+        "market-data",
+        "open-source-finance",
+        "portfolio-tracker",
+        "stocks",
+        "terminal",
+        "tui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gloom-sh/gloomberb/releases{/id}",
+      "updatedAt": "2027-01-01T05:38:24Z",
+      "createdAt": "2026-03-25T02:22:53Z",
+      "pushedAt": "2027-01-01T10:04:43Z",
+      "downloadCount": 179233,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": false,
+      "platformReleases": {
+        "windows": {
+          "tag": "v0.21.11",
+          "publishedAt": "2026-12-30T20:58:00Z"
+        },
+        "macos": {
+          "tag": "v0.21.11",
+          "publishedAt": "2026-12-30T20:58:00Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-30T20:58:00Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
+    },
+    {
+      "id": 1377952273,
+      "name": "sheprd",
+      "fullName": "sheprd-labs/sheprd",
+      "owner": {
+        "login": "sheprd-labs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/351814903?v=4"
+      },
+      "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sheprd-labs/sheprd",
+      "stargazersCount": 2518,
+      "forksCount": 241,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "desktop-app",
+        "developer-tools",
+        "git-worktrees",
+        "gpui",
+        "herdr",
+        "macos",
+        "rust",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sheprd-labs/sheprd/releases{/id}",
+      "updatedAt": "2027-01-01T06:47:03Z",
+      "createdAt": "2026-09-20T05:22:39Z",
+      "pushedAt": "2027-01-01T10:17:52Z",
+      "downloadCount": 1558590,
+      "openIssuesCount": 235,
+      "archived": false,
+      "hasInstallersAndroid": false,
+      "hasInstallersWindows": true,
+      "hasInstallersMacos": true,
+      "hasInstallersLinux": true,
+      "platformReleases": {
+        "windows": {
+          "tag": "v20261228.524",
+          "publishedAt": "2026-12-28T13:48:33Z"
+        },
+        "macos": {
+          "tag": "v20261228.524",
+          "publishedAt": "2026-12-28T13:48:33Z"
+        },
+        "linux": {
+          "tag": "v20261228.524",
+          "publishedAt": "2026-12-28T13:48:33Z"
+        }
+      },
+      "latestReleaseDate": "2026-12-28T13:48:33Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     }
   ]
 }
